@@ -27,4 +27,5 @@ jobs:
           (cd dist && zip -qr ../out/website-all-editions.zip .)
       - name: Make the release
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh release create "$GITHUB_REF_NAME" out/* --title "Open Care Forms $GITHUB_REF_NAME" --notes "Draft forms: no nurse has reviewed them yet. Do not use them with residents. See CHANGELOG.md." --prerelease
+        run: |
+          gh release create "$GITHUB_REF_NAME" out/* --title "Open Care Forms $GITHUB_REF_NAME" --notes "Draft forms: no nurse has reviewed them yet. Do not use them with residents. See CHANGELOG.md." --prerelease
