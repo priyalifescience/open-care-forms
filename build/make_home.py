@@ -17,7 +17,7 @@ def make(built, reg, path):
     for code, name, edition, n, released in built:
         what = "Neutral forms for any EU country, with a box on each form for your own national rule." if code == "EU" else f"The forms with {e(name)}'s national rules in place."
         cards.append(f'<div class="card"><a href="{code}/index.html">{e(edition)}</a><p>{what}</p><p>{n} forms, {released} released. '
-                     f'<a href="{code}/handbook/">Handbook (PDF and Word)</a></p></div>')
+                     f'<a href="{code}/handbook/index.html">Handbook (PDF and Word)</a></p></div>')
     rows = []
     editions = {b[0] for b in built}
     for c in sorted(reg["countries"], key=lambda c: c["country"]):
