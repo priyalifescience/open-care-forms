@@ -6,7 +6,7 @@ Free, open care forms for care homes in every EU country. A home adds its own na
 
 A **Priya Life Science open project**, by Sreepriya Prasannan and Priya Life Science.
 
-**Website: https://priyalifescience.com/care-forms/**
+**Website: https://priyalifescience.com/care-forms/index.html**
 
 ![The home page of Open Care Forms](site/guide/home.png)
 
