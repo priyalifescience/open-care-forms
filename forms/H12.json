@@ -1,0 +1,302 @@
+{
+ "order": 35,
+ "id": "H12",
+ "title": "My own work folder",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: running the shift",
+ "purpose": "Your training, checks and practice in one place",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Start on your first day; add to it all year",
+ "keep": "As your national rules require",
+ "search": "my training record carer development certificate supervision folder",
+ "how_to_use": [
+  "Keep it at home or in your locker. The home keeps its own file, S01.",
+  "Ask for a copy of every certificate.",
+  "Take it to your supervision, and ask for what you need."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "my_name",
+     "label": "My name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "my_role",
+     "label": "My role",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "started_on",
+     "label": "Started on",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "training",
+     "label": "Training",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "done_on",
+     "label": "Done on",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "do_again_by",
+     "label": "Do again by",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "certificate",
+     "label": "Certificate?",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Moving and handling",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire safety",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Safeguarding",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection control, hand hygiene",
+     "",
+     "",
+     ""
+    ],
+    [
+     "First aid, choking, basic life support",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Dementia and communication",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Food safety",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Data protection",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8.5
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "skills_checked_by_a_nurse_s14",
+     "label": "Skills checked by a nurse (S14)",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "may_do_it_alone",
+     "label": "May do it alone?",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 9
+  },
+  {
+   "type": "table",
+   "key": "table_3",
+   "columns": [
+    {
+     "key": "supervision_date",
+     "label": "Supervision, date",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "what_we_agreed",
+     "label": "What we agreed",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "blank_rows": 3,
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "what_i_am_proud_of_this_year",
+   "label": "What I am proud of this year",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "what_i_want_to_learn_next",
+   "label": "What I want to learn next",
+   "required": false,
+   "height_mm": 12
+  }
+ ],
+ "example": [
+  [
+   "C. Example (invented)",
+   "Healthcare assistant",
+   "11 Jan 2027"
+  ],
+  [
+   [
+    "5 Jan 2027",
+    "Jan 2028",
+    "Yes"
+   ],
+   [
+    "11 Jan 2027",
+    "Jan 2028",
+    "Yes"
+   ],
+   [
+    "11 Jan 2027",
+    "As policy",
+    "Yes"
+   ],
+   [
+    "12 Jan 2027",
+    "As policy",
+    "Yes"
+   ],
+   [
+    "Booked, Feb",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "11 Jan 2027",
+    "Jan 2028",
+    "Yes"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "Hoist, two staff",
+    "12 Jan",
+    "Yes"
+   ]
+  ],
+  [
+   [
+    "8 Feb 2027",
+    "Learn more about dementia"
+   ]
+  ],
+  "Peter now eats in the quiet room without fear.",
+  "Dementia course."
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "The person's own list of training, skills, supervision and goals.",
+  "what_we_did": "This copy belongs to the worker, and goes with them if they change jobs."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "S01"
+}

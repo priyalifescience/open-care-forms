@@ -1,0 +1,203 @@
+{
+ "order": 30,
+ "id": "H19",
+ "title": "Hair, nails, shaving and foot care",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "Looking and feeling like yourself",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "As the person likes, and at least at each weekly check",
+ "keep": "As your national rules require",
+ "search": "hair nails shave feet grooming podiatry chiropody",
+ "how_to_use": [
+  "Ask how they like it. Look at old photos.",
+  "Cut toenails only if the nurse has said that you may for this person.",
+  "Tell the nurse about sores, colour change, swelling, or thick or ingrown nails."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "hair_hairdresser",
+     "label": "Hair, hairdresser",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "shaving_make_up_scent",
+     "label": "Shaving, make-up, scent",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "who_may_cut_fingernails",
+     "label": "Who may cut fingernails",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "who_may_cut_toenails_nurse_decides",
+     "label": "Who may cut toenails (nurse decides)",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "diabetes_or_poor_circulation_nurse",
+     "label": "Diabetes or poor circulation? (nurse)",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "next_foot_specialist_visit",
+     "label": "Next foot specialist visit",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "hair",
+     "label": "Hair",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "shave_make_up",
+     "label": "Shave, make-up",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "fingernails",
+     "label": "Fingernails",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "feet_washed_dried_looked_at",
+     "label": "Feet washed, dried, looked at",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "problem_nurse_told",
+     "label": "Problem, nurse told",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.6
+    }
+   ],
+   "blank_rows": 15,
+   "row_height_mm": 11
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Set on Fridays, Example Salon",
+   "Lipstick on Sundays"
+  ],
+  [
+   "Carer",
+   "Foot specialist only"
+  ],
+  [
+   "No",
+   "20 Jan 2027"
+  ],
+  [
+   [
+    "5 Jan",
+    "Brushed",
+    "",
+    "Filed",
+    "Yes, clear",
+    "",
+    "CE"
+   ],
+   [
+    "8 Jan",
+    "Set",
+    "Lipstick",
+    "",
+    "Yes",
+    "Dry left heel, A. Example",
+    "CE"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "How the person likes to look, what was done, and any problem with feet or nails.",
+  "what_we_did": "Says clearly who may cut nails, because this can harm people with diabetes or poor circulation."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

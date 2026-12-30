@@ -91,7 +91,7 @@ def problems(f):
     if not re.fullmatch(r"\d+\.\d+", f["version"]): say("version must look like 1.0")
     if f["status"] not in STATUS: say("unknown status")
     if f["basis"] not in ("LAW", "INSP", "SHOW", "OTHER"): say("unknown basis")
-    if f["set"] not in ("first", "more"): say("unknown set")
+    if f["set"] not in ("first", "daily", "more"): say("unknown set")
     if f["history"][0]["version"] != f["version"]: say("the newest history line must match the version")
     # The release gate: no nurse, no release.
     if f["status"] in ("reviewed", "released"):

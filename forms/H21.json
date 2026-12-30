@@ -1,0 +1,294 @@
+{
+ "order": 32,
+ "id": "H21",
+ "title": "First day: welcome checklist",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "Helping a new resident to feel safe and expected",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "The first 24 hours",
+ "keep": "As your national rules require",
+ "search": "admission new resident welcome first day settle",
+ "how_to_use": [
+  "Be at the door. Use the name they like.",
+  "One new thing at a time. Do not show the whole house in an hour.",
+  "Come back often on the first night."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "arrived_date_time",
+     "label": "Arrived: date, time",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "came_with",
+     "label": "Came with",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "welcomed_by",
+     "label": "Welcomed by",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "before_and_on_arrival",
+     "label": "Before and on arrival",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "done_initials",
+     "label": "Done, initials",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "notes",
+     "label": "Notes",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "rows": [
+    [
+     "Room ready: bed, warm, clean, name on the door if they wish",
+     "",
+     ""
+    ],
+    [
+     "Tea or a drink, checked with the nurse first",
+     "",
+     ""
+    ],
+    [
+     "Shown: bell, light, toilet, how to call at night",
+     "",
+     ""
+    ],
+    [
+     "Met a neighbour and the carer for tonight",
+     "",
+     ""
+    ],
+    [
+     "Own things put where they want them",
+     "",
+     ""
+    ],
+    [
+     "Glasses, hearing aid, dentures on the list (F20)",
+     "",
+     ""
+    ],
+    [
+     "Asked: what do you like to be called? What helps you sleep?",
+     "",
+     ""
+    ],
+    [
+     "Family knows visiting, phone and who to ask",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "first_day_and_night",
+     "label": "First day and night",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "how_it_went",
+     "label": "How it went",
+     "required": false,
+     "width": 3.4
+    }
+   ],
+   "rows": [
+    [
+     "First meal",
+     ""
+    ],
+    [
+     "First wash",
+     ""
+    ],
+    [
+     "First night",
+     ""
+    ],
+    [
+     "Next morning",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "something_they_said_that_every_carer_should",
+   "label": "Something they said that every carer should know",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Healthcare assistant",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "1 Dec, 11:00",
+   "Ann, daughter",
+   "C. Example"
+  ],
+  [
+   [
+    "Yes, CE",
+    ""
+   ],
+   [
+    "Yes, CE",
+    "Tea, no sugar"
+   ],
+   [
+    "Yes, CE",
+    ""
+   ],
+   [
+    "Yes, CE",
+    "Peter, D. Example"
+   ],
+   [
+    "Yes, CE",
+    "Joe's photo by the bed"
+   ],
+   [
+    "Yes, CE",
+    ""
+   ],
+   [
+    "Yes, CE",
+    "Nora. Radio on low"
+   ],
+   [
+    "Yes, CE",
+    ""
+   ]
+  ],
+  [
+   [
+    "Soup and bread, all"
+   ],
+   [
+    "Next morning, with a woman carer"
+   ],
+   [
+    "Awake at 2, tea and a chat"
+   ],
+   [
+    "Asked where the garden is"
+   ]
+  ],
+  "\"I was a teacher. I like to be asked, not told.\"",
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "2 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "What was shown, asked and done in the first day, and how the first night went.",
+  "what_we_did": "The nurse does the assessment (R02). This is the human side of the first day."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

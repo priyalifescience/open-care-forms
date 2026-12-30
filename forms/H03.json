@@ -1,0 +1,238 @@
+{
+ "order": 22,
+ "id": "H03",
+ "title": "My part of the care plan: daily sheet",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "What the plan asks of the carer, and what was done today",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every shift",
+ "keep": "As your national rules require",
+ "search": "care plan daily tasks carer tick done",
+ "how_to_use": [
+  "The nurse writes the tasks at the start of the week.",
+  "Put your initials only for care you gave yourself.",
+  "Write R for refused, and say what you tried in the notes."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "week_of",
+     "label": "Week of",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "tasks_written_by_nurse",
+     "label": "Tasks written by (nurse)",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "care_plan_dated",
+     "label": "Care plan dated",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "task_from_the_care_plan",
+     "label": "Task from the care plan",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "how_often",
+     "label": "How often",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "mon",
+     "label": "Mon",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "tue",
+     "label": "Tue",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "wed",
+     "label": "Wed",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "thu",
+     "label": "Thu",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "fri",
+     "label": "Fri",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "sat",
+     "label": "Sat",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "sun",
+     "label": "Sun",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 12,
+   "row_height_mm": 11
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "not_done_or_changed_why_and_what_i_tried",
+     "label": "Not done or changed: why, and what I tried",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "nurse_told",
+     "label": "Nurse told",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.6
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 11
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse, end of week"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "4 Jan 2027",
+   "A. Example",
+   "2 Jan 2027"
+  ],
+  [
+   [
+    "Walk to the dining room, 1 carer, frame",
+    "3 a day",
+    "CE CE DE",
+    "CE R DE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Snack at 11:00 and 15:00",
+    "2 a day",
+    "CE CE",
+    "CE CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "5 Jan, 13:00",
+    "Did not want to walk, knee sore. Offered again at 13:30, came in the wheelchair",
+    "13:35",
+    "CE"
+   ]
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "10 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Each task from the care plan, whether it was done, and why not if it was missed.",
+  "what_we_did": "The nurse copies the tasks from the plan once a week, so the carer sees only what is theirs to do."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R03"
+}

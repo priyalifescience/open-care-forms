@@ -1,6 +1,6 @@
 # Open Care Forms
 
-*Working name. Draft project, version 0.4, December 2026. 123 draft forms, two editions.*
+*Working name. Draft project, version 0.4, December 2026. 144 draft forms, two editions.*
 
 Free, open care forms for care homes in every EU country. A home adds its own name and logo, then fills in a form on the page, prints it to write on, types into a PDF, or changes it in Word. No login, and nothing is sent anywhere.
 
@@ -16,7 +16,7 @@ An open-source project by **Sreepriya Prasannan** and **Priya Life Science**.
 | **EU core** (`EU`) | Any EU country | Neutral wording. Each form has a box at the top for **your own national rule** and one for **how long to keep it** |
 | **Ireland** (`IE`) | Irish nursing homes | The Irish regulations (S.I. 415/2013 as amended), time limits, keeping periods, HIQA notifications and inspection findings in every form |
 
-Both editions have the same 123 forms, in the same order, with the same field keys, so software and training work across borders. A country gets its own edition when someone writes its profile and a registered nurse from that country reviews the forms. See [countries/README.md](countries/README.md).
+Both editions have the same 144 forms, in the same order, with the same field keys, so software and training work across borders. A country gets its own edition when someone writes its profile and a registered nurse from that country reviews the forms. See [countries/README.md](countries/README.md).
 
 [countries/registry.json](countries/registry.json) lists, for all 27 EU countries, who inspects care homes, the main law, and where to check a nurse's registration, with official sources. It was checked with AI research tools on 30 December 2026 and still needs a person to check it.
 
@@ -58,7 +58,9 @@ These come first because they match record problems inspectors often find, or st
 | Skin | R12 Pressure ulcer record |
 | Problems found at inspections | N01 Notification log, Q03 Complaint record, S01 Staff file checklist |
 
-The other 111 cover moving in and out, health, skin, risks, medicines, rights and choices, staff, fire, the building and kitchen, infection, complaints, data protection, running the centre and audits. The full list is in the handbook and on the website.
+**Each of the 12 has a day-to-day sheet for healthcare assistants** (H01 to H12), for example H03 "My part of the care plan" beside the care plan R03. With 16 more daily sheets they form a set of their own on the website, and one PDF to print.
+
+The other forms cover moving in and out, health, skin, risks, medicines, rights and choices, staff, fire, the building and kitchen, infection, complaints, data protection, running the centre and audits. The full list is in the handbook and on the website.
 
 ## Data protection
 

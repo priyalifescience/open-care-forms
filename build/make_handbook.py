@@ -192,6 +192,7 @@ def pdf(forms, path, formdir):
         if rb.get("findings"): S += [Paragraph("What we found in inspection reports", h3), Paragraph(esc(rb["findings"]), base)]
         S += [Paragraph("What the form must hold", h3), Paragraph(esc(rb["must_hold"]), base), Paragraph("What we did", h3), Paragraph(esc(rb["what_we_did"]), base),
               Paragraph("How to fill it in", h3)] + [Paragraph(esc(x), bul, bulletText=f"{i}.") for i, x in enumerate(f["how_to_use"], 1)]
+        if f.get("goes_with"): S.append(Paragraph(f"Goes with form {f['goes_with']}.", base))
         if f["also_reviewed_by"]: S.append(Paragraph(f"Before release this form also needs a review by: {', '.join(f['also_reviewed_by'])}.", base))
         S.append(Paragraph("Invented example", h3))
         kv = []
@@ -331,6 +332,7 @@ def word(forms, path):
         para("<b>What the form must hold.</b> " + rb["must_hold"]); para("<b>What we did.</b> " + rb["what_we_did"])
         para("<b>How to fill it in.</b>")
         for i, x in enumerate(f["how_to_use"], 1): q = para(f"{i}.  {x}"); q.paragraph_format.left_indent = Pt(12)
+        if f.get("goes_with"): para(f"Goes with form {f['goes_with']}.")
         if f["also_reviewed_by"]: para(f"Before release this form also needs a review by: {', '.join(f['also_reviewed_by'])}.")
         para("<b>Invented example.</b>"); kv = []
         for part in example_parts(f):

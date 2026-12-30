@@ -1,0 +1,263 @@
+{
+ "order": 38,
+ "id": "H04",
+ "title": "What I have noticed: carer's notes for the review",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: noticing and telling",
+ "purpose": "The carer's voice in the care plan review",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Before each care plan review",
+ "keep": "As your national rules require",
+ "search": "review care plan carer notes change noticed keyworker",
+ "how_to_use": [
+  "Fill it in with the other carers who know the person.",
+  "Give an example: what, when, how often.",
+  "Ask the person too: is there something they would like to change?"
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "review_on",
+     "label": "Review on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "filled_in_by",
+     "label": "Filled in by",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "i_have_cared_for_them_since",
+     "label": "I have cared for them since",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "daily_life",
+     "label": "Daily life",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "better_same_or_worse",
+     "label": "Better, same or worse",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "an_example_of_what_i_saw",
+     "label": "An example of what I saw",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Walking and moving",
+     "",
+     ""
+    ],
+    [
+     "Washing and dressing",
+     "",
+     ""
+    ],
+    [
+     "Eating and drinking",
+     "",
+     ""
+    ],
+    [
+     "Toilet",
+     "",
+     ""
+    ],
+    [
+     "Skin",
+     "",
+     ""
+    ],
+    [
+     "Pain",
+     "",
+     ""
+    ],
+    [
+     "Sleep",
+     "",
+     ""
+    ],
+    [
+     "Mood and memory",
+     "",
+     ""
+    ],
+    [
+     "Joining in, seeing people",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "what_works_well_and_should_stay_in_the_plan",
+   "label": "What works well, and should stay in the plan",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "what_does_not_work_and_my_idea",
+   "label": "What does not work, and my idea",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "what_the_person_says_they_want",
+   "label": "What the person says they want",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Healthcare assistant",
+    "Nurse who read it"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "1 April 2027",
+   "C. Example",
+   "January 2027"
+  ],
+  [
+   [
+    "Better",
+    "Now walks to the garden door"
+   ],
+   [
+    "Same",
+    ""
+   ],
+   [
+    "Better",
+    "Finishes her soup"
+   ],
+   [
+    "Same",
+    ""
+   ],
+   [
+    "Same",
+    "Clear"
+   ],
+   [
+    "Worse",
+    "Rubs her knee every evening"
+   ],
+   [
+    "Same",
+    ""
+   ],
+   [
+    "Better",
+    "Sings with the radio"
+   ],
+   [
+    "Better",
+    "Goes to the quiz"
+   ]
+  ],
+  "Radio on while dressing.",
+  "Pain in the evening. Could the walk be earlier?",
+  "\"I want to see the roses.\"",
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "28 March 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "29 March 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "What has got better, worse or stayed the same in daily life, with an example.",
+  "what_we_did": "Carers see the most, but are often not asked. This page goes into the review."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R04"
+}

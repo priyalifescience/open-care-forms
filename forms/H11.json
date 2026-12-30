@@ -1,0 +1,147 @@
+{
+ "order": 40,
+ "id": "H11",
+ "title": "Heard on the shift: concerns and compliments",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: noticing and telling",
+ "purpose": "Small worries caught early, and kind words passed on",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Whenever a resident or visitor tells you something",
+ "keep": "As your national rules require",
+ "search": "complaint concern compliment feedback listen family",
+ "how_to_use": [
+  "Listen, say sorry that it happened, and thank them for telling you.",
+  "Put it right at once if you can.",
+  "Tell the nurse the same day. If the person wants to complain, the nurse starts form Q03. Never talk them out of it."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "who_said_it",
+     "label": "Who said it",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "what_they_said_in_their_words",
+     "label": "What they said, in their words",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "concern_or_kind_word",
+     "label": "Concern or kind word",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_i_did",
+     "label": "What I did",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "nurse_told",
+     "label": "Nurse told",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "happy_now_next_step",
+     "label": "Happy now? Next step",
+     "required": false,
+     "width": 1.3
+    }
+   ],
+   "blank_rows": 10,
+   "row_height_mm": 19
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge, end of month"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "January 2027"
+  ],
+  [
+   [
+    "6 Jan, 15:00",
+    "Ann Example",
+    "\"Mum's blue cardigan is gone again.\"",
+    "Concern",
+    "Looked in the laundry, wrote it on F20",
+    "A. Example, 15:20",
+    "Found 7 Jan. Happy"
+   ],
+   [
+    "6 Jan, 17:30",
+    "Nora Example",
+    "\"That girl has lovely warm hands.\"",
+    "Kind word",
+    "Told D. Example",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "31 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "What was said, by whom, what was put right at once, and who was told.",
+  "what_we_did": "Many complaints begin as a small remark to a carer. This page catches the remark."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "Q03"
+}

@@ -30,13 +30,15 @@ m = copy.deepcopy(med); m.update(status="released", version="1.0", review=dict(n
 ok("a medicine form is refused without its specialists", problems(m))
 m["review"]["specialists"] = {w: "G. Example" for w in m["also_reviewed_by"]}
 ok("a medicine form is allowed with nurse and specialists", not problems(m))
-ok("there are 123 forms, 12 of them first", len(forms) == 123 and sum(f["set"] == "first" for f in forms) == 12)
+ok("there are 144 forms, 12 of them first", len(forms) == 144 and sum(f["set"] == "first" for f in forms) == 12)
 ok("a draft cannot call itself 1.0", problems(change(version="1.0")))
 ok("a released form can hide the nurse's name", "A. Example" not in stamp(change(status="released", version="1.0", review={**nurse, "publish_name": False})))
 ok("a real looking PPS number is refused", problems(change(purpose="1234567T")))
 ok("a real looking mobile number is refused", problems(change(purpose="087 123 4567")))
 ok("a claim of HIQA approval is refused", problems(change(purpose="Approved by HIQA")))
 ok("an example that does not fit the form is refused", problems(change(example=base["example"][1:])))
+
+ok("each of the first 12 forms has its own daily sheet", sorted(f["goes_with"] for f in forms if f.get("goes_with")) == sorted(f["id"] for f in forms if f["set"] == "first"))
 
 # The EU core edition
 use("EU"); core = load()

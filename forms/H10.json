@@ -1,0 +1,187 @@
+{
+ "order": 39,
+ "id": "H10",
+ "title": "I saw something: first report to the nurse",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: noticing and telling",
+ "purpose": "The facts, written down straight away by the person who was there",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "At once, after you have made the person safe and told the nurse",
+ "keep": "As your national rules require",
+ "search": "incident accident report witness fall harm tell nurse",
+ "how_to_use": [
+  "Keep people safe first. Call for help.",
+  "Tell the nurse in person, then write. Do not wait for the end of the shift.",
+  "Write only what you saw and heard yourself. Put spoken words in quotation marks."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "place",
+     "label": "Place",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "resident_or_person_room",
+     "label": "Resident or person, room",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "what_was_it",
+   "label": "What was it?",
+   "required": false,
+   "options": [
+    "Fall",
+    "Injury or mark",
+    "Choking",
+    "Sudden illness",
+    "Missing",
+    "Something said or done to a resident",
+    "Medicine",
+    "Fire or equipment",
+    "Nearly happened"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_i_saw_and_heard_in_order",
+   "label": "What I saw and heard, in order",
+   "required": false,
+   "height_mm": 32
+  },
+  {
+   "type": "text",
+   "key": "what_i_did",
+   "label": "What I did",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "who_else_was_there",
+     "label": "Who else was there",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "nurse_told_name_time",
+     "label": "Nurse told: name, time",
+     "required": false,
+     "width": 1.8
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "If you think someone is being harmed, tell the person in charge the same day. If it is about the person in charge, tell the provider or the safeguarding service. You must be able to speak up without being punished."
+  },
+  {
+   "type": "text",
+   "key": "nurse_what_i_found_and_what_i_did_next",
+   "label": "Nurse: what I found, and what I did next",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "forms_started_by_the_nurse_for_example_r13_r",
+     "label": "Forms started by the nurse (for example R13, R11, N01)",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "time_2",
+     "label": "Time",
+     "required": false,
+     "width": 0.7
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Healthcare assistant",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "8 Jan",
+   "16:12",
+   "Hall, by the front door",
+   "Peter Example (invented), 7"
+  ],
+  [
+   "Nearly happened"
+  ],
+  "Peter had his coat on and pushed the door. He said \"The boats are in.\" The door was locked.",
+  "Walked with him to the window. Made tea. Stayed until D. Example came.",
+  [
+   "D. Example, from 16:20",
+   "A. Example, 16:15"
+  ],
+  "Calm. No injury. Added to his plan: a walk before 16:00.",
+  [
+   "R51 part A checked",
+   "16:40"
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "8 Jan 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "8 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "What was seen and heard, when, where, who was there, and who was told.",
+  "what_we_did": "Only facts are asked for. The nurse decides what must be reported outside the home."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "N01"
+}

@@ -1,0 +1,128 @@
+{
+ "order": 23,
+ "id": "H05",
+ "title": "Carer's daily notes",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "The day in the carer's own words",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every shift, before you go home",
+ "keep": "As your national rules require",
+ "search": "notes daily carer record diary shift",
+ "how_to_use": [
+  "Write what you saw, heard and did. Not what you think of it.",
+  "Do not write \"fine\" or \"all care given\". Say what happened.",
+  "Put anything worrying in the last column, and tell the nurse before you write."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Think of: mood and sleep. Food and drink. Moving. Toilet. Skin and pain. Visitors, and what they enjoyed."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_shift",
+     "label": "Date, shift",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "how_they_were_what_they_did_and_said",
+     "label": "How they were, what they did and said",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "what_was_different_from_usual",
+     "label": "What was different from usual",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "nurse_told_name_time",
+     "label": "Nurse told: name, time",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "name_initials",
+     "label": "Name, initials",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "blank_rows": 9,
+   "row_height_mm": 23
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "5 Jan, day",
+    "Woke at 8, tea first. Washed her own face. Walked to dinner with the frame, ate all the soup. Ann visited at 3. Laughed at old photos.",
+    "Rubbed her left knee after the walk",
+    "A. Example, 13:35",
+    "C. Example"
+   ],
+   [
+    "5 Jan, evening",
+    "Listened to the radio. In bed at 9.",
+    "Nothing",
+    "",
+    "D. Example"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "How the person was, what they did and said, what was different, and who was told.",
+  "what_we_did": "Gives five short prompts, because a blank page often ends up as \"all care given\"."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R05"
+}

@@ -1,0 +1,408 @@
+{
+ "order": 37,
+ "id": "H15",
+ "title": "Start and end of shift checks",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: running the shift",
+ "purpose": "A safe floor when you come in, and when you leave",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "At the start and end of every shift",
+ "keep": "As your national rules require",
+ "search": "shift checklist safety start end floor equipment",
+ "how_to_use": [
+  "Walk the whole unit. Do not tick from the desk.",
+  "Fix it at once, or write it below and tell the nurse.",
+  "Do the end check with a carer from the next shift."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "week_of",
+     "label": "Week of",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "shift",
+     "label": "Shift",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Write S for start and E for end, with your initials."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "mon",
+     "label": "Mon",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "tue",
+     "label": "Tue",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "wed",
+     "label": "Wed",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "thu",
+     "label": "Thu",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "fri",
+     "label": "Fri",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "sat",
+     "label": "Sat",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "sun",
+     "label": "Sun",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "rows": [
+    [
+     "Every resident seen, and where they are",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Call bells in reach and working",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Floors dry and clear, lights on",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Exits and fire doors clear",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Hoists charged, slings in place",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Beds low, brakes on",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fresh water in each room",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Cleaning products locked away",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Gloves, aprons, gel, pads filled up",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bins and laundry taken out",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Doors, windows and alarms",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Notes written, nurse told",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "what_was_wrong",
+     "label": "What was wrong",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "what_i_did_who_was_told",
+     "label": "What I did, who was told",
+     "required": false,
+     "width": 2.4
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 11
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "4 Jan 2027",
+   "Day"
+  ],
+  [
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "S E CE",
+    "S CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "4 Jan",
+    "Hoist 1 not charged",
+    "Charged, used hoist 2, told A. Example"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Each safety check, at the start and the end, and what was wrong.",
+  "what_we_did": "One page for one week, so that a gap is easy to see."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

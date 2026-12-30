@@ -1,0 +1,281 @@
+{
+ "order": 33,
+ "id": "H07",
+ "title": "Shift plan: who does what",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: running the shift",
+ "purpose": "Every resident and every job has a name beside it",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse in charge",
+ "when": "At the start of each shift",
+ "keep": "As your national rules require",
+ "search": "allocation shift plan staff rooms breaks tasks",
+ "how_to_use": [
+  "Fill it in at handover, with everyone there.",
+  "Give new and agency staff a buddy.",
+  "Say who answers the bells while others are on a break."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "shift",
+     "label": "Shift",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "nurse_in_charge_phone",
+     "label": "Nurse in charge, phone",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "first_aid_and_fire_lead",
+     "label": "First aid and fire lead",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "carer",
+     "label": "Carer",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "rooms",
+     "label": "Rooms",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "needs_two_staff_rooms",
+     "label": "Needs two staff (rooms)",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "special_jobs",
+     "label": "Special jobs",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "break_covered_by",
+     "label": "Break, covered by",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "blank_rows": 7,
+   "row_height_mm": 13
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "job_for_this_shift",
+     "label": "Job for this shift",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "done_at",
+     "label": "Done at",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Drinks round, morning and afternoon",
+     "",
+     ""
+    ],
+    [
+     "Turns, as in R41",
+     "",
+     ""
+    ],
+    [
+     "Baths and showers",
+     "",
+     ""
+    ],
+    [
+     "Dining room help",
+     "",
+     ""
+    ],
+    [
+     "Activity or walk",
+     "",
+     ""
+    ],
+    [
+     "Appointments, visitors expected",
+     "",
+     ""
+    ],
+    [
+     "Safety checks (H15)",
+     "",
+     ""
+    ],
+    [
+     "Laundry, bins, stock",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 9
+  },
+  {
+   "type": "text",
+   "key": "watch_today_residents_at_risk_and_why",
+   "label": "Watch today: residents at risk, and why",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "5 Jan",
+   "Day",
+   "A. Example, 000",
+   "B. Example"
+  ],
+  [
+   [
+    "C. Example",
+    "1 to 6",
+    "2, 5",
+    "Drinks round",
+    "11:00, D. Example"
+   ],
+   [
+    "E. Example, agency",
+    "7 to 10",
+    "9",
+    "Buddy: C. Example",
+    "11:30, C. Example"
+   ]
+  ],
+  [
+   [
+    "C. Example",
+    "10:30, 15:00"
+   ],
+   [
+    "D. Example",
+    ""
+   ],
+   [
+    "C. Example",
+    "11:00"
+   ],
+   [
+    "All",
+    ""
+   ],
+   [
+    "D. Example",
+    "14:00"
+   ],
+   [
+    "Room 4, dentist 14:30",
+    ""
+   ],
+   [
+    "D. Example",
+    "07:30"
+   ],
+   [
+    "E. Example",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "Room 7: may try to leave after 16:00.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "5 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Which carer looks after which residents, the special jobs, and the breaks.",
+  "what_we_did": "Breaks are planned with cover, so that the floor is never empty."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "S11"
+}

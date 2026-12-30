@@ -1,0 +1,182 @@
+{
+ "order": 34,
+ "id": "H08",
+ "title": "Meals and drinks round",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: running the shift",
+ "purpose": "Who ate and drank well today, and who did not",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every meal and drinks round",
+ "keep": "As your national rules require",
+ "search": "meals drinks round dining fluids breakfast dinner tea",
+ "how_to_use": [
+  "The nurse checks the diet column against form R53 every day.",
+  "Check the name, the diet and the thickness before you give anything.",
+  "Write all, half, little or none. Tell the nurse about little or none twice in a row."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "diets_checked_by_nurse",
+     "label": "Diets checked by (nurse)",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "room_initials",
+     "label": "Room, initials",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "diet_thickness_help_allergy",
+     "label": "Diet, thickness, help, allergy",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "breakfast",
+     "label": "Breakfast",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "drink",
+     "label": "Drink",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "dinner",
+     "label": "Dinner",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "drink_2",
+     "label": "Drink",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "tea",
+     "label": "Tea",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "drink_3",
+     "label": "Drink",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "supper",
+     "label": "Supper",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "worry_nurse_told",
+     "label": "Worry, nurse told",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "blank_rows": 18,
+   "row_height_mm": 10
+  },
+  {
+   "type": "note",
+   "text": "Sit down when you help someone to eat. One person at a time. Never rush. Stop at once if they cough or their voice sounds wet."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Healthcare assistant"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "5 Jan 2027",
+   "A. Example"
+  ],
+  [
+   [
+    "4, NE",
+    "Normal, meat cut up",
+    "All",
+    "All",
+    "All",
+    "Half",
+    "Half",
+    "All",
+    "Tea",
+    ""
+   ],
+   [
+    "7, PE",
+    "Normal",
+    "Little",
+    "Half",
+    "None",
+    "Little",
+    "",
+    "",
+    "",
+    "A. Example, 13:30"
+   ]
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "5 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "For each resident: what they need, how much they took, and who needs a nurse to look.",
+  "what_we_did": "Shows a whole unit on one page. Anyone who eats or drinks little moves on to their own chart, R21."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R21"
+}

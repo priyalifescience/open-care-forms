@@ -1,0 +1,197 @@
+{
+ "order": 24,
+ "id": "H06",
+ "title": "Bath and shower record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "A safe, pleasant wash, and what the skin looks like",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Each bath or shower",
+ "keep": "As your national rules require",
+ "search": "bath shower wash hair water temperature skin",
+ "how_to_use": [
+  "Check the water with a thermometer before the person gets in. Do not trust your hand.",
+  "Never leave a person alone in the bath if the plan says to stay.",
+  "Look at the whole skin, and tell the nurse about any mark."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "likes_bath_shower_or_wash",
+     "label": "Likes: bath, shower or wash",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "day_and_time_they_prefer",
+     "label": "Day and time they prefer",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "man_or_woman_to_help",
+     "label": "Man or woman to help?",
+     "required": false,
+     "width": 1.2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "highest_water_temperature_in_our_policy",
+     "label": "Highest water temperature in our policy",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "staff_and_equipment",
+     "label": "Staff and equipment",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "water_measured",
+     "label": "Water, measured",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "bath_shower_or_wash",
+     "label": "Bath, shower or wash",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "hair_nails",
+     "label": "Hair, nails",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "skin_any_mark_and_where",
+     "label": "Skin: any mark, and where",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "refused_what_i_tried",
+     "label": "Refused? What I tried",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "nurse_told",
+     "label": "Nurse told",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.6
+    }
+   ],
+   "blank_rows": 15,
+   "row_height_mm": 12
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Shower",
+   "Morning, Tue and Fri",
+   "Woman"
+  ],
+  [
+   "As in our policy",
+   "1, shower chair"
+  ],
+  [
+   [
+    "5 Jan, 09:30",
+    "In limits",
+    "Shower",
+    "Washed",
+    "Small bruise, left arm",
+    "",
+    "10:00",
+    "CE"
+   ],
+   [
+    "8 Jan, 09:30",
+    "",
+    "Wash",
+    "",
+    "Bruise fading",
+    "Too cold today. Warm wash in bed",
+    "10:15",
+    "CE"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "The date, the water temperature, how the person liked it, and the skin.",
+  "what_we_did": "Water temperature comes first on every line, because hot water can cause serious burns."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R23"
+}

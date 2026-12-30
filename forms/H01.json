@@ -1,0 +1,241 @@
+{
+ "order": 20,
+ "id": "H01",
+ "title": "Know my resident: one-page guide",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "The things a carer must know before starting care",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Made on admission; the nurse checks it whenever the care plan changes",
+ "keep": "As your national rules require",
+ "search": "carer guide know resident quick profile new staff",
+ "how_to_use": [
+  "Read it before you go into the room for the first time.",
+  "Keep it where only staff can see it.",
+  "Tell the nurse if anything here is no longer true."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "likes_to_be_called",
+     "label": "Likes to be called",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "language_hearing_sight",
+     "label": "Language, hearing, sight",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "glasses_hearing_aid_dentures",
+     "label": "Glasses, hearing aid, dentures",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "safety_first_allergies_choking_falls_skin_le",
+   "label": "SAFETY FIRST: allergies, choking, falls, skin, leaving the building",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "helping_with",
+     "label": "Helping with",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "can_do_alone",
+     "label": "Can do alone",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "how_i_help_and_how_many_staff",
+     "label": "How I help, and how many staff",
+     "required": false,
+     "width": 2.3
+    }
+   ],
+   "rows": [
+    [
+     "Moving",
+     "",
+     ""
+    ],
+    [
+     "Washing and dressing",
+     "",
+     ""
+    ],
+    [
+     "Toilet",
+     "",
+     ""
+    ],
+    [
+     "Eating and drinking",
+     "",
+     ""
+    ],
+    [
+     "Mouth care",
+     "",
+     ""
+    ],
+    [
+     "At night",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "what_makes_a_good_day_what_to_talk_about",
+   "label": "What makes a good day. What to talk about",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "text",
+   "key": "what_upsets_them_and_what_helps",
+   "label": "What upsets them, and what helps",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "family_contact",
+     "label": "Family contact",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "nurse_who_checked_this",
+     "label": "Nurse who checked this",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    }
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Nora",
+   "English. Hard of hearing, stand on her right",
+   "Glasses, left hearing aid, upper denture"
+  ],
+  "No allergies known. Falls: frame and shoes, every time.",
+  [
+   [
+    "Walks with a frame",
+    "1, beside her"
+   ],
+   [
+    "Face and hands",
+    "1, for back and feet"
+   ],
+   [
+    "Tells you when",
+    "1, walk with her"
+   ],
+   [
+    "Yes",
+    "Cut up the meat"
+   ],
+   [
+    "Holds the brush",
+    "Set it up"
+   ],
+   [
+    "Uses the bell",
+    "Light on"
+   ]
+  ],
+  "The radio, her school, roses.",
+  "Loud television. Sit with her, go slowly.",
+  [
+   "Ann, daughter",
+   "A. Example",
+   "2 Jan"
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "How to greet and help the person, what keeps them safe, and what they like.",
+  "what_we_did": "Kept to what a carer needs in the first minute. The full summary is R37."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R37"
+}

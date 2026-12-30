@@ -30,7 +30,8 @@ await cdp.send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath:
 // Home page
 await p.goto(url);
 const cnt = async () => (await p.$$('.f')).length, need = v => p.select('#need', v);
-ok('home starts with the first 12', await cnt() === 12);
+ok('home starts with the first 12 and the daily sheets', await cnt() === forms.filter(f => f.set !== 'more').length && (await p.$$eval('.part', e => e.map(x => x.textContent)))[0] === 'Start with these 12');
+await need('daily'); ok('daily sheets on their own', await cnt() === forms.filter(f => f.set === 'daily').length);
 for (const g of new Set(forms.filter(f => f.set === 'more').map(f => f.group))) { await need(g); ok('group ' + g, await cnt() === forms.filter(f => f.set === 'more' && f.group === g).length); }
 await need('all'); ok('all forms listed', await cnt() === forms.length);
 await p.type('#q', 'hospital');

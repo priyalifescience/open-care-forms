@@ -1,0 +1,199 @@
+{
+ "order": 31,
+ "id": "H20",
+ "title": "Comfort care in the last days",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [
+  "palliative care nurse"
+ ],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "Gentle care for the person, and for the family",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "At each visit, when the nurse has started this plan",
+ "keep": "As your national rules require",
+ "search": "end of life dying comfort palliative last days family",
+ "how_to_use": [
+  "The nurse tells you what is in the plan, and what the person wished for (R18).",
+  "Speak to the person even if they do not answer. They may hear you.",
+  "Call the nurse at once for pain, fear, noisy or hard breathing, or if you are not sure."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_matters_to_them_now_people_faith_music",
+   "label": "What matters to them now: people, faith, music, light, touch",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "calm_no_pain",
+     "label": "Calm, no pain?",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "mouth_moist_lips",
+     "label": "Mouth moist, lips",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "position_skin",
+     "label": "Position, skin",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "clean_and_dry",
+     "label": "Clean and dry",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "what_i_did_or_said",
+     "label": "What I did, or said",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "nurse_called",
+     "label": "Nurse called",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.6
+    }
+   ],
+   "blank_rows": 13,
+   "row_height_mm": 13
+  },
+  {
+   "type": "ticks",
+   "key": "for_the_family",
+   "label": "For the family",
+   "required": false,
+   "options": [
+    "Told they can stay",
+    "Chair, blanket, food, tea",
+    "Private time",
+    "Knows who to ask",
+    "Wants to be called at night",
+    "Wants to help with care"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_the_family_said_or_asked_nurse_told",
+   "label": "What the family said or asked. Nurse told",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Mary Example (invented)",
+   "11",
+   "EX-003"
+  ],
+  "Her son. A window open. Soft Irish music.",
+  [
+   [
+    "9 Jan, 20:00",
+    "Yes",
+    "Done",
+    "Left side, clear",
+    "Yes",
+    "Held her hand, told her that Tom is on his way",
+    "",
+    "DE"
+   ],
+   [
+    "9 Jan, 21:15",
+    "Frowning",
+    "Done",
+    "Moved to back",
+    "Yes",
+    "Stayed with her",
+    "21:16, came at once",
+    "DE"
+   ]
+  ],
+  [
+   "Told they can stay",
+   "Chair, blanket, food, tea",
+   "Wants to be called at night"
+  ],
+  "Tom asked if she can hear him. Nurse talked with him at 21:30.",
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "9 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Each comfort need, what was done, and what the family needs.",
+  "what_we_did": "Covers the carer's part only. Medicines and decisions stay with the nurse and doctor."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

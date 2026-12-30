@@ -1,0 +1,368 @@
+{
+ "order": 27,
+ "id": "H16",
+ "title": "Room, bed and equipment: weekly check",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "A clean, safe room that feels like home",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Once a week, with the resident",
+ "keep": "As your national rules require",
+ "search": "room bed linen mattress wheelchair clean weekly",
+ "how_to_use": [
+  "Ask first. It is the person's home.",
+  "Do it with them, and put things back where they want them.",
+  "Take a broken item away, and tell the person in charge."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "week_1",
+     "label": "Week 1",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "week_2",
+     "label": "Week 2",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "week_3",
+     "label": "Week 3",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "week_4",
+     "label": "Week 4",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "week_5",
+     "label": "Week 5",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Date, initials",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bed linen changed",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Mattress clean, no tears. Cushion too",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bed goes up and down, brakes hold",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bed rails fit well, if used (R50)",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bell and light work",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Floor clear, no loose rug or wire",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Frame or stick: rubber feet not worn",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Wheelchair: brakes, footrests, tyres, clean",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Glasses clean, hearing aid battery",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Wardrobe tidy, clothes marked",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Old food removed from room and fridge",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Window opens only as far as allowed",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 9.5
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "broken_or_missing",
+     "label": "Broken or missing",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "told_and_repaired_on",
+     "label": "Told, and repaired on",
+     "required": false,
+     "width": 2
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 10
+  },
+  {
+   "type": "text",
+   "key": "what_the_person_would_like_to_change_in_the",
+   "label": "What the person would like to change in the room",
+   "required": false,
+   "height_mm": 13
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "5 Jan CE",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Worn",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "5 Jan",
+    "Rubber feet on the frame",
+    "M. Example, new ones on 5 Jan"
+   ]
+  ],
+  "Her chair nearer to the window."
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Each part of the room and the person's own equipment, and what needs repair.",
+  "what_we_did": "Includes the things that are often missed: rubber feet, wheelchair brakes, hearing aid batteries."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

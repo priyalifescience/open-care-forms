@@ -180,5 +180,5 @@ def pack(forms, data, path):
 def make(forms, out):
     out.mkdir(parents=True, exist_ok=True); data = {f["id"]: Page(f, best(f)).make() for f in forms}
     for i, (b, _, _) in data.items(): (out / f"{i}.pdf").write_bytes(b)
-    pack(forms, data, out / "all-forms.pdf"); pack([f for f in forms if f["set"] == "first"], data, out / "first-12-forms.pdf")
+    pack(forms, data, out / "all-forms.pdf"); pack([f for f in forms if f["set"] == "first"], data, out / "first-12-forms.pdf"); pack([f for f in forms if f["set"] == "daily"], data, out / "daily-sheets-healthcare-assistants.pdf")
     return {i: (p, n) for i, (_, p, n) in data.items()}

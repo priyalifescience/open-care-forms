@@ -1,0 +1,336 @@
+{
+ "order": 21,
+ "id": "H02",
+ "title": "Hospital bag and escort sheet",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "What to pack, and what the carer who goes along writes down",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Each time a resident goes to hospital or an appointment",
+ "keep": "As your national rules require",
+ "search": "hospital bag escort appointment ambulance pack",
+ "how_to_use": [
+  "The nurse gives you the transfer papers. You do not write them.",
+  "Tick what goes, and tick it again when it is back.",
+  "Write down what staff at the hospital tell you, with their name."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "going_to",
+     "label": "Going to",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "left_at",
+     "label": "Left at",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "went_with",
+     "label": "Went with",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "pack",
+     "label": "Pack",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "went",
+     "label": "Went",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "came_back",
+     "label": "Came back",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "notes",
+     "label": "Notes",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "rows": [
+    [
+     "Papers from the nurse, in a closed envelope",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Glasses",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Hearing aid and battery",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Dentures in a named pot",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Frame, stick or wheelchair",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicines, if the nurse says so",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Nightclothes, slippers, wash bag",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Pads",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Phone, charger, small comfort item",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Food or drink, if allowed",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 9
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "what_happened_or_what_i_was_told_and_by_whom",
+     "label": "What happened, or what I was told, and by whom",
+     "required": false,
+     "width": 4
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 12
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "back_at",
+     "label": "Back at",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "how_they_are_now",
+     "label": "How they are now",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "papers_given_to_nurse_time",
+     "label": "Papers given to nurse, time",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Healthcare assistant",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Example Hospital, X-ray",
+   "7 Jan",
+   "09:30",
+   "C. Example"
+  ],
+  [
+   [
+    "Yes",
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    "Yes",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Wearing them"
+   ],
+   [
+    "Yes",
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "",
+    "Nurse gave them at 08:00"
+   ],
+   [
+    "No",
+    "",
+    ""
+   ],
+   [
+    "Yes",
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "",
+    ""
+   ],
+   [
+    "Yes",
+    "",
+    "Eaten"
+   ]
+  ],
+  [
+   [
+    "10:40",
+    "X-ray done. Radiographer: results go to Dr Example"
+   ]
+  ],
+  [
+   "12:15",
+   "Tired, cheerful, no pain",
+   "12:20, A. Example"
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "7 Jan 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "7 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "What went with the person, what happened, and what came back.",
+  "what_we_did": "Has a line for each thing that is often lost: glasses, hearing aid, dentures."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R16"
+}

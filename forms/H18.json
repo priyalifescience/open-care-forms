@@ -1,0 +1,183 @@
+{
+ "order": 29,
+ "id": "H18",
+ "title": "Mood and wellbeing diary",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "How the person feels, and what lifts them",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every day, for as long as the plan says",
+ "keep": "As your national rules require",
+ "search": "mood wellbeing sad lonely sleep emotion diary",
+ "how_to_use": [
+  "Ask \"How are you today?\", and wait for the answer.",
+  "Write the person's words.",
+  "Tell the nurse the same day if they are low for several days, stop eating, or say that life is not worth living. If they talk of ending their life, do not leave them alone, and call the nurse at once."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "what_usually_lifts_them",
+     "label": "What usually lifts them",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "good_company",
+     "label": "Good company",
+     "required": false,
+     "width": 1.8
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "mood_happy_calm_sad_worried_angry",
+     "label": "Mood: happy, calm, sad, worried, angry",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "what_they_said_or_how_it_showed",
+     "label": "What they said, or how it showed",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "sleep",
+     "label": "Sleep",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "company_activity",
+     "label": "Company, activity",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "nurse_told",
+     "label": "Nurse told",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.6
+    }
+   ],
+   "blank_rows": 14,
+   "row_height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "what_i_see_over_these_two_weeks",
+   "label": "What I see over these two weeks",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "The radio, singing, the garden",
+   "Ann, Peter at the quiz"
+  ],
+  [
+   [
+    "5 Jan",
+    "Happy",
+    "Sang while dressing",
+    "Good",
+    "Ann visited",
+    "",
+    "CE"
+   ],
+   [
+    "6 Jan",
+    "Sad",
+    "\"Joe's birthday today.\"",
+    "Woke twice",
+    "Looked at photos together",
+    "A. Example",
+    "CE"
+   ]
+  ],
+  "Sad days are around family dates. Plan something kind for them.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "18 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Mood, sleep, company and joy each day, and any change.",
+  "what_we_did": "Uses plain words, not a score. A slow change is easy to miss from one shift to the next."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

@@ -1,0 +1,376 @@
+{
+ "order": 25,
+ "id": "H09",
+ "title": "Daily skin check",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "A quick look every day, so that a sore is found early",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every day, during the morning wash",
+ "keep": "As your national rules require",
+ "search": "skin check pressure sore red heel bottom daily",
+ "how_to_use": [
+  "Look and feel. On darker skin, look for a change in colour, heat, swelling or hardness.",
+  "Press gently on a red place. If it does not fade, tell the nurse at once, and keep the person off it.",
+  "Do not rub a red place."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "week_of",
+     "label": "Week of",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "places_to_watch_most_nurse",
+     "label": "Places to watch most (nurse)",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "look_at",
+     "label": "Look at",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "mon",
+     "label": "Mon",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "tue",
+     "label": "Tue",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "wed",
+     "label": "Wed",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "thu",
+     "label": "Thu",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "fri",
+     "label": "Fri",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "sat",
+     "label": "Sat",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "sun",
+     "label": "Sun",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Back of head, ears",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Shoulders, elbows",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Lower back, bottom",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Hips",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Skin folds, groin, under breasts",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Knees, ankles",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Heels, toes",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Under tubes, glasses, mask, splint",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Checked by (initials)",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "note",
+   "text": "Write: OK, R (red, fades), RR (red, does not fade), B (broken), D (dry), M (moist, sore). For RR or B, tell the nurse at once."
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "where_and_what_i_saw",
+     "label": "Where, and what I saw",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "nurse_told_name_time",
+     "label": "Nurse told: name, time",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "what_the_nurse_asked_me_to_do",
+     "label": "What the nurse asked me to do",
+     "required": false,
+     "width": 2
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 12
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "4 Jan 2027",
+   "Left hip, heels"
+  ],
+  [
+   [
+    "OK",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "R",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "OK",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "CE",
+    "CE",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "5 Jan, 09:00",
+    "Left hip pink, faded in 10 minutes",
+    "A. Example, 09:15",
+    "Keep off the left side today"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "Each place that takes pressure, what it looks like, and who was told.",
+  "what_we_did": "Lists the places in the order of a morning wash, from head to heel."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": "R12"
+}

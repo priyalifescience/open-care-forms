@@ -1,0 +1,175 @@
+{
+ "order": 28,
+ "id": "H17",
+ "title": "Walking and exercise record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: caring for one person",
+ "purpose": "A little every day, to stay strong",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every day, as the plan says",
+ "keep": "As your national rules require",
+ "search": "walk exercise movement strength physiotherapy",
+ "how_to_use": [
+  "The nurse or physiotherapist writes the plan first.",
+  "Check shoes, frame, glasses, and a clear way.",
+  "Stop, let them sit, and call the nurse if they have chest pain, are dizzy or very short of breath."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "what_i_want_to_be_able_to_do",
+     "label": "What I want to be able to do",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "plan_set_by_date",
+     "label": "Plan set by, date",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "the_plan_what_how_far_or_how_many_how_often",
+   "label": "The plan: what, how far or how many, how often, how many staff",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "what_we_did",
+     "label": "What we did",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "how_far_how_many",
+     "label": "How far, how many",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "help_staff_frame",
+     "label": "Help: staff, frame",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "how_they_felt_any_pain",
+     "label": "How they felt, any pain",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.6
+    }
+   ],
+   "blank_rows": 18,
+   "row_height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse or physiotherapist, monthly"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Walk to the rose garden",
+   "Physio Example, 4 Jan"
+  ],
+  "Walk to the dining room 3 times a day. Stand up from the chair 5 times, twice a day. 1 carer.",
+  [
+   [
+    "5 Jan, 12:50",
+    "Walk to dinner",
+    "20 metres",
+    "1, frame",
+    "Good. Knee sore after",
+    "CE"
+   ],
+   [
+    "5 Jan, 15:30",
+    "Stand up and sit",
+    "5",
+    "1",
+    "Laughed",
+    "CE"
+   ]
+  ],
+  [
+   [
+    "Physio Example",
+    "(signed on paper)",
+    "1 Feb 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "The goal, each walk or exercise, the help needed, and how the person felt.",
+  "what_we_did": "Starts with the person's own goal, because people walk further when they have a reason."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

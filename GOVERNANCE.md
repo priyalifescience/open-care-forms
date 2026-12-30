@@ -79,6 +79,7 @@ Some forms also need a specialist. Add each one to `review`, for example `"speci
 | D11 CCTV and monitoring check | data protection adviser |
 | D12 Yearly data protection audit | data protection adviser |
 | Q09 Audit: medicines | pharmacist |
+| H20 Comfort care in the last days | palliative care nurse |
 
 If the nurse does not want to be named, the name must not be in this public folder at all. Write "Name kept by the project lead", and set `publish_name` to `false`.
 

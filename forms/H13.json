@@ -1,0 +1,159 @@
+{
+ "order": 36,
+ "id": "H13",
+ "title": "Comfort round",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "daily",
+ "also_reviewed_by": [],
+ "group": "Healthcare assistant: running the shift",
+ "purpose": "A short visit to each person, again and again through the day",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "At the times your unit sets",
+ "keep": "As your national rules require",
+ "search": "comfort round intentional rounding hourly check bell reach",
+ "how_to_use": [
+  "Go in, say your name, and look.",
+  "Ask: pain? toilet? thirsty? comfortable? Is the bell in reach? Anything else?",
+  "Write the real time and your initials. Never fill in a round that you did not do."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "round_every",
+     "label": "Round every",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "not_to_be_woken_rooms",
+     "label": "Not to be woken (rooms)",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Each time: pain, toilet, drink, position, bell and glasses in reach, floor clear."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "room_initials",
+     "label": "Room, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time_initials",
+     "label": "Time, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time_initials_2",
+     "label": "Time, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time_initials_3",
+     "label": "Time, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time_initials_4",
+     "label": "Time, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time_initials_5",
+     "label": "Time, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time_initials_6",
+     "label": "Time, initials",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "needed_help_nurse_told",
+     "label": "Needed help, nurse told",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "blank_rows": 19,
+   "row_height_mm": 10
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "5 Jan 2027",
+   "2 hours",
+   "None"
+  ],
+  [
+   [
+    "4, NE",
+    "08:05 CE",
+    "10:00 CE",
+    "12:10 CE",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "7, PE",
+    "08:10 CE",
+    "10:05 CE",
+    "12:15 CE",
+    "",
+    "",
+    "",
+    "10:05, headache, A. Example"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. This sheet helps a healthcare assistant with daily work. It does not replace the nurse's record or the care plan.",
+  "findings": null,
+  "must_hold": "For each room and each round: the person was seen, asked and left comfortable.",
+  "what_we_did": "Asks the same six things each time, so that bells ring less and falls are fewer."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ],
+ "goes_with": null
+}

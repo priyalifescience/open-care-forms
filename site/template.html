@@ -63,7 +63,7 @@ const $=s=>document.querySelector(s);
 const E=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p){if(p[a]===false||p[a]==null)continue;a==='class'?e.className=p[a]:a.startsWith('on')?e[a]=p[a]:e.setAttribute(a,p[a]===true?'':p[a])}e.append(...k.flat(9).filter(x=>x!=null&&x!==false));return e};
 document.documentElement.lang=D.ed.code==='IE'?'en-IE':'en';const F=D.forms,form=id=>F.find(f=>f.id===id),live=F.filter(f=>f.status!=='withdrawn'),done=F.filter(f=>f.status==='released').length;
 const C0=()=>({col:'#86bc24',nm:'',ft:'',lg:'',lw:0,lh:0,pre:'',by:'',on:'',mo:12,iss:{},rule:{},kf:{}}),KEY='open-care-forms-'+D.ed.code;let C=C0(),V={},dirty=false,find='',need='first',example=false,RV={};
-const PARTS=[['first','Start with these '+live.filter(f=>f.set==='first').length,'Chosen first, because they match record problems we read about or are used every day.'],['more','More forms','For the rest of the work in a care home.']];
+const PARTS=[['first','Start with these '+live.filter(f=>f.set==='first').length,'Chosen first, because they match record problems we read about or are used every day.'],['daily','Every day: sheets for healthcare assistants','One day-to-day sheet for each of the 12 forms above, and more for the rest of the shift. They are short, and in plain words.'],['more','More forms','For the rest of the work in a care home.']];
 try{C=Object.assign(C,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(C));return true}catch(e){return false}};
 const day=d=>new Date(d+'T12:00:00').toLocaleDateString('en-IE',{day:'numeric',month:'long',year:'numeric'});
@@ -264,8 +264,8 @@ function control(after){const box=(id,l,k,type='text',extra={})=>{const e=E('inp
 const P={
  '':()=>{const box=E('div',{id:'list'}),n=E('p',{class:'hint',id:'count',role:'status'});let hit=[];
   const s=E('input',{type:'search',id:'q',placeholder:'Try: care plan, hospital, complaint',autocomplete:'off'});s.value=find;
-  const c=E('select',{id:'need'},[['first',PARTS[0][1]],['all',`All ${live.length} forms`],...[...new Set(live.filter(f=>f.set==='more').map(f=>f.group))].map(g=>[g,g])].map(([v,t])=>E('option',{value:v,selected:v===need},t)));
-  const draw=()=>{find=s.value;need=c.value;const w=find.toLowerCase().split(/\s+/).filter(Boolean);hit=live.filter(f=>(w.length||need==='all'||f.set===need||(f.set==='more'&&f.group===need))&&w.every(x=>[f.id,f.title,f.purpose,f.group,f.reference,f.search].join(' ').toLowerCase().includes(x)));
+  const c=E('select',{id:'need'},[['first','Start here: the first 12 and the daily sheets'],['daily','Daily sheets for healthcare assistants'],['all',`All ${live.length} forms`],...[...new Set(live.filter(f=>f.set==='more').map(f=>f.group))].map(g=>[g,g])].map(([v,t])=>E('option',{value:v,selected:v===need},t)));
+  const draw=()=>{find=s.value;need=c.value;const w=find.toLowerCase().split(/\s+/).filter(Boolean);hit=live.filter(f=>(w.length||need==='all'||f.set===need||(need==='first'&&f.set==='daily')||(f.set==='more'&&f.group===need))&&w.every(x=>[f.id,f.title,f.purpose,f.group,f.reference,f.search].join(' ').toLowerCase().includes(x)));
    n.textContent=`${hit.length} of ${live.length} forms shown.`+(w.length?' The search looks in all forms.':'');box.replaceChildren(...PARTS.filter(p=>hit.some(f=>f.set===p[0])).flatMap(p=>[E('h2',{class:'part'},p[1]),E('p',{},p[2]),...[...new Set(hit.filter(f=>f.set===p[0]).map(f=>f.group))].map(g=>E('section',{class:'grp'},E('h3',{style:'font-size:19px'},g),hit.filter(f=>f.set===p[0]&&f.group===g).map(f=>E('div',{class:'f'},E('span',{class:'id'},f.id),E('div',{},E('a',{href:'#/form/'+f.id},f.title),E('p',{},f.purpose+'.')),pill(f)))))]));
    if(!hit.length)box.append(E('p',{},'Nothing found. Try a shorter word.'))};
   s.oninput=c.onchange=draw;draw();
@@ -282,6 +282,7 @@ const P={
      E('p',{class:'hint'},"A filled-in form holds private details. Save it only where your centre keeps residents' and staff records."),E('p',{class:'msg',id:'msg',role:'status'})],
    E('div',{class:'two'},E('div',{},sw,hold,E('div',{style:'margin-top:26px'},own(f,show),centre(show))),E('aside',{},
     E('h2',{},'About this form'),E('dl',{},E('dt',{},'Status'),E('dd',{},pill(f),` Version ${f.version}, ${day(f.date)}`),f.review&&f.review.publish_name&&[E('dt',{},'Reviewed by'),E('dd',{},`${f.review.name}, registered nurse, ${day(f.review.date)}`)],E('dt',{},'Who is responsible'),E('dd',{},f.completed_by),E('dt',{},'When'),E('dd',{},f.when),E('dt',{},'How long to keep it'),E('dd',{},f.keep),f.also_reviewed_by.length>0&&[E('dt',{},'Also needs a review by'),E('dd',{},f.also_reviewed_by.join(', '))]),
+    (()=>{const w=form(f.goes_with),d=live.filter(x=>x.goes_with===f.id);return [w&&[E('h2',{},'Goes with'),E('p',{},E('a',{href:'#/form/'+w.id},`${w.id} ${w.title}`))],d.length>0&&[E('h2',{},'Daily sheet for healthcare assistants'),d.map(x=>E('p',{},E('a',{href:'#/form/'+x.id},`${x.id} ${x.title}`)))]]})(),
     E('h2',{},'How to use it'),E('ol',{},f.how_to_use.map(x=>E('li',{},x))),
     E('h2',{},'Why it looks like this'),E('dl',{},E('dt',{},'The rule'),E('dd',{},R.rule),R.findings&&E('dt',{},'What we found in inspection reports'),R.findings&&E('dd',{},R.findings),E('dt',{},'What the form must hold'),E('dd',{},R.must_hold),E('dt',{},'What we did'),E('dd',{},R.what_we_did)),
     E('h2',{},'Changes'),E('dl',{},f.history.map(h=>[E('dt',{},`${h.version}, ${day(h.date)}`),E('dd',{},h.change)])),
