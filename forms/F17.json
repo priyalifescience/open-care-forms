@@ -1,0 +1,308 @@
+{
+ "order": 83,
+ "id": "F17",
+ "title": "Kitchen temperature record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "food safety adviser"
+ ],
+ "group": "Building, kitchen and visitors",
+ "purpose": "Cold food cold, hot food hot",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Chef",
+ "when": "Every day",
+ "keep": "As your national rules require",
+ "search": "food fridge freezer temperature haccp kitchen cooking",
+ "how_to_use": [
+  "Write the limits from your food safety plan at the top.",
+  "Use a clean probe in the thickest part.",
+  "If in doubt, throw it out, and write it down."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "kitchen",
+     "label": "Kitchen",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "week_of",
+     "label": "Week of",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "limits_fridge_freezer_cooked_served",
+     "label": "Limits: fridge, freezer, cooked, served",
+     "required": false,
+     "width": 2.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "fridge_or_freezer",
+     "label": "Fridge or freezer",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "mon",
+     "label": "Mon",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "tue",
+     "label": "Tue",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "wed",
+     "label": "Wed",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "thu",
+     "label": "Thu",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "fri",
+     "label": "Fri",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "sat",
+     "label": "Sat",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "sun",
+     "label": "Sun",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "food",
+     "label": "Food",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "cooked_to",
+     "label": "Cooked to",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "served_at",
+     "label": "Served at",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "cooled_or_reheated_time_temperature",
+     "label": "Cooled or reheated: time, temperature",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "wrong_what_was_done",
+     "label": "Wrong? What was done",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 13,
+   "row_height_mm": 10
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "probe_checked_on_result",
+     "label": "Probe checked on, result",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "delivery_problems",
+     "label": "Delivery problems",
+     "required": false,
+     "width": 2.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Chef"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Main kitchen, Example House (invented)",
+   "4 Jan 2027",
+   "As in the food safety plan"
+  ],
+  [
+   [
+    "OK 3",
+    "OK 3",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "4 Jan",
+    "Chicken stew",
+    "In limits",
+    "In limits",
+    "None",
+    "No",
+    "FE"
+   ]
+  ],
+  [
+   "4 Jan, correct",
+   "None"
+  ],
+  [
+   [
+    "F. Example",
+    "(signed on paper)",
+    "10 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Fridge and freezer readings, cooking and serving temperatures, and what was done if one was wrong.",
+  "what_we_did": "Keeps storage and cooking on one page for one week."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

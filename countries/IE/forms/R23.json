@@ -1,0 +1,10 @@
+{
+ "reference": "Supports Regs 5 and 6; see HIQA guidance v3.1, p. 100 (daily narrative)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "No regulation asks for this sheet. It is our suggestion. It supports Regulations 5 and 6. See HIQA's guidance for inspectors, version 3.1, page 100.",
+  "findings": "We did not find this sheet mentioned in the inspection findings we read.",
+  "must_hold": "What was offered, what help was given, what the healthcare assistant noticed, and which nurse was told.",
+  "what_we_did": "Added a line for what was refused, and a box for what the nurse was told and when."
+ }
+}

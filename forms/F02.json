@@ -1,0 +1,137 @@
+{
+ "order": 75,
+ "id": "F02",
+ "title": "Fire equipment and maintenance record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Fire and emergencies",
+ "purpose": "Each piece of fire equipment and its service",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Each service",
+ "keep": "As your national rules require",
+ "search": "extinguisher hose blanket service",
+ "how_to_use": [
+  "Walk the building and list every item.",
+  "Write each service from the company's report.",
+  "Check the next dates every month."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "page",
+     "label": "Page",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "type_of_equipment",
+     "label": "Type of equipment",
+     "required": true,
+     "width": 2.2
+    },
+    {
+     "key": "number",
+     "label": "Number",
+     "required": true,
+     "width": 0.9
+    },
+    {
+     "key": "location",
+     "label": "Location",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "service_date",
+     "label": "Service date",
+     "required": true,
+     "width": 1.1
+    },
+    {
+     "key": "maintenance_or_defect",
+     "label": "Maintenance or defect",
+     "required": true,
+     "width": 2.6
+    },
+    {
+     "key": "next_due",
+     "label": "Next due",
+     "required": false,
+     "width": 1.1
+    }
+   ],
+   "blank_rows": 18,
+   "row_height_mm": 8
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "1"
+  ],
+  [
+   [
+    "Foam extinguisher",
+    "FE-01",
+    "Front hall",
+    "4 Nov 2026",
+    "Serviced, no fault",
+    "Nov 2027"
+   ],
+   [
+    "CO2 extinguisher",
+    "FE-02",
+    "Kitchen",
+    "4 Nov 2026",
+    "Replaced, out of date",
+    "Nov 2027"
+   ],
+   [
+    "Fire blanket",
+    "FB-01",
+    "Kitchen",
+    "4 Nov 2026",
+    "Checked",
+    "Nov 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The type, the number, and the service or repair.",
+  "what_we_did": "One line for each item, with the next date."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "order": 2,
+ "id": "R16",
+ "title": "Transfer and temporary absence information",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Going to hospital and back",
+ "purpose": "What went with the resident, and what came back",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Each transfer and return",
+ "keep": "As your national rules require",
+ "search": "hospital transfer discharge return ambulance",
+ "how_to_use": [
+  "For a hospital transfer, fill in your national transfer form first, if there is one.",
+  "Use this sheet to check that nothing is missing, and write who got the handover.",
+  "Fill in the last part when the resident comes back, and update the care plan."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "going_to",
+     "label": "Going to",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "date_and_time",
+     "label": "Date and time",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type",
+   "label": "Type",
+   "required": false,
+   "options": [
+    "Hospital",
+    "Other centre",
+    "Home visit",
+    "Other"
+   ]
+  },
+  {
+   "type": "note",
+   "text": "For a hospital transfer, use your national transfer form if there is one. This sheet helps you check it, and records the return."
+  },
+  {
+   "type": "text",
+   "key": "reason_for_transfer",
+   "label": "Reason for transfer",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "all_relevant_information_health_summary_and",
+   "label": "All relevant information: health summary and current care needs",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "allergies",
+     "label": "Allergies",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "medicines_list_sent",
+     "label": "Medicines list sent?",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "infection_status",
+     "label": "Infection status",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "outbreak_in_the_home_now",
+     "label": "Outbreak in the home now?",
+     "required": false,
+     "width": 1.1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "communication_walking_and_moving_with_aids",
+   "label": "Communication; walking and moving, with aids used; eating and drinking, with diet and texture",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "belongings_sent_glasses_hearing_aid_dentures",
+   "label": "Belongings sent (glasses, hearing aid, dentures)",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "family_told_by",
+     "label": "Family told by",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "handover_given_to",
+     "label": "Handover given to",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "On return"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_and_time_2",
+     "label": "Date and time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "information_received",
+     "label": "Information received?",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "care_plan_updated",
+     "label": "Care plan updated?",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "all_relevant_information_on_return_changes",
+   "label": "All relevant information on return: changes in treatment or medicines",
+   "required": true,
+   "height_mm": 18
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse (transfer)",
+    "Nurse (return)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Example General Hospital",
+   "16 Dec 2026, 14:20"
+  ],
+  [
+   "Hospital"
+  ],
+  "Fall in the bathroom at 13:30. Pain in right hip. Cannot stand.",
+  "Parkinson's disease, high blood pressure. Usually walks with a frame and one person. Seen by the doctor on call at 14:00.",
+  [
+   "Penicillin",
+   "Yes, copy",
+   "No infection",
+   "No"
+  ],
+  "Hearing aid in left ear: speak clearly. Uses a walking frame. Normal diet, cut up, sits upright to eat.",
+  "Glasses, hearing aid, upper denture, frame.",
+  [
+   "A. Example, 14:10",
+   "Ward nurse, by phone"
+  ],
+  [
+   "18 Dec 2026, 16:00",
+   "Yes, letter",
+   "Yes, 18 Dec"
+  ],
+  "No broken bone. New pain relief for 5 days, see letter. Physiotherapy asked for.",
+  [
+   [
+    "A. Example",
+    "(signed on paper)",
+    "16 Dec 2026"
+   ],
+   [
+    "B. Example",
+    "(signed on paper)",
+    "18 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The reason for transfer, current needs, infection status, medicines, and what the hospital said on return.",
+  "what_we_did": "Added the outbreak question, diet and walking aids after reading inspection reports. If your country has a national transfer form, that is the main document. This sheet helps you check it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

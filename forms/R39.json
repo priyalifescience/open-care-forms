@@ -1,0 +1,198 @@
+{
+ "order": 33,
+ "id": "R39",
+ "title": "Vital signs record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "Temperature, pulse, breathing, blood pressure and oxygen",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "As the care plan says, and when someone seems unwell",
+ "keep": "As your national rules require",
+ "search": "observations temperature pulse blood pressure oxygen breathing unwell",
+ "how_to_use": [
+  "Write this person's usual values first.",
+  "Any change from usual matters, even if one number looks normal.",
+  "Say in the last column who you told, and when."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "usual_temperature",
+     "label": "Usual temperature",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "usual_pulse",
+     "label": "Usual pulse",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "usual_blood_pressure",
+     "label": "Usual blood pressure",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "usual_oxygen",
+     "label": "Usual oxygen",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "call_the_nurse_or_doctor_when_written_by_the",
+   "label": "Call the nurse or doctor when (written by the nurse or doctor)",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "temp",
+     "label": "Temp.",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "pulse",
+     "label": "Pulse",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "breaths_a_minute",
+     "label": "Breaths a minute",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "blood_pressure",
+     "label": "Blood pressure",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "oxygen_air_or_oxygen",
+     "label": "Oxygen %, air or oxygen",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "alert_how_they_seem",
+     "label": "Alert? How they seem",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "told_whom_time",
+     "label": "Told whom, time",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 15,
+   "row_height_mm": 9
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "36.4",
+   "72",
+   "130/75",
+   "96, air"
+  ],
+  "As set by Dr Example on 2 Jan. See care plan.",
+  [
+   [
+    "5 Jan, 08:00",
+    "36.5",
+    "74",
+    "16",
+    "128/76",
+    "96, air",
+    "Alert, chatting",
+    "",
+    "AE"
+   ],
+   [
+    "5 Jan, 17:00",
+    "37.9",
+    "92",
+    "22",
+    "118/70",
+    "93, air",
+    "Sleepy, not herself",
+    "Dr Example, 17:10",
+    "AE"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each reading with its time, this person's usual values, and who was told.",
+  "what_we_did": "Put the person's own usual values at the top. We print no alarm limits, because those come from the prescriber or your national system."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

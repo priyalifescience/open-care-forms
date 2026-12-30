@@ -1,0 +1,153 @@
+{
+ "order": 85,
+ "id": "F19",
+ "title": "Call bell check",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Building, kitchen and visitors",
+ "purpose": "Can everyone call for help, and how long do they wait?",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every week, or as your policy says",
+ "keep": "As your national rules require",
+ "search": "call bell alarm response time help",
+ "how_to_use": [
+  "Press the bell from where the person sits or lies.",
+  "Time how long it takes someone to come. Do not warn staff first.",
+  "Offer another way to call to anyone who cannot press a bell."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "checked_by",
+     "label": "Checked by",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "room_or_bathroom",
+     "label": "Room or bathroom",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "works",
+     "label": "Works?",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "within_reach",
+     "label": "Within reach?",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "can_the_person_use_it_if_not_other_way",
+     "label": "Can the person use it? If not, other way",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "answered_after_minutes",
+     "label": "Answered after, minutes",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "to_do_by_whom",
+     "label": "To do, by whom",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "blank_rows": 20,
+   "row_height_mm": 9
+  },
+  {
+   "type": "text",
+   "key": "what_residents_say_about_waiting",
+   "label": "What residents say about waiting",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "13 Jan 2027",
+   "C. Example"
+  ],
+  [
+   [
+    "4",
+    "Yes",
+    "Yes",
+    "Yes",
+    "2",
+    ""
+   ],
+   [
+    "7",
+    "Yes",
+    "No, on the floor",
+    "Forgets. Checked every hour",
+    "6",
+    "Longer cord, M. Example"
+   ]
+  ],
+  "\"Slow at tea time.\" Added to the roster review.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "13 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each room, whether the bell works and is within reach, and how long the answer took.",
+  "what_we_did": "Added the waiting time. A bell that works but is not answered does not help."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "order": 78,
+ "id": "F09",
+ "title": "Premises and equipment maintenance record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Building, kitchen and visitors",
+ "purpose": "Checks, faults and repairs, room by room",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Each check, fault and service",
+ "keep": "As your national rules require",
+ "search": "repair maintenance hoist lift electrical",
+ "how_to_use": [
+  "Report a fault as soon as you see it.",
+  "Take unsafe equipment away and label it.",
+  "Write the date it is safe to use again."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "page",
+     "label": "Page",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "area_or_equipment_electrical_gas_heating",
+     "label": "Area or equipment (electrical, gas, heating, lift, hoist, bed, call bell, laundry)",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "service_check_or_fault",
+     "label": "Service, check or fault",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "fixed_by",
+     "label": "Fixed by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "safe_to_use_from",
+     "label": "Safe to use from",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "next_due",
+     "label": "Next due",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 14,
+   "row_height_mm": 13
+  },
+  {
+   "type": "note",
+   "text": "Take faulty equipment out of use and label it at once."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Checked by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "1"
+  ],
+  [
+   [
+    "10 Dec",
+    "Hoist, first floor",
+    "Slow to lift",
+    "Example Hoist Company",
+    "14 Dec",
+    "June 2027"
+   ],
+   [
+    "12 Dec",
+    "Call bell, room 9",
+    "No sound",
+    "Electrician",
+    "12 Dec",
+    ""
+   ],
+   [
+    "15 Dec",
+    "Lift",
+    "Yearly service",
+    "Lift company",
+    "15 Dec",
+    "Dec 2027"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "The item, the check or fault, who fixed it, and when it is safe again.",
+  "what_we_did": "Added the date it is safe to use, because fixed and safe are not always the same day."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "reference": "GDPR Articles 30, 33, 35",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Data controllers keep records of processing, and report a personal data breach to the Data Protection Commission within 72 hours where feasible, unless it is unlikely to put people at risk. GDPR, Articles 30 and 33.",
+  "findings": "The reports we read did not cover this rule.",
+  "must_hold": "What data is held, why, the legal basis, who sees it, how long it is kept, and each breach.",
+  "what_we_did": "Put how long to keep records in the table, from Regulation 21."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "data_controller_centre",
+     "label": "Data controller (centre)",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "data_protection_contact",
+     "label": "Data protection contact",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "A. Processing record"
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "what_data_and_whose",
+     "label": "What data, and whose",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "why_we_hold_it",
+     "label": "Why we hold it",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "legal_basis",
+     "label": "Legal basis",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "shared_with",
+     "label": "Shared with",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "kept_for",
+     "label": "Kept for",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "Resident records",
+     "",
+     "",
+     "",
+     "7 years after leaving (Reg 21(3))"
+    ],
+    [
+     "Staff files",
+     "",
+     "",
+     "",
+     "7 years after leaving (Reg 21(2))"
+    ],
+    [
+     "Visitors",
+     "",
+     "",
+     "",
+     "4 years (Reg 21(4))"
+    ],
+    [
+     "Complaints",
+     "",
+     "",
+     "",
+     "4 years (Reg 21(4))"
+    ],
+    [
+     "CCTV, if used",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 13
+  },
+  {
+   "type": "heading",
+   "text": "B. Breach log"
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date_found",
+     "label": "Date found",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_happened",
+     "label": "What happened",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "risk_to_people",
+     "label": "Risk to people",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "regulator_told_72_hours",
+     "label": "Regulator told (72 hours)",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "people_told",
+     "label": "People told",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 13
+  },
+  {
+   "type": "note",
+   "text": "Under GDPR a breach is reported to the regulator within 72 hours where feasible, unless it is unlikely to put people at risk."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data protection contact"
+   ]
+  }
+ ]
+}

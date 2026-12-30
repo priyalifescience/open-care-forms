@@ -1,0 +1,152 @@
+{
+ "order": 113,
+ "id": "D07",
+ "title": "Log of records shared",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "Who we gave personal data to, and why",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 5 and 6",
+ "completed_by": "Nurse in charge",
+ "when": "Each time records leave the centre",
+ "keep": "As your national rules require",
+ "search": "gdpr disclosure share records hospital police transfer accounting",
+ "how_to_use": [
+  "Share only what is needed for the purpose.",
+  "Phone back on a number you know before you give details by phone.",
+  "Usual care handovers can be covered by one line for each resident."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre",
+     "label": "Centre",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "whose_data",
+     "label": "Whose data",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "what_was_shared",
+     "label": "What was shared",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "with_whom_how_checked",
+     "label": "With whom, how checked",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "why_and_legal_basis",
+     "label": "Why, and legal basis",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "how_sent",
+     "label": "How sent",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 13,
+   "row_height_mm": 14
+  },
+  {
+   "type": "note",
+   "text": "Share the least that will do the job. Write the request number if it was a rights request (form D02)."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Checked by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "January 2027"
+  ],
+  [
+   [
+    "6 Jan, 14:00",
+    "Nora Example",
+    "Resident summary R37",
+    "Hospital, ward 3. Phoned back on the main number",
+    "Care",
+    "By hand",
+    "AE"
+   ],
+   [
+    "8 Jan, 11:20",
+    "Peter Example",
+    "Dates of visits",
+    "Police, badge seen",
+    "Legal request, on file",
+    "Paper",
+    "PE"
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "31 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Data may be shared only for a clear purpose, with a legal basis, and only as much as is needed (Articles 5 and 6). The centre must be able to show this. Health data also needs a condition in Article 9.",
+  "findings": null,
+  "must_hold": "The date, the person, what was shared, with whom, why, and how it was sent.",
+  "what_we_did": "Added how the identity of the person asking was checked, because calls by impostors do happen."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

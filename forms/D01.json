@@ -1,0 +1,232 @@
+{
+ "order": 107,
+ "id": "D01",
+ "title": "Privacy notice for residents and families",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "What we tell people about their data",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 12, 13 and 14",
+ "completed_by": "Data controller",
+ "when": "Before or when we collect the data; again when something changes",
+ "keep": "As your national rules require",
+ "search": "gdpr privacy notice transparency information",
+ "how_to_use": [
+  "Fill it in once for the centre, and have your adviser check it.",
+  "Give it on or before admission, and read it aloud if that helps.",
+  "Write a new one when you start to use data in a new way."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_data_controller",
+     "label": "Centre (data controller)",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "contact_details",
+     "label": "Contact details",
+     "required": true,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "data_protection_officer_or_contact",
+     "label": "Data protection officer or contact",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "date_of_this_notice",
+     "label": "Date of this notice",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "what_we_use",
+     "label": "What we use",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "why_and_our_legal_basis",
+     "label": "Why, and our legal basis",
+     "required": true,
+     "width": 2.4
+    },
+    {
+     "key": "who_receives_it",
+     "label": "Who receives it",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "how_long_we_keep_it",
+     "label": "How long we keep it",
+     "required": true,
+     "width": 1.4
+    }
+   ],
+   "rows": [
+    [
+     "Health and care records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Contact details of family",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Money and contract",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Photos and video",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 15
+  },
+  {
+   "type": "text",
+   "key": "data_sent_outside_the_eu_or_eea_and_how_it_i",
+   "label": "Data sent outside the EU or EEA, and how it is protected",
+   "required": true,
+   "height_mm": 11
+  },
+  {
+   "type": "note",
+   "text": "You can ask us for a copy of your data, to correct it, and in some cases to erase it, limit its use, move it or object. If we rely on your consent, you can take it back at any time. You can complain to the data protection authority."
+  },
+  {
+   "type": "text",
+   "key": "our_data_protection_authority_and_how_to_rea",
+   "label": "Our data protection authority, and how to reach it",
+   "required": true,
+   "height_mm": 11
+  },
+  {
+   "type": "ticks",
+   "key": "given_to",
+   "label": "Given to",
+   "required": false,
+   "options": [
+    "Resident",
+    "Family or representative",
+    "Read aloud",
+    "Large print or translation"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Given by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "1 Example Street, 000 0000"
+  ],
+  [
+   "Q. Example",
+   "2 Jan 2027"
+  ],
+  [
+   [
+    "Care. Basis: to confirm with adviser",
+    "Doctor, hospital, pharmacy",
+    "As national rules say"
+   ],
+   [
+    "To reach family. Basis: to confirm",
+    "No one",
+    "Until the resident leaves"
+   ],
+   [
+    "Contract",
+    "Accountant",
+    "As tax rules say"
+   ],
+   [
+    "Only with consent",
+    "Family newsletter",
+    "1 year"
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ],
+  "None.",
+  "The national authority: name, phone and website here.",
+  [
+   "Resident",
+   "Read aloud"
+  ],
+  [
+   [
+    "Q. Example",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "People must be told, in clear and plain words, how their data is used. Article 13 lists what to say when the data comes from the person, and Article 14 when it comes from someone else.",
+  "findings": null,
+  "must_hold": "Who we are, why we use the data and on what legal basis, who receives it, how long we keep it, the person's rights and how to complain.",
+  "what_we_did": "Put the points of Article 13 in the order a family would ask them."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

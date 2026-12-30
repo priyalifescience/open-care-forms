@@ -1,0 +1,212 @@
+{
+ "order": 36,
+ "id": "R46",
+ "title": "Seizure record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "prescriber"
+ ],
+ "group": "Health and wellbeing",
+ "purpose": "What was seen, minute by minute",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Person who saw it",
+ "when": "Straight after each seizure",
+ "keep": "As your national rules require",
+ "search": "epilepsy fit seizure convulsion",
+ "how_to_use": [
+  "Stay with the person, keep them safe, and note the time it starts.",
+  "Follow the person's own emergency plan. If there is none, or you are not sure, call an ambulance.",
+  "Write only what you saw and heard."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "this_person_s_emergency_plan_when_to_call_an",
+   "label": "This person's emergency plan: when to call an ambulance, and any rescue medicine",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "started_at",
+     "label": "Started at",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "ended_at",
+     "label": "Ended at",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "length",
+     "label": "Length",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "before_what_they_were_doing_any_warning",
+   "label": "Before: what they were doing, any warning",
+   "required": false,
+   "height_mm": 11
+  },
+  {
+   "type": "ticks",
+   "key": "during",
+   "label": "During",
+   "required": false,
+   "options": [
+    "Fell",
+    "Whole body stiff or shaking",
+    "One side only",
+    "Stared, did not answer",
+    "Colour changed",
+    "Bit tongue",
+    "Passed urine"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_you_saw_in_order",
+   "label": "What you saw, in order",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "what_was_done_with_times_any_medicine_given",
+   "label": "What was done, with times. Any medicine given, by whom",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "after_how_long_until_they_were_themselves_ag",
+   "label": "After: how long until they were themselves again. Any injury",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "doctor_or_ambulance_called_at",
+     "label": "Doctor or ambulance called at",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "family_told_at",
+     "label": "Family told at",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "seen_by",
+     "label": "Seen by",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person who saw it",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Example (invented)",
+   "7",
+   "EX-002"
+  ],
+  "Written by Dr Example. Kept with the medicine chart.",
+  [
+   "7 Jan 2027",
+   "15:02",
+   "15:04",
+   "2 minutes"
+  ],
+  "Watching television. No warning.",
+  [
+   "Whole body stiff or shaking"
+  ],
+  "Right arm shook first, then both arms and legs. Eyes open.",
+  "15:02 chair moved away, head supported. 15:04 turned on his side. No medicine needed.",
+  "Sleepy for 20 minutes, then asked for tea. No injury.",
+  [
+   "15:10, doctor by phone",
+   "15:30",
+   "Dr Example, 8 Jan"
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "7 Jan 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "7 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "When it began and ended, what was seen, what was done, and how the person was after.",
+  "what_we_did": "Asks what you saw, not what you think it was. The doctor needs the facts."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

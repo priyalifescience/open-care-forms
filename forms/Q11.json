@@ -1,0 +1,306 @@
+{
+ "order": 123,
+ "id": "Q11",
+ "title": "Audit: fire, risk and premises",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Audits",
+ "purpose": "Exits, drills, risks and the building",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Set by the audit calendar",
+ "keep": "As your national rules require",
+ "search": "audit fire risk premises check",
+ "how_to_use": [
+  "Choose the records or rooms yourself, at random.",
+  "Write what you saw, not what the policy says.",
+  "Give each action one person and one date."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done_by",
+     "label": "Done by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "sample_size",
+     "label": "Sample size",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "yes_no_n_a",
+     "label": "Yes / no / n.a.",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "found",
+     "label": "Found",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Escape routes and exits clear",
+     "",
+     ""
+    ],
+    [
+     "Fire doors close and are in good order",
+     "",
+     ""
+    ],
+    [
+     "Drills done, including night staffing levels",
+     "",
+     ""
+    ],
+    [
+     "Learning from drills acted on",
+     "",
+     ""
+    ],
+    [
+     "Alarm, lighting and extinguishers serviced",
+     "",
+     ""
+    ],
+    [
+     "Evacuation plans current for all residents",
+     "",
+     ""
+    ],
+    [
+     "Staff fire training up to date",
+     "",
+     ""
+    ],
+    [
+     "Risk register current, with the six named risks",
+     "",
+     ""
+    ],
+    [
+     "Incidents reviewed, and actions closed",
+     "",
+     ""
+    ],
+    [
+     "Call bells work in every room used by residents",
+     "",
+     ""
+    ],
+    [
+     "Handrails, floors and lighting safe",
+     "",
+     ""
+    ],
+    [
+     "Equipment serviced and in date",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "action_needed",
+     "label": "Action needed",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last audit",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Auditor",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "14 Dec 2026",
+   "A. Example",
+   "Whole centre"
+  ],
+  [
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "Door at room 6, fixed 9 Dec"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "2 new staff, booked"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "Room 9, fixed 12 Dec"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ]
+  ],
+  [
+   [
+    "Fire training for 2 new staff",
+    "E. Example",
+    "20 Jan",
+    ""
+   ],
+   [
+    "Check all door closers each week",
+    "L. Example",
+    "21 Dec",
+    ""
+   ]
+  ],
+  "June: one drill with night staffing. Now two.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Joined fire, risk and the building in one walk."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

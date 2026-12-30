@@ -1,0 +1,197 @@
+{
+ "order": 41,
+ "id": "R13",
+ "title": "Falls record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "What happened, the treatment, and what will change",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every fall",
+ "keep": "As your national rules require",
+ "search": "fall slip trip",
+ "how_to_use": [
+  "Check the resident before you move them, and call the nurse.",
+  "Write what you saw. If nobody saw the fall, say so.",
+  "Check if it must be notified, and add it to the log (N01)."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "place",
+     "label": "Place",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "fall",
+   "label": "Fall",
+   "required": false,
+   "options": [
+    "Seen by staff",
+    "Not seen",
+    "Found on floor"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_happened",
+   "label": "What happened",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "injury_and_observations_including_any_head",
+   "label": "Injury and observations, including any head injury",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "treatment_given",
+   "label": "Treatment given",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "ticks",
+   "key": "outcome",
+   "label": "Outcome",
+   "required": false,
+   "options": [
+    "No injury",
+    "First aid",
+    "Doctor called",
+    "Hospital admission"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "likely_causes_footwear_medicines_lighting_equipment",
+   "label": "Likely causes (footwear, medicines, lighting, equipment)",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "changes_to_the_care_plan",
+   "label": "Changes to the care plan",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "note",
+   "text": "A fall that leads to hospital admission or death may have to be reported to the inspectorate. Check your national rules."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "16 Dec 2026",
+   "13:30",
+   "Bathroom, room 4"
+  ],
+  [
+   "Not seen",
+   "Found on floor"
+  ],
+  "Found sitting on the floor beside the toilet. Said her foot slipped. Frame was in the bedroom.",
+  "Pain in right hip. Cannot stand. Says she did not hit her head. Observations written on the chart.",
+  "Kept still and warm. Doctor on call at 14:00. Ambulance at 14:20.",
+  [
+   "Doctor called",
+   "Hospital admission"
+  ],
+  "In slippers. Went alone to the bathroom. Frame not within reach.",
+  "Two staff for the first week. Frame beside the bed. Shoes on before walking.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "16 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "17 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "What happened, and the treatment given.",
+  "what_we_did": "Added likely causes and the change to the care plan, so the record leads to action."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

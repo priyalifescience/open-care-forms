@@ -1,0 +1,694 @@
+{
+ "checked": "2026-12-30",
+ "note": "Checked on 30 December 2026 from official websites, with the help of AI research tools. Some official sites refused automated reading; those facts were confirmed only from official search results and are marked in the notes. Greece, Lithuania and Romania are only partly checked. A person must re-check every line before it is relied on, and rules change: always read the current law.",
+ "countries": [
+  {
+   "iso2": "AT",
+   "country": "Austria",
+   "level": "Regional (9 Länder)",
+   "level_note": "Each Land regulates and supervises care homes under its own law. The federal Heimaufenthaltsgesetz covers restrictions on residents' liberty (not opened). Examples: Vienna MA 40 Heimaufsicht; Lower Austria NÖ Pflegeaufsicht.",
+   "inspectorate_en": "Home supervision of each Land, for example Vienna's MA 40 Nursing Home Supervision",
+   "inspectorate_local": "Magistratsabteilung 40, Heimaufsicht (Wien); NÖ Pflegeaufsicht, Amt der NÖ Landesregierung",
+   "inspectorate_url": "https://www.wien.gv.at/en/e-government/residential-care-home",
+   "main_law_en": "Land care home laws, for example the Vienna Residential Care and Nursing Home Act",
+   "main_law_local": "Land laws, for example Wiener Wohn- und Pflegeheimgesetz (WWPG), LGBl. 15/2005",
+   "main_law_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrW&Gesetzesnummer=20000277",
+   "nurse_register_name": "Gesundheitsberuferegister (GBR)",
+   "nurse_register_url": "https://gbr-public.ehealth.gv.at/",
+   "languages": [
+    "German"
+   ],
+   "sources": [
+    "https://www.wien.gv.at/en/e-government/residential-care-home",
+    "https://www.noe.gv.at/noe/Pflege/Noe_Pflegeaufsicht.html",
+    "https://www.oesterreich.gv.at/themen/pflege/2/Seite.360543.html",
+    "https://gbr-public.ehealth.gv.at/"
+   ],
+   "verified": false,
+   "notes": "The law database did not answer; the link comes from the official Vienna page. An Austrian edition needs one profile per Land.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "BE",
+   "country": "Belgium",
+   "level": "Regional (communities and regions)",
+   "level_note": "Federated entities license and inspect homes for older people. Flanders: Zorginspectie. Wallonia: AVIQ. Brussels (Iriscare/COCOM) and the German-speaking Community not checked.",
+   "inspectorate_en": "Flanders: Care Inspectorate (Department of Care); Wallonia: Agency for a Quality Life (AVIQ)",
+   "inspectorate_local": "Afdeling Zorginspectie, Departement Zorg (Vlaanderen); Agence pour une Vie de Qualité, AVIQ (Wallonie)",
+   "inspectorate_url": "https://www.departementzorg.be/zorginspectie",
+   "main_law_en": "Flemish Residential Care Decree of 15 February 2019 (example)",
+   "main_law_local": "Woonzorgdecreet van 15 februari 2019 (Vlaanderen)",
+   "main_law_url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1031639",
+   "nurse_register_name": "Health PRO (INAMI/RIZIV and FPS Public Health)",
+   "nurse_register_url": "https://apps.health.belgium.be/healthpro/home",
+   "languages": [
+    "Dutch",
+    "French",
+    "German"
+   ],
+   "sources": [
+    "https://www.vlaanderen.be/inspectie-van-welzijns-en-gezondheidsvoorzieningen",
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1031639",
+    "https://wallonie.be/fr/demarches/resider-dans-une-maison-de-reposet-de-soins",
+    "https://www.inami.fgov.be/fr/programmes-web/health-pro-trouver-un-dispensateur-de-soins"
+   ],
+   "verified": false,
+   "notes": "Record language depends on the region. Health PRO did not render when checked.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "BG",
+   "country": "Bulgaria",
+   "level": "National",
+   "level_note": "A national agency licenses and inspects social service providers; municipalities organise and fund services. Services run directly by a municipality need no licence (2020 text).",
+   "inspectorate_en": "Agency for Quality of Social Services (AQSS)",
+   "inspectorate_local": "Агенция за качеството на социалните услуги (АКСУ)",
+   "inspectorate_url": "https://aksu.government.bg/",
+   "main_law_en": "Social Services Act (in force 1 July 2020)",
+   "main_law_local": "Закон за социалните услуги (ДВ бр. 24 от 22.03.2019, в сила от 01.07.2020)",
+   "main_law_url": "https://aksu.government.bg/wp-content/uploads/2021/01/zakon-za-socialnite-uslugi.pdf",
+   "nurse_register_name": "National electronic professional register of the Bulgarian Association of Health Professionals in Nursing",
+   "nurse_register_url": "https://info.nursing-bg.com/",
+   "languages": [
+    "Bulgarian"
+   ],
+   "sources": [
+    "https://aksu.government.bg/",
+    "https://aksu.government.bg/wp-content/uploads/2021/01/zakon-za-socialnite-uslugi.pdf",
+    "https://nursing-bg.com/"
+   ],
+   "verified": false,
+   "notes": "The law PDF is consolidated only to August 2020. The nurse register site did not answer when checked.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "HR",
+   "country": "Croatia",
+   "level": "Mixed (national inspection, county registration)",
+   "level_note": "Ministry inspectors inspect (Social Welfare Act arts. 17(3), 268(2)). The county or City of Zagreb decides that a home meets the criteria (arts. 126(5), 127) and checks at least yearly (art. 169(1)).",
+   "inspectorate_en": "Ministry of Labour, Pension System, Family and Social Policy",
+   "inspectorate_local": "Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike",
+   "inspectorate_url": "https://mrosp.gov.hr/",
+   "main_law_en": "Social Welfare Act (2022)",
+   "main_law_local": "Zakon o socijalnoj skrbi (NN 18/2022)",
+   "main_law_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2022_02_18_181.html",
+   "nurse_register_name": "Register of the Croatian Chamber of Nurses (HKMS), published as files",
+   "nurse_register_url": "https://www.hkms.hr/licence",
+   "languages": [
+    "Croatian"
+   ],
+   "sources": [
+    "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2022_02_18_181.html",
+    "https://mrosp.gov.hr/registar-pruzatelja/13416",
+    "https://www.hkms.hr/licence"
+   ],
+   "verified": false,
+   "notes": "The link is the original 2022 text, not a consolidated version. The standards rulebook under the 2022 Act was not checked.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "CY",
+   "country": "Cyprus",
+   "level": "National",
+   "level_note": "The Deputy Ministry of Social Welfare issues the registration certificate; district Social Welfare Officers inspect regularly.",
+   "inspectorate_en": "Social Welfare Services, Deputy Ministry of Social Welfare",
+   "inspectorate_local": "Υπηρεσίες Κοινωνικής Ευημερίας, Υφυπουργείο Κοινωνικής Πρόνοιας",
+   "inspectorate_url": "https://www.businessincyprus.gov.cy/business-sectors/home-for-the-elderly-and-people-with-disabilities/",
+   "main_law_en": "Homes for the Elderly and Disabled Persons Law 1991 (222/1991) and Regulations 213/2000 and 141/2011",
+   "main_law_local": "Ο περί Στεγών για Ηλικιωμένους και Αναπήρους Νόμος του 1991 (222/1991)",
+   "main_law_url": "http://www.cylaw.org/nomoi/enop/non-ind/1991_1_222/index.html",
+   "nurse_register_name": "Nursing Register of the Nursing and Midwifery Council (no public online search found)",
+   "nurse_register_url": null,
+   "languages": [
+    "Greek",
+    "Turkish"
+   ],
+   "sources": [
+    "https://www.businessincyprus.gov.cy/business-sectors/home-for-the-elderly-and-people-with-disabilities/",
+    "https://www.businessincyprus.gov.cy/business-sectors/nurse/"
+   ],
+   "verified": false,
+   "notes": "The law link is CyLaw, which the government portal links to; it is not the official gazette.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "CZ",
+   "country": "Czechia",
+   "level": "Mixed (regional registration, national inspection)",
+   "level_note": "The regional authority registers providers (Act 108/2006 s. 78(2)); the Ministry inspects (s. 97(1)).",
+   "inspectorate_en": "Ministry of Labour and Social Affairs (inspection); regional authorities (registration)",
+   "inspectorate_local": "Ministerstvo práce a sociálních věcí (MPSV); krajský úřad",
+   "inspectorate_url": "https://portal.gov.cz/sluzby-vs/inspekce-poskytovani-socialnich-sluzeb-S13463",
+   "main_law_en": "Social Services Act (s. 49: homes for older people)",
+   "main_law_local": "Zákon č. 108/2006 Sb., o sociálních službách",
+   "main_law_url": "https://www.e-sbirka.cz/sb/2006/108",
+   "nurse_register_name": "No public register (the national register of health workers is not public)",
+   "nurse_register_url": "https://mzd.gov.cz/registr",
+   "languages": [
+    "Czech"
+   ],
+   "sources": [
+    "https://portal.gov.cz/sluzby-vs/inspekce-poskytovani-socialnich-sluzeb-S13463",
+    "https://www.e-sbirka.cz/sb/2006/108",
+    "https://mzd.gov.cz/registr"
+   ],
+   "verified": false,
+   "notes": "Sections were read on a private mirror; check them against e-Sbírka.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "DK",
+   "country": "Denmark",
+   "level": "National framework, run by designated municipalities",
+   "level_note": "Since 1 July 2025 the Ældretilsynet supervises care homes and care housing, in three units (Nord, Syd, Øst).",
+   "inspectorate_en": "Elder Care Supervision (Ældretilsyn Nord, Syd, Øst)",
+   "inspectorate_local": "Ældretilsynet",
+   "inspectorate_url": "https://aeldretilsyn.dk/",
+   "main_law_en": "Elder Act and Act on Elder Care Supervision",
+   "main_law_local": "Ældrelov (LOV nr 1651 af 30/12/2024); Lov om ældretilsyn (LOV nr 1653 af 30/12/2024)",
+   "main_law_url": "https://www.retsinformation.dk/eli/lta/2024/1651",
+   "nurse_register_name": "Autorisationsregistret (Danish Patient Safety Authority)",
+   "nurse_register_url": "https://stps.dk/sundhedsfaglig/autorisation/autorisationsregistret",
+   "languages": [
+    "Danish"
+   ],
+   "sources": [
+    "https://www.retsinformation.dk/eli/lta/2024/1651/pdf",
+    "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+    "https://stps.dk/autorisation"
+   ],
+   "verified": false,
+   "notes": "New body since July 2025: older guides name the wrong body.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "EE",
+   "country": "Estonia",
+   "level": "National (licence and supervision); local governments organise the service",
+   "level_note": "General care outside the home needs an activity licence (Social Welfare Act s. 151(4)); the Social Insurance Board decides licences and supervises (ss. 152, 157).",
+   "inspectorate_en": "Social Insurance Board",
+   "inspectorate_local": "Sotsiaalkindlustusamet",
+   "inspectorate_url": "https://www.sotsiaalkindlustusamet.ee/",
+   "main_law_en": "Social Welfare Act",
+   "main_law_local": "Sotsiaalhoolekande seadus",
+   "main_law_url": "https://www.riigiteataja.ee/en/eli/ee/504042016001/consolide/current",
+   "nurse_register_name": "Register of health care professionals (Health Board)",
+   "nurse_register_url": "https://medre.tehik.ee/home",
+   "languages": [
+    "Estonian"
+   ],
+   "sources": [
+    "https://www.riigiteataja.ee/public-api/api/v1/en/akt/519012024004/blob-html",
+    "https://terviseamet.ee/en/healthcare/registration-of-health-care-professionals"
+   ],
+   "verified": false,
+   "notes": "Read in the 2024 English translation; check the current Estonian text.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "FI",
+   "country": "Finland",
+   "level": "National authority plus wellbeing services counties",
+   "level_note": "The Lupa- ja valvontavirasto took over Valvira's and most regional agency tasks on 1 January 2026 and keeps the provider register. The 21 wellbeing services counties organise elderly care and supervise their providers. Åland has its own laws.",
+   "inspectorate_en": "Finnish Supervisory Agency (from 1 January 2026; formerly Valvira and the regional agencies)",
+   "inspectorate_local": "Lupa- ja valvontavirasto",
+   "inspectorate_url": "https://lvv.fi",
+   "main_law_en": "Elderly Care Act (980/2012); Act on the Supervision of Social and Health Care (741/2023)",
+   "main_law_local": "Laki ikääntyneen väestön toimintakyvyn tukemisesta sekä iäkkäiden sosiaali- ja terveyspalveluista (980/2012); Laki sosiaali- ja terveydenhuollon valvonnasta (741/2023)",
+   "main_law_url": "https://finlex.fi/fi/lainsaadanto/2012/980",
+   "nurse_register_name": "JulkiTerhikki (public search of the register of health care professionals)",
+   "nurse_register_url": "https://julkiterhikki.lvv.fi/",
+   "languages": [
+    "Finnish",
+    "Swedish"
+   ],
+   "sources": [
+    "https://finlex.fi/fi/lainsaadanto/2012/980",
+    "https://finlex.fi/fi/lainsaadanto/2023/741",
+    "https://julkiterhikki.valvira.fi/"
+   ],
+   "verified": false,
+   "notes": "New agency since January 2026: its official English name was not confirmed.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "FR",
+   "country": "France",
+   "level": "Regional and departmental (joint)",
+   "level_note": "An EHPAD needs one authorisation issued jointly by the President of the Departmental Council and the Director General of the regional ARS (15 years, renewable after an external evaluation). Both inspect, usually together.",
+   "inspectorate_en": "Regional Health Agency (ARS) jointly with the Departmental Council",
+   "inspectorate_local": "Agence régionale de santé (ARS) et Conseil départemental",
+   "inspectorate_url": "https://www.iledefrance.ars.sante.fr/inspections-des-etablissements-medico-sociaux-comprendre-le-role-des-ars?parent=14754",
+   "main_law_en": "Social Action and Families Code: EHPAD operating rules and residents' rights",
+   "main_law_local": "Code de l'action sociale et des familles (CASF), art. D312-155-0 à D312-159-2; art. L311-3 à L311-12",
+   "main_law_url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000032596791/",
+   "nurse_register_name": "RPPS, searchable in the Annuaire Santé (Agence du Numérique en Santé)",
+   "nurse_register_url": "https://annuaire.esante.gouv.fr/",
+   "languages": [
+    "French"
+   ],
+   "sources": [
+    "https://www.iledefrance.ars.sante.fr/inspections-des-etablissements-medico-sociaux-comprendre-le-role-des-ars?parent=14754",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F763",
+    "https://esante.gouv.fr/produits-services/annuaire-sante"
+   ],
+   "verified": false,
+   "notes": "Légifrance refused automated access; the code link comes from service-public.gouv.fr. Proposals for an ARS-only authorisation were not checked.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "DE",
+   "country": "Germany",
+   "level": "Regional (16 Länder)",
+   "level_note": "Each Land has its own care home law (since 2006); the federal level keeps only contract rules (WBVG). Separately, the Medizinischer Dienst runs quality checks under SGB XI s. 114. Examples: Berlin Heimaufsicht at LAGeSo; Bavaria, the Regierungen.",
+   "inspectorate_en": "Home supervisory authority of each Land, for example Berlin's Heimaufsicht at the State Office for Health and Social Affairs",
+   "inspectorate_local": "Heimaufsicht beim Landesamt für Gesundheit und Soziales (LAGeSo) Berlin; Bayern: Regierungen",
+   "inspectorate_url": "https://www.berlin.de/lageso/soziales/heimaufsicht/",
+   "main_law_en": "Land care home laws, for example the Bavarian Care and Housing Quality Act; plus SGB XI s. 114 quality checks",
+   "main_law_local": "Land laws, for example Wohnteilhabegesetz (WTG) Berlin; Pflege- und Wohnqualitätsgesetz (PfleWoqG) Bayern",
+   "main_law_url": "https://www.gesetze-bayern.de/Content/Document/BayPfleWoqG",
+   "nurse_register_name": "No national public register found",
+   "nurse_register_url": null,
+   "languages": [
+    "German"
+   ],
+   "sources": [
+    "https://www.bmbfsfj.bund.de/bmbfsfj/themen/aeltere-menschen/hilfe-und-pflege/mehr-schutz-durch-wbvg-und-heimrecht",
+    "https://www.berlin.de/sen/pflege/grundlagen/landesrecht/artikel.1402653.php",
+    "https://www.gesetze-bayern.de/Content/Document/BayPfleWoqG",
+    "https://www.gesetze-im-internet.de/sgb_11/__114.html"
+   ],
+   "verified": false,
+   "notes": "A German edition needs one profile per Land.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "GR",
+   "country": "Greece",
+   "level": "Regional (Periferia)",
+   "level_note": "Operating licences for Elderly Care Units go to the Directorate of Public Health and Social Care of each Region; the Deputy Regional Governor signs.",
+   "inspectorate_en": "Directorate of Public Health and Social Care of each Region",
+   "inspectorate_local": "Διεύθυνση Δημόσιας Υγείας και Κοινωνικής Μέριμνας της οικείας Περιφέρειας",
+   "inspectorate_url": "https://mitos.gov.gr/index.php/ΠΑ:Άδεια_Λειτουργίας_Μονάδας_Φροντίδας_Ηλικιωμένων",
+   "main_law_en": "Law 2345/1995 on organised social care; Ministerial Decision P1g/oik.81551/2007 on Elderly Care Units",
+   "main_law_local": "Ν. 2345/1995; Υπουργική Απόφαση Π1γ/οικ.81551/2007",
+   "main_law_url": null,
+   "nurse_register_name": "Hellenic Nurses Association (ENE); no public online search found",
+   "nurse_register_url": null,
+   "languages": [
+    "Greek"
+   ],
+   "sources": [
+    "https://mitos.gov.gr/index.php/ΠΑ:Άδεια_Λειτουργίας_Μονάδας_Φροντίδας_Ηλικιωμένων"
+   ],
+   "verified": false,
+   "notes": "The mitos.gov.gr page is marked obsolete (last update March 2025). Licensing deadlines keep being extended.",
+   "check": "partly"
+  },
+  {
+   "iso2": "HU",
+   "country": "Hungary",
+   "level": "National (government offices in each county)",
+   "level_note": "Capital and County Government Offices issue operating permits and inspect; the Hungarian State Treasury keeps the register of providers.",
+   "inspectorate_en": "Capital and County Government Offices; Hungarian State Treasury (register)",
+   "inspectorate_local": "Fővárosi és vármegyei kormányhivatal; Magyar Államkincstár",
+   "inspectorate_url": "https://kormanyhivatalok.hu/",
+   "main_law_en": "Act III of 1993 on social administration; Decree 1/2000 on personal-care social institutions (care plan, event log); Government Decree 369/2013 on registration and inspection",
+   "main_law_local": "1993. évi III. törvény; 1/2000. (I. 7.) SZCSM rendelet; 369/2013. (X. 24.) Korm. rendelet",
+   "main_law_url": "https://njt.jog.gov.hu/jogszabaly/2000-1-20-85",
+   "nurse_register_name": "Basic and operating registry search (OKFŐ)",
+   "nurse_register_url": "https://kereso.okfo.gov.hu/",
+   "languages": [
+    "Hungarian"
+   ],
+   "sources": [
+    "https://njt.jog.gov.hu/jogszabaly/2013-369-20-22",
+    "https://njt.jog.gov.hu/jogszabaly/1993-3-00-00",
+    "https://njt.jog.gov.hu/jogszabaly/2000-1-20-85",
+    "https://kereso.okfo.gov.hu/"
+   ],
+   "verified": false,
+   "notes": "The government offices' homepage was not opened; it is named on official guidance.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "IE",
+   "country": "Ireland",
+   "level": "National",
+   "level_note": null,
+   "inspectorate_en": "Health Information and Quality Authority (HIQA), Chief Inspector of Social Services",
+   "inspectorate_local": "An tÚdarás um Fhaisnéis agus Cáilíocht Sláinte",
+   "inspectorate_url": "https://www.hiqa.ie/",
+   "main_law_en": "Health Act 2007, and S.I. 415/2013 (care and welfare of residents in designated centres for older people), as amended",
+   "main_law_local": null,
+   "main_law_url": "https://www.irishstatutebook.ie/eli/2013/si/415/made/en/print",
+   "nurse_register_name": "NMBI Register of Nurses and Midwives",
+   "nurse_register_url": "https://www.nmbi.ie/Registration/Check-the-Register",
+   "languages": [
+    "English",
+    "Irish"
+   ],
+   "sources": [
+    "https://www.irishstatutebook.ie/eli/2013/si/415/made/en/print",
+    "https://www.irishstatutebook.ie/eli/2007/act/23/enacted/en/html",
+    "https://www.nmbi.ie/Registration/Check-the-Register"
+   ],
+   "verified": true,
+   "notes": "Full edition. Sources for each form are in countries/IE/SOURCES.md.",
+   "check": "full edition"
+  },
+  {
+   "iso2": "IT",
+   "country": "Italy",
+   "level": "Regional",
+   "level_note": "National law requires authorisation of residential health and social-care facilities (D.Lgs. 502/1992 art. 8-ter); each Region sets the rules. Care homes are RSA (residenze sanitarie assistenziali). Example: Lombardy.",
+   "inspectorate_en": "Each Region, for example Lombardy (Directorate General Welfare, with the local Health Protection Agencies)",
+   "inspectorate_local": "Regione Lombardia, Direzione Generale Welfare; Agenzie di Tutela della Salute (ATS)",
+   "inspectorate_url": "https://www.regione.lombardia.it/sanita/accreditamento-sanitario/accreditamento-delle-unita-di-offerta-sociosanitarie",
+   "main_law_en": "Legislative Decree 502/1992, art. 8-ter (details set by each Region)",
+   "main_law_local": "Decreto legislativo 30 dicembre 1992, n. 502, art. 8-ter",
+   "main_law_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-30;502~art8ter",
+   "nurse_register_name": "Albo nazionale, Ricerca Albo (FNOPI)",
+   "nurse_register_url": "https://www.fnopi.it/gli-ordini-provinciali/ricerca-albo/",
+   "languages": [
+    "Italian",
+    "German (South Tyrol), French (Aosta Valley)"
+   ],
+   "sources": [
+    "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-30;502~art8ter",
+    "https://www.regione.lombardia.it/sanita/accreditamento-sanitario/accreditamento-delle-unita-di-offerta-sociosanitarie",
+    "https://www.fnopi.it/"
+   ],
+   "verified": false,
+   "notes": "21 regional or provincial systems.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "LV",
+   "country": "Latvia",
+   "level": "National",
+   "level_note": "Providers are entered in the Register of Social Service Providers within 3 months; the Ministry of Welfare keeps it, checks on site and monitors quality.",
+   "inspectorate_en": "Ministry of Welfare",
+   "inspectorate_local": "Labklājības ministrija",
+   "inspectorate_url": "https://www.lm.gov.lv/",
+   "main_law_en": "Law on Social Services and Social Assistance; Cabinet Regulation 338 (2017) on requirements for providers (client file, individual plan, retention); Regulation 385 (2017) on registration",
+   "main_law_local": "Sociālo pakalpojumu un sociālās palīdzības likums; MK noteikumi Nr. 338 (2017); MK noteikumi Nr. 385 (2017)",
+   "main_law_url": "https://likumi.lv/ta/id/291788",
+   "nurse_register_name": "Register of Medical Practitioners (Health Inspectorate)",
+   "nurse_register_url": "https://registri.vi.gov.lv/rap",
+   "languages": [
+    "Latvian"
+   ],
+   "sources": [
+    "https://likumi.lv/ta/id/68488",
+    "https://likumi.lv/ta/id/291788",
+    "https://likumi.lv/ta/id/292144",
+    "https://www.vi.gov.lv/lv/registri-un-datubazes"
+   ],
+   "verified": false,
+   "notes": "Regulation 338 was last amended by No. 810 of 22 December 2025.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "LT",
+   "country": "Lithuania",
+   "level": "National",
+   "level_note": "Social care licences, including for care homes for older people, are issued by the Social Services Supervision Department.",
+   "inspectorate_en": "Social Services Supervision Department under the Ministry of Social Security and Labour",
+   "inspectorate_local": "Socialinių paslaugų priežiūros departamentas prie Socialinės apsaugos ir darbo ministerijos",
+   "inspectorate_url": "https://sppd.lrv.lt/lt/veiklos-sritys/licencijavimas",
+   "main_law_en": "Law on Social Services No. X-493; Description of Social Care Norms",
+   "main_law_local": "Socialinių paslaugų įstatymas Nr. X-493; Socialinės globos normų aprašas",
+   "main_law_url": null,
+   "nurse_register_name": "Public list of specialist licences (VASPVT)",
+   "nurse_register_url": "https://licencijavimas.vaspvt.gov.lt/License/PublicSpecialistIndex",
+   "languages": [
+    "Lithuanian"
+   ],
+   "sources": [
+    "https://sppd.lrv.lt/lt/veiklos-sritys/licencijavimas/socialines-globos-licencijavimo-elektronine-priemone/",
+    "https://licencijavimas.vaspvt.gov.lt/License/PublicSpecialistIndex"
+   ],
+   "verified": false,
+   "notes": "WEAKEST ENTRY: the official pages blocked automated reading; the law titles are not confirmed on a page we could read.",
+   "check": "partly"
+  },
+  {
+   "iso2": "LU",
+   "country": "Luxembourg",
+   "level": "National",
+   "level_note": "The minister for the Family grants an agrément for residential structures for older people (Law of 23 August 2023, art. 14) and keeps a register (art. 16).",
+   "inspectorate_en": "Ministry of Family Affairs, Solidarity, Living Together and Reception",
+   "inspectorate_local": "Ministère de la Famille, des Solidarités, du Vivre ensemble et de l'Accueil",
+   "inspectorate_url": "https://mfsva.gouvernement.lu/fr.html",
+   "main_law_en": "Law of 23 August 2023 on the quality of services for older persons (art. 12: resident file kept 10 years after the contract ends)",
+   "main_law_local": "Loi du 23 août 2023 portant sur la qualité des services pour personnes âgées",
+   "main_law_url": "https://mfsva.gouvernement.lu/dam-assets/publications/loi/loi-modifie-du-23-aot-2023-portant-sur-la-qualit-des-services-pour-personnes-ges.pdf",
+   "nurse_register_name": "Register of licences to practise (Ministry of Health; not publicly searchable)",
+   "nurse_register_url": "https://guichet.public.lu/en/entreprises/sectoriel/sante/registre-autorisations-exercer.html",
+   "languages": [
+    "Luxembourgish",
+    "French",
+    "German"
+   ],
+   "sources": [
+    "https://mfsva.gouvernement.lu/dam-assets/publications/loi/loi-modifie-du-23-aot-2023-portant-sur-la-qualit-des-services-pour-personnes-ges.pdf",
+    "https://guichet.public.lu/en/entreprises/sectoriel/sante/registre-autorisations-exercer.html"
+   ],
+   "verified": false,
+   "notes": "The law has been amended since 2023.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "MT",
+   "country": "Malta",
+   "level": "National",
+   "level_note": "Since 24 November 2023 the Older Persons Standards Authority licenses residential services for older people (Cap. 640, art. 17).",
+   "inspectorate_en": "Older Persons Standards Authority (OPSA)",
+   "inspectorate_local": "Older Persons Standards Authority",
+   "inspectorate_url": "https://opsa.gov.mt/",
+   "main_law_en": "Older Persons Standards Authority Act (Cap. 640)",
+   "main_law_local": "Older Persons Standards Authority Act, Chapter 640",
+   "main_law_url": "https://legislation.mt/eli/cap/640/eng",
+   "nurse_register_name": "Registers of the Council for Nurses and Midwives",
+   "nurse_register_url": "https://nursesandmidwivesregistration.gov.mt/",
+   "languages": [
+    "Maltese",
+    "English"
+   ],
+   "sources": [
+    "https://legislation.mt/eli/cap/640/eng",
+    "https://legislation.mt/eli/cap/640/eng/pdf"
+   ],
+   "verified": false,
+   "notes": "New residential standards (2026) went out as draft subsidiary legislation; adoption not confirmed. The OPSA site blocked automated reading.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "NL",
+   "country": "Netherlands",
+   "level": "National",
+   "level_note": "One national inspectorate (IGJ, Ministry of Health) checks nursing-home care against the Wkkgz, the Wlz and the Kwaliteitskader Verpleeghuiszorg. New providers notify CIBG under the Wtza.",
+   "inspectorate_en": "Health and Youth Care Inspectorate (IGJ)",
+   "inspectorate_local": "Inspectie Gezondheidszorg en Jeugd",
+   "inspectorate_url": "https://www.igj.nl/zorgsectoren/verpleeghuiszorg",
+   "main_law_en": "Care Quality, Complaints and Disputes Act (Wkkgz)",
+   "main_law_local": "Wet kwaliteit, klachten en geschillen zorg (Wkkgz)",
+   "main_law_url": "https://wetten.overheid.nl/BWBR0037173/",
+   "nurse_register_name": "BIG-register",
+   "nurse_register_url": "https://www.bigregister.nl/",
+   "languages": [
+    "Dutch",
+    "Frisian (province of Fryslan)"
+   ],
+   "sources": [
+    "https://www.igj.nl/zorgsectoren/verpleeghuiszorg",
+    "https://www.bigregister.nl/",
+    "https://wetten.overheid.nl/BWBR0034047/"
+   ],
+   "verified": false,
+   "notes": "The Wkkgz page showed a bot check; its identifier comes from official search results, not from reading the page.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "PL",
+   "country": "Poland",
+   "level": "Regional (16 voivodes)",
+   "level_note": "Each voivode issues permits for social care homes (DPS), inspects them and keeps the regional register. Private 24-hour care homes also need a voivode permit (not opened). Medical long-term care units (ZOL) fall under health law (not checked).",
+   "inspectorate_en": "Voivode (Voivodeship Office), for example the Masovian Voivodeship Office",
+   "inspectorate_local": "Wojewoda / Urząd Wojewódzki (np. Mazowiecki Urząd Wojewódzki)",
+   "inspectorate_url": "https://www.gov.pl/web/uw-mazowiecki/domy-pomocy-spolecznej",
+   "main_law_en": "Act of 12 March 2004 on Social Assistance, with the 2012 Regulation on social care homes",
+   "main_law_local": "Ustawa z dnia 12 marca 2004 r. o pomocy społecznej; Rozporządzenie z dnia 23 sierpnia 2012 r. w sprawie domów pomocy społecznej",
+   "main_law_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/593",
+   "nurse_register_name": "Weryfikacja PWZ (Central Register of Nurses and Midwives, NIPiP)",
+   "nurse_register_url": "https://nipip.pl/weryfikacja-pwz/",
+   "languages": [
+    "Polish"
+   ],
+   "sources": [
+    "https://www.gov.pl/web/uw-mazowiecki/domy-pomocy-spolecznej",
+    "https://www.gov.pl/web/uw-pomorski/zezwolenie-na-prowadzenie-domu-pomocy-spolecznej2",
+    "https://api.sejm.gov.pl/eli/acts/DU/2004/593",
+    "https://nipip.pl/weryfikacja-pwz/"
+   ],
+   "verified": false,
+   "notes": "Latest consolidated text of the act: Dz.U. 2026 poz. 639.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "PT",
+   "country": "Portugal",
+   "level": "National (mainland)",
+   "level_note": "The Social Security Institute (ISS) licenses residential homes for older people (ERPI) on the mainland. Azores and Madeira not checked.",
+   "inspectorate_en": "Social Security Institute (ISS)",
+   "inspectorate_local": "Instituto da Segurança Social, I.P.",
+   "inspectorate_url": "https://www.gov.pt/servicos/estrutura-residencial-para-pessoas-idosas-licenca-de-funcionamento",
+   "main_law_en": "Ordinance 67/2012 on residential homes for older people; Decree-Law 64/2007 on licensing and inspection",
+   "main_law_local": "Portaria n.º 67/2012 (alterada pela Portaria n.º 349/2023); Decreto-Lei n.º 64/2007 (alterado pelo DL 33/2014)",
+   "main_law_url": "https://diariodarepublica.pt/dr/detalhe/portaria/67-2012-553657",
+   "nurse_register_name": "Pesquisa de Enfermeiros Registados (Ordem dos Enfermeiros)",
+   "nurse_register_url": "https://www.ordemenfermeiros.pt/pesquisa-de-enfermeiros-registados/",
+   "languages": [
+    "Portuguese"
+   ],
+   "sources": [
+    "https://www.gov.pt/servicos/estrutura-residencial-para-pessoas-idosas-licenca-de-funcionamento",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/67-2012-553657",
+    "https://www.ordemenfermeiros.pt/pesquisa-de-enfermeiros-registados/"
+   ],
+   "verified": false,
+   "notes": "The Diário da República page came back empty; the link comes from official search results.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "RO",
+   "country": "Romania",
+   "level": "National",
+   "level_note": "Providers are accredited and each service licensed (lists published by the Ministry of Labour). Social inspectors of ANPIS and its county offices check minimum quality standards.",
+   "inspectorate_en": "National Agency for Payments and Social Inspection (ANPIS); Ministry of Labour (accreditation and licences)",
+   "inspectorate_local": "Agenția Națională pentru Plăți și Inspecție Socială; Ministerul Muncii și Solidarității Sociale",
+   "inspectorate_url": "https://www.mmanpis.ro/inspectie-sociala/acreditare-licentiere-furnizori-de-servicii-sociale/",
+   "main_law_en": "Law 197/2012 on quality in social services; Order 29/2019 (minimum quality standards); Law 17/2000 on social assistance for older people",
+   "main_law_local": "Legea nr. 197/2012 privind asigurarea calității în domeniul serviciilor sociale; Ordinul nr. 29/2019; Legea nr. 17/2000",
+   "main_law_url": "https://legislatie.just.ro/Public/DetaliiDocument/142677",
+   "nurse_register_name": "Single national register kept by OAMGMAMR (no public online search found)",
+   "nurse_register_url": "https://www.oamr.ro/",
+   "languages": [
+    "Romanian"
+   ],
+   "sources": [
+    "https://legislatie.just.ro/Public/DetaliiDocument/142677",
+    "https://legislatie.just.ro/Public/DetaliiDocument/80013",
+    "https://www.oamr.ro/"
+   ],
+   "verified": false,
+   "notes": "PARTLY VERIFIED: the ministry and ANPIS websites did not answer. Roles come from official search results and a county office presentation.",
+   "check": "partly"
+  },
+  {
+   "iso2": "SK",
+   "country": "Slovakia",
+   "level": "Regional registration, national inspection",
+   "level_note": "Providers must be entered in the register of the self-governing region (Act 448/2008, s. 62(1)). The Ministry's Social Affairs Inspectorate inspects nationwide.",
+   "inspectorate_en": "Social Affairs Inspectorate, Ministry of Labour (inspection); self-governing regions (registration)",
+   "inspectorate_local": "Inšpekcia v sociálnych veciach, Ministerstvo práce, sociálnych vecí a rodiny SR; vyšší územný celok",
+   "inspectorate_url": "https://www.employment.gov.sk/sk/uvodna-stranka/inspekcia-socialnych-veciach/",
+   "main_law_en": "Act No. 448/2008 on Social Services",
+   "main_law_local": "Zákon č. 448/2008 Z. z. o sociálnych službách",
+   "main_law_url": "https://static.slov-lex.sk/pdf/SK/ZZ/2008/448/ZZ_2008_448_20260101.pdf",
+   "nurse_register_name": "Register of the Slovak Chamber of Nurses and Midwives (no public online search)",
+   "nurse_register_url": "https://www.sksapa.sk/odborna-verejnost/registracia",
+   "languages": [
+    "Slovak"
+   ],
+   "sources": [
+    "https://www.employment.gov.sk/sk/uvodna-stranka/inspekcia-socialnych-veciach/",
+    "https://static.slov-lex.sk/pdf/SK/ZZ/2008/448/ZZ_2008_448_20260101.pdf",
+    "https://www.sksapa.sk/odborna-verejnost/registracia"
+   ],
+   "verified": false,
+   "notes": "Use the consolidated version of Act 448/2008 in force on the day.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "SI",
+   "country": "Slovenia",
+   "level": "National",
+   "level_note": "The Ministry issues work permits for institutional care; a national inspectorate inspects homes for older people. Health care in the homes is supervised by health bodies.",
+   "inspectorate_en": "Inspectorate for Social Affairs and Long-Term Care (IRSSD)",
+   "inspectorate_local": "Inšpektorat Republike Slovenije za socialne zadeve in dolgotrajno oskrbo",
+   "inspectorate_url": "https://www.gov.si/drzavna-uprava/organi-v-sestavi/inspektorat-za-socialne-zadeve-in-dolgotrajno-oskrbo/o-inspektoratu/",
+   "main_law_en": "Social Assistance Act; Long-Term Care Act",
+   "main_law_local": "Zakon o socialnem varstvu (ZSV); Zakon o dolgotrajni oskrbi",
+   "main_law_url": "https://pisrs.si/pregledPredpisa?id=ZAKO869",
+   "nurse_register_name": "Register kept by the Nurses and Midwives Association (not publicly accessible)",
+   "nurse_register_url": "https://spot.gov.si/sl/dejavnosti-in-poklici/dovoljenja/vpis-v-register-izvajalcev-v-dejavnosti-zdravstvene-in-babiske-nege",
+   "languages": [
+    "Slovene",
+    "Italian and Hungarian (in some municipalities)"
+   ],
+   "sources": [
+    "https://spot.gov.si/sl/dejavnosti-in-poklici/dejavnosti/celodnevno-institucionalno-varstvo-starejsih-oseb",
+    "https://www.gov.si/drzavna-uprava/organi-v-sestavi/inspektorat-za-socialne-zadeve-in-dolgotrajno-oskrbo/o-inspektoratu/",
+    "https://pisrs.si/pregledPredpisa?id=ZAKO869"
+   ],
+   "verified": false,
+   "notes": "The ministry has changed names several times. A new nursing act (2026) may change the register rules.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "ES",
+   "country": "Spain",
+   "level": "Regional (17 Autonomous Communities)",
+   "level_note": "Each Autonomous Community authorises, registers and inspects residential homes. Examples: Comunidad de Madrid (Ley 12/2022), Catalonia (Llei 12/2007, RESES register).",
+   "inspectorate_en": "Regional social services ministry, for example Catalonia's Department of Social Rights and Inclusion",
+   "inspectorate_local": "Generalitat de Catalunya, Departament de Drets Socials i Inclusió (RESES); Comunidad de Madrid, consejería de servicios sociales",
+   "inspectorate_url": "https://dretssocials.gencat.cat/ca/ambits_tematics/serveis_socials/entitats_serveis_i_equipaments_socials/RESES/",
+   "main_law_en": "Regional social services acts, for example Madrid Act 12/2022 and Catalonia Act 12/2007",
+   "main_law_local": "Ley 12/2022 de Servicios Sociales de la Comunidad de Madrid; Llei 12/2007 de serveis socials (Catalunya)",
+   "main_law_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13538",
+   "nurse_register_name": "State Register of Health Professionals (REPS), Ministry of Health (not yet complete)",
+   "nurse_register_url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/registroEstatal/ciudadanosREPS.htm",
+   "languages": [
+    "Spanish",
+    "Catalan, Basque, Galician, Valencian (co-official in some regions)"
+   ],
+   "sources": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13538",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19189",
+    "https://dretssocials.gencat.cat/ca/ambits_tematics/serveis_socials/entitats_serveis_i_equipaments_socials/RESES/",
+    "https://www.sanidad.gob.es/areas/profesionesSanitarias/registroEstatal/ciudadanosREPS.htm"
+   ],
+   "verified": false,
+   "notes": "A missing name in REPS does not prove a nurse is unregistered. The Madrid inspection directorate's name is not verified.",
+   "check": "ai-assisted"
+  },
+  {
+   "iso2": "SE",
+   "country": "Sweden",
+   "level": "National",
+   "level_note": "Municipalities provide care for older people. IVO grants permits to private providers of special housing for older people; municipal homes are entered in IVO's care register. IVO supervises.",
+   "inspectorate_en": "Health and Social Care Inspectorate (IVO)",
+   "inspectorate_local": "Inspektionen för vård och omsorg",
+   "inspectorate_url": "https://www.ivo.se/vard-omsorgsgivare/tillstand/sol-verksamheter/sarskild-boendeform-aldre/",
+   "main_law_en": "Social Services Act (SFS 2025:400), in force 1 July 2025",
+   "main_law_local": "Socialtjänstlag (2025:400)",
+   "main_law_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/socialtjanstlag-2025400_sfs-2025-400/",
+   "nurse_register_name": "Register of authorised healthcare professionals (HOSP), Socialstyrelsen (by request, no online search)",
+   "nurse_register_url": "https://socialstyrelsen.se/en/statistics-and-data/registers/the-register-of-authorised-healthcare-professionals-hosp/",
+   "languages": [
+    "Swedish",
+    "national minority languages: Finnish, Yiddish, Meänkieli, Romani Chib, Sami"
+   ],
+   "sources": [
+    "https://www.ivo.se/vard-omsorgsgivare/tillstand/sol-verksamheter/sarskild-boendeform-aldre/",
+    "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/socialtjanstlag-2025400_sfs-2025-400/",
+    "https://socialstyrelsen.se/en/statistics-and-data/registers/the-register-of-authorised-healthcare-professionals-hosp/"
+   ],
+   "verified": false,
+   "notes": "Nursing care in the homes also falls under the Health and Medical Services Act (HSL 2017:30).",
+   "check": "ai-assisted"
+  }
+ ]
+}

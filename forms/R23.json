@@ -1,0 +1,336 @@
+{
+ "order": 6,
+ "id": "R23",
+ "title": "Daily personal care record (healthcare assistant)",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Daily care",
+ "purpose": "What the healthcare assistant did and noticed",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every shift",
+ "keep": "As your national rules require",
+ "search": "hca carer washing dressing care notes",
+ "how_to_use": [
+  "Fill it in during the shift, not at the end from memory.",
+  "Write what you saw and heard. Do not guess why.",
+  "Tell the nurse at once about a change, then write the time."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "shift",
+     "label": "Shift",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "healthcare_assistant",
+     "label": "Healthcare assistant",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Write what you saw, heard and did. Use the resident's own words. Do not guess causes. This does not replace the nurse's daily record (R05)."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "care",
+     "label": "Care",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "choice_offered_and_help_given",
+     "label": "Choice offered, and help given",
+     "required": false,
+     "width": 3.6
+    },
+    {
+     "key": "what_i_noticed",
+     "label": "What I noticed",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Washing and bathing",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Mouth, teeth, dentures",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Dressing and grooming",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Skin",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Using the toilet, continence",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Moving and position",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Eating and drinking",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Mood and sleep",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Activities and visitors",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 13
+  },
+  {
+   "type": "ticks",
+   "key": "refused_or_missed",
+   "label": "Refused or missed",
+   "required": false,
+   "options": [
+    "Nothing",
+    "Wash",
+    "Food",
+    "Drink",
+    "Moving",
+    "Other"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "if_refused_what_they_said_and",
+   "label": "If refused: what they said, and what I tried",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "ticks",
+   "key": "told_the_nurse_about",
+   "label": "Told the nurse about",
+   "required": false,
+   "options": [
+    "Skin change",
+    "Pain",
+    "Fall",
+    "New confusion",
+    "Not eating or drinking",
+    "Breathing",
+    "Other"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "nurse_told",
+     "label": "Nurse told",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "time_2",
+     "label": "Time",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Healthcare assistant",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "19 Dec 2026",
+   "Day",
+   "C. Example"
+  ],
+  [
+   [
+    "Chose a wash, not a shower. One person helped",
+    "Tired after",
+    "08:30"
+   ],
+   [
+    "Cleaned own teeth",
+    "Nothing new",
+    "08:45"
+   ],
+   [
+    "Picked the blue cardigan. Help with buttons",
+    "",
+    "09:00"
+   ],
+   [
+    "Cream on both heels, as in the plan",
+    "Left heel is pink",
+    "09:05"
+   ],
+   [
+    "Walked with frame, two staff",
+    "",
+    "10:00"
+   ],
+   [
+    "Two staff, frame",
+    "Holds right hip when standing",
+    "10:00"
+   ],
+   [
+    "Half of breakfast. Two cups of tea",
+    "Says not hungry",
+    "09:20"
+   ],
+   [
+    "Slept in the chair after lunch",
+    "Quiet today",
+    "14:00"
+   ],
+   [
+    "Son visited",
+    "Laughing with Tom",
+    "15:00"
+   ]
+  ],
+  [
+   "Food"
+  ],
+  "\"I am not hungry, love.\" Offered brown bread at 11:00. Ate one slice.",
+  [
+   "Skin change",
+   "Pain"
+  ],
+  [
+   "A. Example",
+   "09:10, 10:05"
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "19 Dec 2026"
+   ],
+   [
+    "A. Example",
+    "(signed on paper)",
+    "19 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "What was offered, what help was given, what the healthcare assistant noticed, and which nurse was told.",
+  "what_we_did": "Added a line for what was refused, and a box for what the nurse was told and when."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

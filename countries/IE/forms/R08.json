@@ -1,0 +1,134 @@
+{
+ "reference": "Schedule 3 para 4(g)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "Every time restraint is used, the centre records who, why, what was tried first, what kind and how long. S.I. 415/2013, Schedule 3, paragraph 4(g). Restraint must follow national policy, Regulation 7(3).",
+  "findings": "Managing behaviour that is challenging (Regulation 7): 1 of the 22 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The reason, what was tried first, the nature of the restraint and its duration.",
+  "what_we_did": "Added the resident's view and a plan to end its use."
+ },
+ "how_to_use": [
+  "Try other ways first, and write what you tried.",
+  "Check the resident while it is in use, and write the times.",
+  "Count it for the quarterly report to HIQA, form NF39A."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_time",
+     "label": "Start time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "end_time",
+     "label": "End time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "total_duration",
+     "label": "Total duration",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type_of_restraint",
+   "label": "Type of restraint",
+   "required": false,
+   "options": [
+    "Physical",
+    "Environmental",
+    "Chemical"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "nature_of_the_restraint_for_example",
+   "label": "Nature of the restraint (for example bedrail, lap belt, locked door)",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "reason_for_use",
+   "label": "Reason for use",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_was_tried_first_to_manage",
+   "label": "What was tried first to manage the behaviour",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "resident_s_view_and_consent",
+   "label": "Resident's view and consent",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "checks_made_while_in_use_with",
+   "label": "Checks made while in use, with times",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "plan_to_reduce_or_end_its",
+   "label": "Plan to reduce or end its use",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "note",
+   "text": "Department of Health policy, as quoted by HIQA, states that chemical restraint is always unacceptable. Report restrictive practices each quarter on HIQA form NF39A."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Person in charge"
+   ]
+  }
+ ]
+}

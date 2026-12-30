@@ -1,0 +1,202 @@
+{
+ "reference": "Reg 3, Schedule 1",
+ "keep": "No period set in these regulations",
+ "search": "statement purpose registration schedule 1",
+ "rulebook": {
+  "rule": "The provider writes a statement of purpose with the items in Schedule 1, and reviews it at intervals of not less than one year. S.I. 415/2013, Regulation 3.",
+  "findings": "Statement of purpose (Regulation 3): 1 of the 3 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "All the items in Schedule 1.",
+  "what_we_did": "Turned Schedule 1 into a checklist with page numbers."
+ },
+ "layout": [
+  {
+   "type": "note",
+   "text": "Use this sheet to write and check the statement of purpose. All 17 items are required by Schedule 1."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "version",
+     "label": "Version",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review_at_least_yearly",
+     "label": "Next review (at least yearly)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "item_required_by_schedule_1",
+     "label": "Item required by Schedule 1",
+     "required": false,
+     "width": 6
+    },
+    {
+     "key": "page",
+     "label": "Page",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "1. Information in the certificate of registration",
+     "",
+     ""
+    ],
+    [
+     "2(a). Aims and objectives",
+     "",
+     ""
+    ],
+    [
+     "2(b). Care needs the centre is intended to meet",
+     "",
+     ""
+    ],
+    [
+     "2(c). Facilities provided to meet those needs",
+     "",
+     ""
+    ],
+    [
+     "2(d). Services provided to meet those needs",
+     "",
+     ""
+    ],
+    [
+     "2(e). Admission criteria, including any emergency admissions",
+     "",
+     ""
+    ],
+    [
+     "3. Age range and sex of residents",
+     "",
+     ""
+    ],
+    [
+     "4. Rooms: size and main use (text or floor plan)",
+     "",
+     ""
+    ],
+    [
+     "5. Separate day care facilities, if any",
+     "",
+     ""
+    ],
+    [
+     "6. Total staff in whole time equivalents, with management and nursing",
+     "",
+     ""
+    ],
+    [
+     "7. Organisational structure",
+     "",
+     ""
+    ],
+    [
+     "8. Cover when the person in charge is absent or runs another centre",
+     "",
+     ""
+    ],
+    [
+     "9. Care plan review arrangements",
+     "",
+     ""
+    ],
+    [
+     "10. Specific therapeutic techniques and their supervision",
+     "",
+     ""
+    ],
+    [
+     "11. Privacy and dignity",
+     "",
+     ""
+    ],
+    [
+     "12. Social activities, hobbies and leisure",
+     "",
+     ""
+    ],
+    [
+     "13. Consultation with residents",
+     "",
+     ""
+    ],
+    [
+     "14. Religious services",
+     "",
+     ""
+    ],
+    [
+     "15. Contact between residents and their family",
+     "",
+     ""
+    ],
+    [
+     "16. Dealing with complaints",
+     "",
+     ""
+    ],
+    [
+     "17. Fire precautions and emergency procedures",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ]
+}

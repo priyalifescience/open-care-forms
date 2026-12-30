@@ -1,0 +1,215 @@
+{
+ "order": 22,
+ "id": "R35",
+ "title": "Contract support record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Moving in and moving out",
+ "purpose": "How the contract was explained, and who signed",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "When the contract is explained or signed",
+ "keep": "As your national rules require",
+ "search": "contract agreement fees sign admission",
+ "how_to_use": [
+  "Give the resident time to read the contract, and offer an advocate.",
+  "Write down each question and answer.",
+  "If someone else signs, write their legal authority to sign."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "contract_dated",
+     "label": "Contract dated",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "explained_by",
+     "label": "Explained by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date_explained",
+     "label": "Date explained",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "help_given",
+   "label": "Help given",
+   "required": false,
+   "options": [
+    "Large print",
+    "Easy read",
+    "Interpreter",
+    "Advocate",
+    "Family or friend",
+    "Extra time"
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "explained",
+   "label": "Explained",
+   "required": false,
+   "options": [
+    "Services",
+    "Fees and extra charges",
+    "Public funding scheme",
+    "Bedroom and number sharing",
+    "Leaving and notice",
+    "How to complain"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "questions_the_resident_asked_and_the",
+   "label": "Questions the resident asked, and the answers",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "ticks",
+   "key": "signing",
+   "label": "Signing",
+   "required": false,
+   "options": [
+    "Resident signed",
+    "Resident chose not to sign",
+    "Resident was not able to sign",
+    "Someone else signed"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "if_the_resident_did_not_sign",
+   "label": "If the resident did not sign: why, and what happened next",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "if_someone_else_signed_name",
+     "label": "If someone else signed: name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "legal_authority_to_sign",
+     "label": "Legal authority to sign",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Resident",
+    "Staff member"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "1 Dec 2026",
+   "E. Example",
+   "1 Dec 2026"
+  ],
+  [
+   "Large print",
+   "Family or friend",
+   "Extra time"
+  ],
+  [
+   "Services",
+   "Fees and extra charges",
+   "Public funding scheme",
+   "Bedroom and number sharing",
+   "Leaving and notice",
+   "How to complain"
+  ],
+  "\"Is the hairdresser extra?\" Yes. The price list was shown and a copy given.",
+  [
+   "Resident signed"
+  ],
+  "",
+  [
+   "Not needed",
+   ""
+  ],
+  [
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "Who explained the contract, the help given, the questions asked, and what happened if the resident did not sign.",
+  "what_we_did": "Kept questions and answers in the resident's own words. It does not replace the contract."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

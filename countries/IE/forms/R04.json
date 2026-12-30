@@ -1,0 +1,130 @@
+{
+ "reference": "Reg 5(4)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The care plan is formally reviewed at least every 4 months, after talking with the resident and, where appropriate, the family. S.I. 415/2013, Regulation 5(4).",
+  "findings": "In some of the 9 homes where care plans fell short, the plan had not been updated after a change.",
+  "must_hold": "What the resident says, what changed since the last review, and what is different in the plan from today.",
+  "what_we_did": "Put the resident's own words first, before the staff view."
+ },
+ "when": "At least every 4 months",
+ "how_to_use": [
+  "Talk with the resident before you write.",
+  "Do a review sooner than 4 months if something changes, for example after a fall.",
+  "Change the care plan itself too. This sheet only records the review."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "last_review",
+     "label": "Last review",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "this_review",
+     "label": "This review",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "next_review_within_4_months",
+     "label": "Next review (within 4 months)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_the_resident_says_about_their",
+   "label": "What the resident says about their care",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "what_family_say_where_appropriate",
+   "label": "What family say, where appropriate",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last review",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "need",
+     "label": "Need",
+     "required": true,
+     "width": 2.5
+    },
+    {
+     "key": "change_to_the_plan",
+     "label": "Change to the plan",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "from_date",
+     "label": "From date",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 8
+  },
+  {
+   "type": "ticks",
+   "key": "outcome",
+   "label": "Outcome",
+   "required": false,
+   "options": [
+    "No change",
+    "Plan revised",
+    "New assessment needed"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ]
+}

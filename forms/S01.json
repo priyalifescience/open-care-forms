@@ -1,0 +1,235 @@
+{
+ "order": 19,
+ "id": "S01",
+ "title": "Staff file checklist",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Problems found at inspections",
+ "purpose": "The documents each staff file must hold",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Before the person starts",
+ "keep": "As your national rules require",
+ "search": "police vetting references recruitment new staff",
+ "how_to_use": [
+  "Check each document yourself before the person starts.",
+  "Write the date you saw it, not \"yes\".",
+  "Ask about every gap in work history and write the answer."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_staff_member",
+     "label": "Name of staff member",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "required_by_schedule_2",
+     "label": "Item",
+     "required": false,
+     "width": 6
+    },
+    {
+     "key": "seen_on",
+     "label": "Seen on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "checked_by",
+     "label": "Checked by",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "1. Proof of identity: full name, address, date of birth, recent photograph",
+     "",
+     ""
+    ],
+    [
+     "2. Vetting disclosure (National Vetting Bureau Act 2012)",
+     "",
+     ""
+    ],
+    [
+     "3. Evidence of relevant qualifications or accredited training",
+     "",
+     ""
+    ],
+    [
+     "4. Current professional registration, where it applies",
+     "",
+     ""
+    ],
+    [
+     "5. Full employment history, with any gaps explained",
+     "",
+     ""
+    ],
+    [
+     "6. Letters, reports, disciplinary and other employment records",
+     "",
+     ""
+    ],
+    [
+     "7. Any previous experience of running a designated centre",
+     "",
+     ""
+    ],
+    [
+     "8(a). Written reference: most recent employer, if any",
+     "",
+     ""
+    ],
+    [
+     "8(b). Second written reference",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "employment_gaps_and_explanation",
+   "label": "Employment gaps and explanation",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "anything_still_missing_and_the_date",
+   "label": "Anything still missing, and the date due",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "note",
+   "text": "Keep for as long as your national rules require after the person leaves."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Checked by",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Sam Example (invented)",
+   "Healthcare assistant",
+   "11 Jan 2027"
+  ],
+  [
+   [
+    "4 Dec 2026",
+    "E. Example"
+   ],
+   [
+    "9 Dec 2026",
+    "E. Example"
+   ],
+   [
+    "4 Dec 2026",
+    "E. Example"
+   ],
+   [
+    "Not needed",
+    "E. Example"
+   ],
+   [
+    "4 Dec 2026",
+    "E. Example"
+   ],
+   [
+    "None yet",
+    "E. Example"
+   ],
+   [
+    "None",
+    "E. Example"
+   ],
+   [
+    "10 Dec 2026",
+    "E. Example"
+   ],
+   [
+    "",
+    ""
+   ]
+  ],
+  "March to September 2024: caring for a parent at home. Confirmed by letter, 4 December.",
+  "Second reference: asked 4 December. Due before 11 January.",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "Identity, vetting, qualifications, registration, full work history, other records, past experience and two references.",
+  "what_we_did": "Added a box for gaps in work history, because that is what was missing."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

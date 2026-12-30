@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these forms or this code, please cite them as below."
+title: "Open Care Forms: free, open care forms for care homes in the EU"
+type: software
+version: "0.4.0"
+date-released: "2026-12-30"
+license: ["CC-BY-4.0", "Apache-2.0"]
+repository-code: "https://github.com/priyalifescience/open-care-forms"
+url: "https://priyalifescience.com"
+authors:
+  - family-names: "Prasannan"
+    given-names: "Sreepriya"
+    orcid: "https://orcid.org/0009-0002-2392-0806"
+    affiliation: "Priya Life Science"
+  - name: "Priya Life Science"
+    website: "https://priyalifescience.com"
+keywords: ["care home", "nursing home", "long-term care", "documentation", "forms", "records", "European Union", "open source"]
+abstract: "One hundred and twenty-three printable, typeable and editable care forms for care homes, with a country-neutral EU core edition and country editions (Ireland first). Every form is a draft until a registered nurse from the country reviews it."

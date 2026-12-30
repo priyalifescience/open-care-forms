@@ -1,0 +1,310 @@
+{
+ "order": 46,
+ "id": "R49",
+ "title": "Moving and handling plan",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "physiotherapist or moving and handling adviser"
+ ],
+ "group": "Risks and harm",
+ "purpose": "How to help this person move safely",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "On admission; after any fall or change",
+ "keep": "As your national rules require",
+ "search": "moving handling hoist sling transfer lifting walking",
+ "how_to_use": [
+  "Watch the person move before you write.",
+  "Write what they can do, not only what they cannot.",
+  "Check the sling size and the safe load of the hoist every time."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "weight_date",
+     "label": "Weight, date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "height",
+     "label": "Height",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "can_stand_and_take_weight",
+     "label": "Can stand and take weight?",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "follows_instructions",
+     "label": "Follows instructions?",
+     "required": false,
+     "width": 1.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "pain_weakness_tubes_skin_or_mood_that_matter",
+   "label": "Pain, weakness, tubes, skin or mood that matters when moving",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "move",
+     "label": "Move",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "what_the_person_can_do",
+     "label": "What the person can do",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "staff",
+     "label": "Staff",
+     "required": false,
+     "width": 0.6
+    },
+    {
+     "key": "equipment_sling_type_and_size",
+     "label": "Equipment, sling type and size",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "watch_out_for",
+     "label": "Watch out for",
+     "required": false,
+     "width": 1.6
+    }
+   ],
+   "rows": [
+    [
+     "In and out of bed",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Up in bed, turning",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bed to chair",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Toilet",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bath or shower",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Walking",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "In and out of a car",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Up from the floor",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 14
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "plan_checked_again_on",
+     "label": "Plan checked again on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "reason",
+     "label": "Reason",
+     "required": false,
+     "width": 2.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "58 kg, 2 Jan",
+   "160 cm",
+   "Yes, with a frame",
+   "Yes"
+  ],
+  "Sore left knee. Tired in the evening.",
+  [
+   [
+    "Sits up and turns by herself",
+    "1",
+    "Bed at knee height",
+    "Dizzy when she stands"
+   ],
+   [
+    "Alone",
+    "0",
+    "",
+    ""
+   ],
+   [
+    "Stands, takes 3 steps",
+    "1",
+    "Frame",
+    "Left knee"
+   ],
+   [
+    "Same",
+    "1",
+    "Frame, rail",
+    ""
+   ],
+   [
+    "Steps in with help",
+    "1",
+    "Shower chair",
+    "Wet floor"
+   ],
+   [
+    "20 metres",
+    "1",
+    "Frame, shoes on",
+    "Tired after dinner"
+   ],
+   [
+    "Turns, then sits",
+    "1",
+    "Turning cushion",
+    ""
+   ],
+   [
+    "Cannot",
+    "2",
+    "Hoist, medium sling",
+    "Check for injury first"
+   ]
+  ],
+  [
+   "2 April 2027",
+   ""
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ],
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "For each move: how many staff, which equipment, and what the person can do.",
+  "what_we_did": "One line for each everyday move, so staff find the answer in seconds."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

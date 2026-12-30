@@ -1,0 +1,217 @@
+{
+ "order": 61,
+ "id": "R18",
+ "title": "End of life wishes",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "palliative care nurse"
+ ],
+ "group": "Rights and choices",
+ "purpose": "What matters to the person near the end of life",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "When the resident is ready; review with care plan",
+ "keep": "As your national rules require",
+ "search": "palliative death dying wishes",
+ "how_to_use": [
+  "Wait until the resident is ready, and let them lead.",
+  "Do a little at a time. Nothing has to be finished today.",
+  "Tell the doctor about any treatment wishes, and review often."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Go at the resident's pace. They can stop, change their mind, or choose not to talk about it. Needs review by a palliative care nurse before use."
+  },
+  {
+   "type": "text",
+   "key": "what_matters_most_to_me",
+   "label": "What matters most to me",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "where_i_would_like_to_be",
+   "label": "Where I would like to be cared for",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "people_i_want_with_me_and",
+   "label": "People I want with me, and people I want told",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "faith_culture_music_and_comfort",
+   "label": "Faith, culture, music, and comfort",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "treatments_i_do_or_do_not",
+   "label": "Treatments I do or do not want, and who I discussed this with",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "ticks",
+   "key": "already_in_place",
+   "label": "Already in place",
+   "required": false,
+   "options": [
+    "Advance healthcare directive",
+    "Enduring power of attorney",
+    "Decision support arrangement",
+    "None"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "where_the_documents_are_kept",
+     "label": "Where the documents are kept",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "doctor_told_on",
+     "label": "Doctor told on",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "wishes_after_death",
+   "label": "Wishes after death",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "review_date",
+     "label": "Review date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "any_change",
+     "label": "Any change",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 3,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Resident",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  "Music. A window open. No fuss.",
+  "Here, in my own room.",
+  "Tom and my sister Kate. Phone them at any hour.",
+  "Catholic. Would like the priest. Traditional music, played low.",
+  "Not discussed yet. Nora wants Dr Example and Tom there when it is.",
+  [
+   "None"
+  ],
+  [
+   "Not needed yet",
+   "15 Dec 2026"
+  ],
+  "Tom knows. It is written in a letter he keeps.",
+  [
+   [
+    "15 March 2027",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "What matters to the person, where they want to be, who they want with them, and their wishes after death.",
+  "what_we_did": "Began with what matters, not with treatment."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

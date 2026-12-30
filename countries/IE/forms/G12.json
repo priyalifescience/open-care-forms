@@ -1,0 +1,163 @@
+{
+ "title": "Staff folder: the Act, regulations, standards and guidance",
+ "reference": "Reg 16(2)",
+ "keep": "No period set in these regulations",
+ "search": "act regulations standards guidance folder",
+ "rulebook": {
+  "rule": "Staff can get copies of the Act, the regulations, the standards and relevant guidance. S.I. 415/2013, Regulation 16(2).",
+  "findings": "Training and staff development (Regulation 16): 12 of the 31 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Copies of the Act and regulations, the standards, and relevant guidance.",
+  "what_we_did": "Named each document, so an old copy is easy to notice."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "copy_available_to_staff",
+     "label": "Copy available to staff",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "version_or_date",
+     "label": "Version or date",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "where_it_is_kept",
+     "label": "Where it is kept",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "checked",
+     "label": "Checked",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Health Act 2007",
+     "",
+     "",
+     ""
+    ],
+    [
+     "S.I. 415 of 2013 (care and welfare), with all amendments up to S.I. 98 of 2025",
+     "",
+     "",
+     ""
+    ],
+    [
+     "S.I. 61 of 2015 (registration), with amendments",
+     "",
+     "",
+     ""
+    ],
+    [
+     "National Standards for Residential Care Settings for Older People, 2016",
+     "",
+     "",
+     ""
+    ],
+    [
+     "National Standards for infection prevention and control in community services",
+     "",
+     "",
+     ""
+    ],
+    [
+     "National Standards for Adult Safeguarding",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Government and agency guidance (list below)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "how_staff_are_told_about_changes",
+   "label": "How staff are told about changes",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ]
+}

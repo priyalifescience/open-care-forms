@@ -1,0 +1,202 @@
+{
+ "order": 23,
+ "id": "R15",
+ "title": "Money, valuables and furniture",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Moving in and moving out",
+ "purpose": "Money, valuables and furniture kept for a resident",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Each deposit, use or return",
+ "keep": "As your national rules require",
+ "search": "property cash jewellery belongings",
+ "how_to_use": [
+  "Count money with the resident.",
+  "Write each use on the same day and keep the receipt.",
+  "Ask the resident to sign when something is returned."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Money and valuables"
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_in",
+     "label": "Date in",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "money_or_item",
+     "label": "Money or item",
+     "required": true,
+     "width": 2.4
+    },
+    {
+     "key": "date_out",
+     "label": "Date out",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "purpose_if_used",
+     "label": "Purpose if used",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "resident_signs_for_return",
+     "label": "Resident signs for return",
+     "required": true,
+     "width": 1.7
+    },
+    {
+     "key": "staff",
+     "label": "Staff",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 9,
+   "row_height_mm": 11
+  },
+  {
+   "type": "heading",
+   "text": "Furniture brought by the resident"
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "item_and_condition",
+     "label": "Item and condition",
+     "required": true,
+     "width": 5
+    },
+    {
+     "key": "removed",
+     "label": "Removed",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Resident or representative",
+    "Staff member"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "1 Dec",
+    "EUR 60 in an envelope",
+    "10 Dec",
+    "Hairdresser, EUR 25",
+    "Nora Example",
+    "E.E."
+   ],
+   [
+    "1 Dec",
+    "Gold wedding ring, in the safe",
+    "",
+    "",
+    "",
+    "E.E."
+   ]
+  ],
+  [
+   [
+    "1 Dec",
+    "Armchair, green, good condition",
+    ""
+   ],
+   [
+    "1 Dec",
+    "Framed photograph of family",
+    ""
+   ]
+  ],
+  [
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "Dates in and out, what it was used for, the resident's signature on return, and the furniture.",
+  "what_we_did": "Put money and furniture on one page, with a staff initial on every line."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

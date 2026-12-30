@@ -1,0 +1,10 @@
+{
+ "reference": "Reg 28; HIQA guidance v3.1, p. 171",
+ "keep": "4 years from making (Reg 21(4))",
+ "rulebook": {
+  "rule": "The provider gives adequate means of escape, including emergency lighting, and makes arrangements to maintain them. S.I. 415/2013, Regulation 28(1)(b) and (c).",
+  "findings": "Fire precautions (Regulation 28): 9 of the 12 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What was checked, when, the faults, and when they were fixed.",
+  "what_we_did": "Kept faults on the same page as the checks."
+ }
+}

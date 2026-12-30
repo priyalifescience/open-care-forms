@@ -1,0 +1,135 @@
+{
+ "reference": "Assisted Decision-Making (Capacity) Act 2015",
+ "keep": "No period set in these regulations",
+ "search": "capacity decision assisted consent 2015 act",
+ "rulebook": {
+  "rule": "A person is presumed able to decide unless shown otherwise, and gets practical help to decide first. Capacity is judged for one decision at the time it is made. Assisted Decision-Making (Capacity) Act 2015, sections 3 and 8.",
+  "findings": "The reports we read did not cover this rule.",
+  "must_hold": "The decision, how information was given, the help tried, and the person's will and preferences.",
+  "what_we_did": "One form for one decision, because the answer can be different next time."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Start from the view that the resident can decide. Follow the Decision Support Service codes of practice. One form for each decision."
+  },
+  {
+   "type": "text",
+   "key": "the_decision_to_be_made",
+   "label": "The decision to be made",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "by_when",
+     "label": "By when",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "who_is_asking",
+     "label": "Who is asking",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "information_given_and_how_words_pictures",
+   "label": "Information given, and how (words, pictures, time of day, person present)",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "ticks",
+   "key": "the_resident_could",
+   "label": "The resident could",
+   "required": false,
+   "options": [
+    "Understand the information",
+    "Keep it long enough to decide",
+    "Weigh it up",
+    "Tell us their choice"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_was_tried_to_help_the",
+   "label": "What was tried to help the resident decide",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "the_resident_s_will_and_preferences",
+   "label": "The resident's will and preferences, in their own words",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "decision_support_arrangement_if_any",
+     "label": "Decision support arrangement, if any",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "name_of_supporter",
+     "label": "Name of supporter",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "outcome_and_next_steps",
+   "label": "Outcome and next steps",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by",
+    "Resident (if they wish)"
+   ]
+  }
+ ]
+}

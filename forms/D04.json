@@ -1,0 +1,236 @@
+{
+ "order": 110,
+ "id": "D04",
+ "title": "Personal data breach report",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "One breach, from finding it to closing it",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 33 and 34",
+ "completed_by": "Data protection contact",
+ "when": "At once; tell the authority within 72 hours where feasible",
+ "keep": "As your national rules require",
+ "search": "gdpr breach lost stolen email wrong person 72 hours",
+ "how_to_use": [
+  "Write down the time you found out. The 72 hours start then.",
+  "Stop the harm first: get the paper back, change the password.",
+  "If you decide not to report, write the reason."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "breach_no",
+     "label": "Breach no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_and_time_found",
+     "label": "Date and time found",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "72_hours_end_at",
+     "label": "72 hours end at",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "found_by",
+     "label": "Found by",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date_and_time_it_happened_if_known",
+     "label": "Date and time it happened, if known",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_happened",
+   "label": "What happened",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "kind_of_data",
+     "label": "Kind of data",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "people_affected_about",
+     "label": "People affected, about",
+     "required": true,
+     "width": 1.2
+    },
+    {
+     "key": "records_about",
+     "label": "Records, about",
+     "required": true,
+     "width": 1.2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "what_was_lost",
+   "label": "What was lost",
+   "required": false,
+   "options": [
+    "Seen by the wrong person",
+    "Changed by mistake",
+    "Lost or not available"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "likely_effects_on_people",
+   "label": "Likely effects on people",
+   "required": true,
+   "height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "what_we_did_at_once_and_what_we_will_do",
+   "label": "What we did at once, and what we will do",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "ticks",
+   "key": "risk_to_people",
+   "label": "Risk to people",
+   "required": false,
+   "options": [
+    "Unlikely",
+    "Risk",
+    "High risk"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "authority_told_date_time_reference",
+     "label": "Authority told: date, time, reference",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "if_not_or_if_late_why",
+     "label": "If not, or if late, why",
+     "required": false,
+     "width": 2.4
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "people_told_date_and_how",
+     "label": "People told: date and how",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "if_not_why",
+     "label": "If not, why",
+     "required": false,
+     "width": 2.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "how_we_will_stop_it_happening_again",
+   "label": "How we will stop it happening again",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data protection contact"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "B-02",
+   "9 Jan 2027, 10:15",
+   "12 Jan 2027, 10:15"
+  ],
+  [
+   "A. Example, nurse",
+   "8 Jan 2027, evening"
+  ],
+  "A care summary was emailed to the wrong clinic.",
+  [
+   "Health data",
+   "1",
+   "1"
+  ],
+  [
+   "Seen by the wrong person"
+  ],
+  "Loss of privacy. No harm known.",
+  "Clinic phoned, email deleted and confirmed in writing.",
+  [
+   "Risk"
+  ],
+  [
+   "11 Jan, 09:00, ref. on file",
+   ""
+  ],
+  [
+   "",
+   "Risk is not high. Told by phone anyway"
+  ],
+  "Second person checks the address before sending.",
+  [
+   [
+    "Q. Example",
+    "(signed on paper)",
+    "11 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "A breach is reported to the data protection authority within 72 hours of becoming aware of it, where feasible, unless it is unlikely to put people at risk. If the risk is high, the people are told too, without undue delay.",
+  "findings": null,
+  "must_hold": "What happened, how many people and records, the likely effects, what was done, and why the authority and the people were or were not told.",
+  "what_we_did": "One page for one breach. The list of all breaches stays in form L03."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

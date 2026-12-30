@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 17, 28; HIQA guidance v3.1, p. 137, 171",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The building is kept in a good state of repair, and equipment for residents is in good working order. S.I. 415/2013, Regulation 17 and Schedule 6, Part 1.",
+  "findings": "Premises (Regulation 17): 17 of the 22 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The item, the check or fault, who fixed it, and when it is safe again.",
+  "what_we_did": "Added the date it is safe to use, because fixed and safe are not always the same day."
+ }
+}

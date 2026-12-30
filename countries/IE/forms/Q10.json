@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 17, 23, 27; HIQA guidance v3.1, p. 48, 137, 165",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Infection control procedures that match the national standards are in place and followed by staff, and the building is clean. S.I. 415/2013, Regulations 17 and 27, as amended by S.I. 98/2025.",
+  "findings": "Infection control (Regulation 27): 11 of the 15 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Chose things you can see on a walk, not in a folder."
+ }
+}

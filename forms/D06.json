@@ -1,0 +1,247 @@
+{
+ "order": 112,
+ "id": "D06",
+ "title": "Photo, video and media consent",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "A free choice about pictures, use by use",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 7 and 9(2)(a)",
+ "completed_by": "Person in charge",
+ "when": "Before any picture is taken; ask again each year",
+ "keep": "As your national rules require",
+ "search": "gdpr consent photo video social media website picture",
+ "how_to_use": [
+  "Ask the resident first. Never assume.",
+  "Saying no must not change the care in any way.",
+  "If the person cannot decide, follow your national law on capacity (form L06)."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "i_agree_to_pictures_of_me_being_used",
+     "label": "I agree to pictures of me being used",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "yes_or_no",
+     "label": "Yes or no",
+     "required": true,
+     "width": 0.8
+    },
+    {
+     "key": "until",
+     "label": "Until",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "On my own care record, for example to show a wound or for safety",
+     "",
+     ""
+    ],
+    [
+     "In the home, for example on a notice board",
+     "",
+     ""
+    ],
+    [
+     "In a family newsletter",
+     "",
+     ""
+    ],
+    [
+     "On the centre's website",
+     "",
+     ""
+    ],
+    [
+     "On social media",
+     "",
+     ""
+    ],
+    [
+     "By a newspaper or television",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "note",
+   "text": "I can say no, and I can change my mind at any time. It will not affect my care. A picture that is already printed or shared online may be hard to take back."
+  },
+  {
+   "type": "text",
+   "key": "how_this_was_explained_and_what_the_person_s",
+   "label": "How this was explained, and what the person said",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "who_to_tell_if_i_change_my_mind",
+     "label": "Who to tell if I change my mind",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "ask_again_on",
+     "label": "Ask again on",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "consent_taken_back",
+   "label": "Consent taken back",
+   "required": false,
+   "options": [
+    "All uses",
+    "Some uses, see notes"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_taken_back",
+     "label": "Date taken back",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_was_removed",
+     "label": "What was removed",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Resident",
+    "Person who explained"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "Yes",
+    "Dec 2027"
+   ],
+   [
+    "Yes",
+    "Dec 2027"
+   ],
+   [
+    "Yes",
+    "Dec 2027"
+   ],
+   [
+    "No",
+    ""
+   ],
+   [
+    "No",
+    ""
+   ],
+   [
+    "No",
+    ""
+   ]
+  ],
+  "Shown examples of each. \"The notice board is grand, but not the internet.\"",
+  [
+   "Nurse in charge",
+   "Dec 2027"
+  ],
+  [],
+  [
+   "",
+   ""
+  ],
+  [
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "3 Jan 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "3 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Consent must be freely given, specific, informed and clear. The centre must be able to show it, and it must be as easy to take back as to give.",
+  "findings": null,
+  "must_hold": "What the person agreed to, use by use, how it was explained, and how they can change their mind.",
+  "what_we_did": "Kept each use on its own line, so that a yes to one is not a yes to all."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "order": 109,
+ "id": "D03",
+ "title": "Data protection impact assessment",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "Checking the risk before we use data in a new way",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 35 and 36",
+ "completed_by": "Data controller",
+ "when": "Before a new system, camera, sensor or AI tool is used",
+ "keep": "As your national rules require",
+ "search": "gdpr dpia impact assessment risk new system ai camera",
+ "how_to_use": [
+  "Do it before you buy or switch on the system.",
+  "Ask residents or families what they think, where that is suitable.",
+  "If a high risk remains, ask the data protection authority before you start."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "what_is_planned",
+     "label": "What is planned",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "1_what_we_will_do_with_what_data_and_why",
+   "label": "1. What we will do, with what data, and why",
+   "required": true,
+   "height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "2_is_it_needed_could_we_do_it_with_less_data",
+   "label": "2. Is it needed? Could we do it with less data?",
+   "required": true,
+   "height_mm": 15
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "3_risk_to_people",
+     "label": "3. Risk to people",
+     "required": true,
+     "width": 2.6
+    },
+    {
+     "key": "how_likely_how_serious",
+     "label": "How likely, how serious",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "4_what_we_will_do_about_it",
+     "label": "4. What we will do about it",
+     "required": true,
+     "width": 2.8
+    },
+    {
+     "key": "who_by_when",
+     "label": "Who, by when",
+     "required": false,
+     "width": 1.3
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "what_residents_families_and_staff_said",
+   "label": "What residents, families and staff said",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "advice_of_the_data_protection_officer_or_adv",
+   "label": "Advice of the data protection officer or adviser",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "ticks",
+   "key": "decision",
+   "label": "Decision",
+   "required": false,
+   "options": [
+    "Go ahead",
+    "Go ahead after changes",
+    "Ask the authority first",
+    "Do not go ahead"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "look_at_this_again_on",
+     "label": "Look at this again on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "reason",
+     "label": "Reason",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data controller"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Bed sensors on the first floor (invented)",
+   "5 Jan 2027"
+  ],
+  "Sensors show when a resident leaves the bed at night, to prevent falls. Data: room, time.",
+  "Yes, for 4 residents only. No sound or video.",
+  [
+   [
+    "Residents feel watched",
+    "Possible, medium",
+    "Ask each person first. Switch off on request",
+    "Nurse in charge, 1 Feb"
+   ],
+   [
+    "Supplier can see names",
+    "Possible, high",
+    "Use room numbers only",
+    "Manager, before start"
+   ]
+  ],
+  "Two residents agreed, one refused.",
+  "Keep the data for 30 days only.",
+  [
+   "Go ahead after changes"
+  ],
+  [
+   "1 July 2027",
+   "Six months of use"
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "An impact assessment is needed before processing that is likely to be a high risk to people, for example large-scale use of health data or systematic monitoring. National authorities publish their own lists.",
+  "findings": null,
+  "must_hold": "What is planned and why, whether it is needed and fair, the risks to people, and what we will do about them.",
+  "what_we_did": "Used the four parts of Article 35(7) as the four parts of the page."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

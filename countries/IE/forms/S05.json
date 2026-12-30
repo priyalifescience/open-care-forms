@@ -1,0 +1,10 @@
+{
+ "reference": "Reg 30",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Volunteers have their role in writing, get supervision and support, and provide a vetting disclosure. S.I. 415/2013, Regulation 30.",
+  "findings": "The reports we read did not cover this rule.",
+  "must_hold": "The role and responsibilities, supervision and support, and the vetting disclosure.",
+  "what_we_did": "Added what the volunteer must not do, to protect both sides."
+ }
+}

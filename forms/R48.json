@@ -1,0 +1,159 @@
+{
+ "order": 37,
+ "id": "R48",
+ "title": "My life and what matters to me",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "The person behind the care plan",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Resident, family and keyworker",
+ "when": "In the first weeks; add to it at any time",
+ "keep": "As your national rules require",
+ "search": "life story history person centred likes hobbies family dementia",
+ "how_to_use": [
+  "Fill it in over tea, not in one go.",
+  "Use the person's own words.",
+  "Ask what may be shown to staff and what is private."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "i_like_to_be_called",
+     "label": "I like to be called",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "my_full_name",
+     "label": "My full name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 0.7
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "the_people_who_matter_most_to_me",
+     "label": "The people who matter most to me",
+     "required": false,
+     "width": 4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "where_i_come_from_my_work_my_family",
+   "label": "Where I come from, my work, my family",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "what_i_am_proud_of",
+   "label": "What I am proud of",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "what_i_love_music_food_places_faith_pets_spo",
+   "label": "What I love (music, food, places, faith, pets, sport)",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "a_good_day_for_me_from_morning_to_night",
+   "label": "A good day for me, from morning to night",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "what_upsets_me_and_what_helps",
+   "label": "What upsets me, and what helps",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "what_i_want_you_to_know_about_my_care",
+   "label": "What I want you to know about my care",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "ticks",
+   "key": "this_may_be_read_by",
+   "label": "This may be read by",
+   "required": false,
+   "options": [
+    "All staff who care for me",
+    "Only the people I name",
+    "Visitors"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Filled in with"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nono",
+   "Nora Example (invented)",
+   "4"
+  ],
+  [
+   "Ann, my daughter. Joe, my late husband"
+  ],
+  "Born on a farm. Taught in a small school for 30 years. Two children.",
+  "Every child in my class could read.",
+  "Brown bread, the radio, roses, Mass on Sunday.",
+  "Up at eight, tea first, then a wash. A walk before dinner. Radio at night.",
+  "Loud television. Sit with me and talk about the school.",
+  "Tell me what you are going to do before you do it.",
+  [
+   "All staff who care for me"
+  ],
+  [
+   [
+    "Ann Example",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Who the person is, what they love, what upsets them, and how they like their day.",
+  "what_we_did": "Written in the first person, so that staff read it as the resident's own voice."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

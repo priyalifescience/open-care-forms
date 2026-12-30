@@ -1,0 +1,183 @@
+{
+ "reference": "Reg 24; HIQA guidance v3.1, p. 53",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The provider agrees the terms in writing with each resident on admission, including the bedroom and how many people share it. S.I. 415/2013, Regulation 24, as amended by S.I. 293/2016. This record is our suggestion.",
+  "findings": "Contract (Regulation 24): 1 of the 7 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Who explained the contract, the help given, the questions asked, and what happened if the resident did not sign.",
+  "what_we_did": "Kept questions and answers in the resident's own words. It does not replace the contract."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "contract_dated",
+     "label": "Contract dated",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "explained_by",
+     "label": "Explained by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date_explained",
+     "label": "Date explained",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "help_given",
+   "label": "Help given",
+   "required": false,
+   "options": [
+    "Large print",
+    "Easy read",
+    "Interpreter",
+    "Advocate",
+    "Family or friend",
+    "Extra time"
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "explained",
+   "label": "Explained",
+   "required": false,
+   "options": [
+    "Services",
+    "Fees and extra charges",
+    "Nursing Homes Support Scheme",
+    "Bedroom and number sharing",
+    "Leaving and notice",
+    "How to complain"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "questions_the_resident_asked_and_the",
+   "label": "Questions the resident asked, and the answers",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "ticks",
+   "key": "signing",
+   "label": "Signing",
+   "required": false,
+   "options": [
+    "Resident signed",
+    "Resident chose not to sign",
+    "Resident was not able to sign",
+    "Someone else signed"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "if_the_resident_did_not_sign",
+   "label": "If the resident did not sign: why, and what happened next",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "if_someone_else_signed_name",
+     "label": "If someone else signed: name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "legal_authority_to_sign",
+     "label": "Legal authority to sign",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Resident",
+    "Staff member"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "1 Dec 2026",
+   "E. Example",
+   "1 Dec 2026"
+  ],
+  [
+   "Large print",
+   "Family or friend",
+   "Extra time"
+  ],
+  [
+   "Services",
+   "Fees and extra charges",
+   "Nursing Homes Support Scheme",
+   "Bedroom and number sharing",
+   "Leaving and notice",
+   "How to complain"
+  ],
+  "\"Is the hairdresser extra?\" Yes. The price list was shown and a copy given.",
+  [
+   "Resident signed"
+  ],
+  "",
+  [
+   "Not needed",
+   ""
+  ],
+  [
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ]
+}

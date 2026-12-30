@@ -1,0 +1,215 @@
+{
+ "order": 50,
+ "id": "R27",
+ "title": "As-needed (PRN) medicine record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "pharmacist",
+  "prescriber"
+ ],
+ "group": "Medicines",
+ "purpose": "Why an as-needed medicine was given, and if it helped",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every dose",
+ "keep": "As your national rules require",
+ "search": "prn pain relief medication",
+ "how_to_use": [
+  "Read the prescription first. This sheet never replaces it.",
+  "Try what helps this resident, if it is safe to wait.",
+  "Go back, check the effect, and write it."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Draft. A pharmacist and a prescriber must review this form before use. Follow the prescription."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "medicine_dose_and_route",
+     "label": "Medicine, dose and route",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "least_time_between_doses",
+     "label": "Least time between doses",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "most_in_24_hours",
+     "label": "Most in 24 hours",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_it_is_for_and_the",
+   "label": "What it is for, and the signs to look for in this resident",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "what_to_try_first",
+   "label": "What to try first",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_and_time",
+     "label": "Date and time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "why_it_was_needed",
+     "label": "Why it was needed",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "tried_first",
+     "label": "Tried first",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "dose",
+     "label": "Dose",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "effect_and_time_checked",
+     "label": "Effect, and time checked",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "nurse",
+     "label": "Nurse",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "blank_rows": 10,
+   "row_height_mm": 13
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_of_next_review_by_prescriber",
+     "label": "Date of next review by prescriber",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Example pain medicine, as prescribed",
+   "As prescribed",
+   "As prescribed"
+  ],
+  "Pain in the right hip. Nora holds her hip and goes quiet.",
+  "Change of position. A warm drink. Rest before walking.",
+  [
+   [
+    "18 Dec, 16:20",
+    "Hip sore when moving",
+    "Changed position",
+    "On chart",
+    "Less pain, 17:15",
+    "B.E."
+   ],
+   [
+    "19 Dec, 09:15",
+    "Holds hip on standing",
+    "Rested 15 minutes",
+    "On chart",
+    "Walked to day room, 10:10",
+    "A.E."
+   ]
+  ],
+  [
+   "23 Dec 2026"
+  ],
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "19 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "The reason, what was tried first, the dose, the effect, and the nurse.",
+  "what_we_did": "Added the effect and the time it was checked. This sheet sits beside the medicine chart and does not replace it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

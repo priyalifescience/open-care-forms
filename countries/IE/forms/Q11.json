@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 26, 28; HIQA guidance v3.1, p. 156, 171",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The provider controls risks in the centre and takes adequate precautions against fire. S.I. 415/2013, Regulations 26 and 28.",
+  "findings": "Fire precautions (Regulation 28): 9 of the 12 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Joined fire, risk and the building in one walk."
+ }
+}

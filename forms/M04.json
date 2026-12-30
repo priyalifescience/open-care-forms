@@ -1,0 +1,194 @@
+{
+ "order": 57,
+ "id": "M04",
+ "title": "Cream and ointment record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "pharmacist"
+ ],
+ "group": "Medicines",
+ "purpose": "Which cream, where, when and by whom",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Each time a cream is used",
+ "keep": "As your national rules require",
+ "search": "cream ointment topical skin emollient body map",
+ "how_to_use": [
+  "The nurse writes the cream and the place first.",
+  "Wear gloves, and wash your hands before and after.",
+  "Paraffin creams can make clothes and bedding burn faster. Keep the person away from flames and cigarettes."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "cream_or_ointment",
+     "label": "Cream or ointment",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "where_on_the_body_front_or_back",
+     "label": "Where on the body, front or back",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "how_often_how_much",
+     "label": "How often, how much",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "opened_use_by",
+     "label": "Opened, use by",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "start_stop",
+     "label": "Start, stop",
+     "required": false,
+     "width": 1.1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 13
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "which_cream",
+     "label": "Which cream",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "skin_better_same_worse",
+     "label": "Skin: better, same, worse",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "refused_reason",
+     "label": "Refused, reason",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 17,
+   "row_height_mm": 8.5
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "Example cream (invented)",
+    "Both lower legs, front",
+    "Twice a day, thin layer",
+    "4 Jan, 4 April",
+    "4 Jan, review 18 Jan"
+   ]
+  ],
+  [
+   [
+    "5 Jan",
+    "09:00",
+    "Example cream",
+    "Same",
+    "",
+    "CE"
+   ],
+   [
+    "5 Jan",
+    "20:30",
+    "Example cream",
+    "Same",
+    "",
+    "DE"
+   ]
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "4 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The cream, the place on the body, how often, the dates, and each use.",
+  "what_we_did": "Asks for the place in words, front and back, so no drawing is needed."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

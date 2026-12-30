@@ -1,0 +1,184 @@
+{
+ "order": 9,
+ "id": "R40",
+ "title": "Bowel and bladder record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Daily care",
+ "purpose": "What is normal for this person, and any change",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Each time, for as long as the care plan says",
+ "keep": "As your national rules require",
+ "search": "toilet continence bowel bladder urine constipation diarrhoea",
+ "how_to_use": [
+  "Use plain words. Write soft, hard or loose, and small, medium or large.",
+  "Tell the nurse at once about blood, black stool or pain.",
+  "Tell the nurse when the days without a bowel movement reach the number at the top."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "what_is_normal_for_this_person",
+     "label": "What is normal for this person",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "tell_the_nurse_after_this_many_days_without",
+     "label": "Tell the nurse after this many days without",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "help_needed",
+   "label": "Help needed",
+   "required": false,
+   "options": [
+    "None",
+    "Reminder",
+    "Help to walk",
+    "Pad",
+    "Commode",
+    "Catheter, see R44"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "urine_amount_colour",
+     "label": "Urine: amount, colour",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "bowel_soft_hard_or_loose_and_amount",
+     "label": "Bowel: soft, hard or loose, and amount",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "pain_blood_or_other_problem",
+     "label": "Pain, blood or other problem",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "pad_changed_skin",
+     "label": "Pad changed, skin",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 16,
+   "row_height_mm": 9
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Every morning after breakfast",
+   "2 days, set by the nurse"
+  ],
+  [
+   "Reminder",
+   "Help to walk"
+  ],
+  [
+   [
+    "5 Jan, 09:10",
+    "Medium, pale",
+    "Soft, medium",
+    "None",
+    "Dry, skin fine",
+    "CE"
+   ],
+   [
+    "6 Jan, 09:30",
+    "Small, dark",
+    "None",
+    "Offered more to drink",
+    "Dry",
+    "CE"
+   ]
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Date, time, type and amount, any problem, and who was told.",
+  "what_we_did": "Asks what is normal for this person, so a change is easy to see."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

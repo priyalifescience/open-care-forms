@@ -1,0 +1,178 @@
+{
+ "order": 24,
+ "id": "G06",
+ "title": "Record of charges and payments",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Moving in and moving out",
+ "purpose": "What was charged, and what was paid",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Ongoing",
+ "keep": "As your national rules require",
+ "search": "fees money bill invoice public funding",
+ "how_to_use": [
+  "Use one sheet for each resident, each month.",
+  "Write each extra service as it happens.",
+  "Give the resident a copy when they ask."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "agreed_charge",
+     "label": "Agreed charge",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "period_covered",
+     "label": "Period covered",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "nursing_homes_support_scheme",
+     "label": "Public funding scheme?",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "charge_or_extra_service",
+     "label": "Charge or extra service",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "amount_eur",
+     "label": "Amount EUR",
+     "required": true,
+     "width": 1.3
+    },
+    {
+     "key": "paid_eur",
+     "label": "Paid EUR",
+     "required": true,
+     "width": 1.3
+    },
+    {
+     "key": "paid_by",
+     "label": "Paid by",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 16,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "Dec 2026"
+  ],
+  [
+   "As in the contract",
+   "1 to 31 Dec 2026",
+   "Yes"
+  ],
+  [
+   [
+    "10 Dec",
+    "Hairdresser (extra, agreed)",
+    "25.00",
+    "25.00",
+    "Resident",
+    "E.E."
+   ],
+   [
+    "15 Dec",
+    "Chiropody (extra, agreed)",
+    "35.00",
+    "35.00",
+    "Son, Tom",
+    "E.E."
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "31 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The agreed charge, each extra service, the amount, and the amount paid.",
+  "what_we_did": "One line for each charge, so a resident or family can check it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

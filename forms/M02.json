@@ -1,0 +1,167 @@
+{
+ "order": 55,
+ "id": "M02",
+ "title": "Controlled medicines count",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "pharmacist"
+ ],
+ "group": "Medicines",
+ "purpose": "A count by two people at each shift change",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "At every shift change, or as national law says",
+ "keep": "As your national rules require",
+ "search": "controlled drugs count stock morphine register",
+ "how_to_use": [
+  "Two people count together, out loud, looking at the medicine.",
+  "Compare with the register, line by line.",
+  "If the numbers differ, stop, count again, and tell the person in charge at once."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "cupboard",
+     "label": "Cupboard",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "week_of",
+     "label": "Week of",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "medicine_strength_resident",
+     "label": "Medicine, strength, resident",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "counted",
+     "label": "Counted",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "in_the_register",
+     "label": "In the register",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "same",
+     "label": "Same?",
+     "required": false,
+     "width": 0.6
+    },
+    {
+     "key": "nurse_1",
+     "label": "Nurse 1",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "nurse_or_witness_2",
+     "label": "Nurse or witness 2",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 17,
+   "row_height_mm": 10
+  },
+  {
+   "type": "note",
+   "text": "Keep the keys with the nurse in charge. Report any difference the same day, as your policy and national law say."
+  },
+  {
+   "type": "text",
+   "key": "differences_found_who_was_told_what_was_done",
+   "label": "Differences found, who was told, what was done",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "1",
+   "4 Jan 2027"
+  ],
+  [
+   [
+    "4 Jan, 08:00",
+    "Example medicine (invented), Nora Example",
+    "14",
+    "14",
+    "Yes",
+    "A. Example",
+    "B. Example"
+   ],
+   [
+    "4 Jan, 20:00",
+    "Same",
+    "12",
+    "12",
+    "Yes",
+    "B. Example",
+    "D. Example"
+   ]
+  ],
+  "None this week.",
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "11 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each medicine, the count, the balance in the register, and two signatures.",
+  "what_we_did": "This page checks the count only. It does not replace the register your national law asks for."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

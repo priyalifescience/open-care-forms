@@ -1,0 +1,183 @@
+{
+ "order": 11,
+ "id": "R47",
+ "title": "Night care record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Daily care",
+ "purpose": "Checks and care during the night",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Every night",
+ "keep": "As your national rules require",
+ "search": "night checks sleep rounds",
+ "how_to_use": [
+  "Agree with the person how often, and how: door open, light, voice.",
+  "Write the real time, not the planned time.",
+  "Tell the morning shift about a bad night."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "checks_agreed_how_often_and_how",
+     "label": "Checks agreed (how often, and how)",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "agreed_with_date",
+     "label": "Agreed with, date",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "at_night_wants",
+   "label": "At night wants",
+   "required": false,
+   "options": [
+    "Door open",
+    "Light on",
+    "Bed low",
+    "Drink within reach",
+    "Call bell in hand"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "asleep_or_awake",
+     "label": "Asleep or awake",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_was_done_drink_toilet_turned_comfort",
+     "label": "What was done (drink, toilet, turned, comfort)",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "worry_told_whom",
+     "label": "Worry, told whom",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 18,
+   "row_height_mm": 8.5
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse in charge of the night"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Every 2 hours, do not wake",
+   "Nora, 2 Jan"
+  ],
+  [
+   "Light on",
+   "Drink within reach",
+   "Call bell in hand"
+  ],
+  [
+   [
+    "5 Jan, 23:05",
+    "Asleep",
+    "",
+    "",
+    "DE"
+   ],
+   [
+    "6 Jan, 01:10",
+    "Awake",
+    "Helped to the toilet, water",
+    "",
+    "DE"
+   ],
+   [
+    "6 Jan, 03:00",
+    "Asleep",
+    "",
+    "",
+    "DE"
+   ]
+  ],
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "How often the person wants to be checked, each check, and what was done.",
+  "what_we_did": "Asks what the person wants, because waking people without a reason harms sleep and dignity."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

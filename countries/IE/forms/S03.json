@@ -1,0 +1,10 @@
+{
+ "reference": "Schedule 4 para 9",
+ "keep": "4 years from making (Reg 21(4))",
+ "rulebook": {
+  "rule": "The centre keeps a copy of the duty roster and a record of whether it was actually worked. S.I. 415/2013, Schedule 4, paragraph 9. At least one registered nurse is on duty at all times, unless Regulation 15(3) applies.",
+  "findings": "Records (Regulation 21): 4 of the 12 homes where it was checked fell short. The rule covers more than this form. In one of them, the roster did not show who had really worked.",
+  "must_hold": "The planned roster, and the hours actually worked.",
+  "what_we_did": "Put planned and worked on two lines, one above the other, so a change is easy to see."
+ }
+}

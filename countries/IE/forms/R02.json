@@ -1,0 +1,15 @@
+{
+ "reference": "Reg 5(2), Schedule 3 para 4(a)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "An appropriate healthcare professional assesses the person's health, personal and social care needs immediately before or on admission. S.I. 415/2013, Regulation 5(2) and Schedule 3, paragraph 4(a).",
+  "findings": "Assessment and care plan (Regulation 5): 9 of the 30 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The medical and nursing condition at admission, the psychiatric condition where appropriate, and personal and social care needs.",
+  "what_we_did": "Added a box for what matters most, in the resident's own words."
+ },
+ "how_to_use": [
+  "Talk with the resident first, then the family if the resident agrees.",
+  "Do it before or on the day of admission.",
+  "Use it to write the care plan (R03) within 48 hours."
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "order": 48,
+ "id": "R51",
+ "title": "Missing resident: profile and search record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "What to tell the police, and what we did",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse in charge",
+ "when": "Fill in part A now; part B if the person is missing",
+ "keep": "As your national rules require",
+ "search": "missing absent wander lost search police dementia",
+ "how_to_use": [
+  "Fill in part A for anyone who may leave and not be safe.",
+  "Search inside first, fast, with a list. Call the police at the time your policy sets, or at once if the danger is high.",
+  "When the person is back, check their health and talk about why they left."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "A. Profile, ready now"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "likes_to_be_called",
+     "label": "Likes to be called",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "age_height_build_hair_eyes",
+     "label": "Age, height, build, hair, eyes",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "phone_or_tag_if_any",
+     "label": "Phone or tag, if any",
+     "required": false,
+     "width": 1.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "health_risks_medicines_that_cannot_be_missed",
+   "label": "Health risks: medicines that cannot be missed, confusion, falls",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "where_the_person_may_go_and_how_they_travel",
+   "label": "Where the person may go, and how they travel",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "heading",
+   "text": "B. If the person is missing"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "last_seen_time_place_by",
+     "label": "Last seen: time, place, by",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "wearing",
+     "label": "Wearing",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "step",
+     "label": "Step",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "who_and_what_was_found",
+     "label": "Who, and what was found",
+     "required": false,
+     "width": 2.8
+    }
+   ],
+   "rows": [
+    [
+     "Told the nurse in charge",
+     "",
+     ""
+    ],
+    [
+     "Searched every room, cupboard and toilet",
+     "",
+     ""
+    ],
+    [
+     "Searched the garden and car park",
+     "",
+     ""
+    ],
+    [
+     "Phoned the person's phone and family",
+     "",
+     ""
+    ],
+    [
+     "Called the police, reference number",
+     "",
+     ""
+    ],
+    [
+     "Told the person in charge",
+     "",
+     ""
+    ],
+    [
+     "Told the inspectorate, if needed",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 9
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "found_time_place_by",
+     "label": "Found: time, place, by",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "health_checked_by",
+     "label": "Health checked by",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "why_it_happened_and_what_we_changed",
+   "label": "Why it happened, and what we changed",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Example (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   "Pete",
+   "82, 175 cm, thin, white hair, blue eyes",
+   "None"
+  ],
+  "Epilepsy tablets morning and night. Confused in the evening.",
+  "The harbour, on foot. He worked there.",
+  [
+   "8 Jan, 16:10, hall, C. Example",
+   "Blue coat, brown cap"
+  ],
+  [
+   [
+    "16:25",
+    "A. Example"
+   ],
+   [
+    "16:30",
+    "3 staff, not found"
+   ],
+   [
+    "16:35",
+    "Not found"
+   ],
+   [
+    "16:35",
+    "Son will drive to the harbour"
+   ],
+   [
+    "16:40",
+    "Ref. on file"
+   ],
+   [
+    "16:45",
+    "P. Example"
+   ],
+   [
+    "",
+    "Checked: see national rules"
+   ]
+  ],
+  [
+   "16:55, on the harbour road, by his son",
+   "A. Example, well, cold hands"
+  ],
+  "He wanted to see the boats. A walk there every week is now in his plan.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "8 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "A description ready to hand over, the places the person may go, and each step of the search with its time.",
+  "what_we_did": "Split in two, so that the description is ready before it is needed."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

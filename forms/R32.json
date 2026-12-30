@@ -1,0 +1,174 @@
+{
+ "order": 60,
+ "id": "R32",
+ "title": "Independent advocacy record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Rights and choices",
+ "purpose": "Offers, visits and results of independent advocacy",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Each offer, referral and visit",
+ "keep": "As your national rules require",
+ "search": "advocate rights support",
+ "how_to_use": [
+  "Tell every resident about advocacy on admission.",
+  "Offer it again when there is a complaint or a big decision.",
+  "Never write what was said in private."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "told_about_independent_advocacy_on",
+     "label": "Told about independent advocacy on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "by",
+     "label": "By",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "offer_referral_or_visit",
+     "label": "Offer, referral or visit",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "service_and_advocate",
+     "label": "Service and advocate",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "met_in_private",
+     "label": "Met in private?",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "resident_s_choice_and_outcome_as",
+     "label": "Resident's choice, and outcome (as they wish it recorded)",
+     "required": false,
+     "width": 3.2
+    }
+   ],
+   "blank_rows": 9,
+   "row_height_mm": 17
+  },
+  {
+   "type": "note",
+   "text": "Record that the visit took place. Do not record private conversations between the resident and the advocate."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Sample (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   "7 Dec 2026",
+   "E. Example"
+  ],
+  [
+   [
+    "7 Dec",
+    "Offer",
+    "Leaflet given",
+    "Not yet",
+    "\"I will think about it.\""
+   ],
+   [
+    "15 Dec",
+    "Referral",
+    "Independent advocacy service",
+    "Not yet",
+    "Asked for help about his money"
+   ],
+   [
+    "17 Dec",
+    "Visit",
+    "Independent advocacy service",
+    "Yes",
+    "Happy with the visit"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "17 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "When advocacy was offered, the service, and whether the resident could meet them in private.",
+  "what_we_did": "Left out private conversations on purpose."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

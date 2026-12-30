@@ -1,0 +1,308 @@
+{
+ "order": 121,
+ "id": "Q09",
+ "title": "Audit: medicines",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "pharmacist"
+ ],
+ "group": "Audits",
+ "purpose": "Prescriptions, doses, storage and errors",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Set by the audit calendar",
+ "keep": "As your national rules require",
+ "search": "audit medicine medication check",
+ "how_to_use": [
+  "Choose the records or rooms yourself, at random.",
+  "Write what you saw, not what the policy says.",
+  "Give each action one person and one date."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done_by",
+     "label": "Done by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "sample_size",
+     "label": "Sample size",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "yes_no_n_a",
+     "label": "Yes / no / n.a.",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "found",
+     "label": "Found",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Prescription clear, signed and current",
+     "",
+     ""
+    ],
+    [
+     "Photograph and allergies on the chart",
+     "",
+     ""
+    ],
+    [
+     "Every dose signed, or a reason given",
+     "",
+     ""
+    ],
+    [
+     "As-needed medicines: reason and effect recorded",
+     "",
+     ""
+    ],
+    [
+     "Medicines stored securely; fridge temperature recorded",
+     "",
+     ""
+    ],
+    [
+     "Controlled drugs counted and checked",
+     "",
+     ""
+    ],
+    [
+     "Opened dates written on liquids and eye drops",
+     "",
+     ""
+    ],
+    [
+     "Out-of-date and unused medicines kept apart and returned",
+     "",
+     ""
+    ],
+    [
+     "Errors and near misses recorded and reviewed",
+     "",
+     ""
+    ],
+    [
+     "Pharmacist's advice kept and followed",
+     "",
+     ""
+    ],
+    [
+     "Self-administration assessed and reviewed",
+     "",
+     ""
+    ],
+    [
+     "Staff training up to date",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "action_needed",
+     "label": "Action needed",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last audit",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Auditor",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "14 Dec 2026",
+   "A. Example",
+   "10"
+  ],
+  [
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "2 doses not signed"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "Eye drops without a date"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ]
+  ],
+  [
+   [
+    "Speak with both nurses about unsigned doses",
+    "E. Example",
+    "15 Dec",
+    "Yes"
+   ],
+   [
+    "Date labels beside the eye drops",
+    "A. Example",
+    "14 Dec",
+    "Yes"
+   ]
+  ],
+  "October: 5 doses not signed. Now 2.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Asked first for a clear prescription, because the rest depends on it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

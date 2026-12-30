@@ -1,0 +1,128 @@
+{
+ "reference": "Schedule 3 para 4(l)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The centre keeps a record of falls and of the treatment given. S.I. 415/2013, Schedule 3, paragraph 4(l). A serious incident or injury that needs hospital admission, or leads to death, is also notified to HIQA within 2 working days.",
+  "findings": "Records (Regulation 21): 4 of the 12 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What happened, and the treatment given.",
+  "what_we_did": "Added likely causes and the change to the care plan, so the record leads to action."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "place",
+     "label": "Place",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "fall",
+   "label": "Fall",
+   "required": false,
+   "options": [
+    "Seen by staff",
+    "Not seen",
+    "Found on floor"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_happened",
+   "label": "What happened",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "injury_and_observations_including_any_head",
+   "label": "Injury and observations, including any head injury",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "treatment_given",
+   "label": "Treatment given",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "ticks",
+   "key": "outcome",
+   "label": "Outcome",
+   "required": false,
+   "options": [
+    "No injury",
+    "First aid",
+    "Doctor called",
+    "Hospital admission"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "likely_causes_footwear_medicines_lighting_equipment",
+   "label": "Likely causes (footwear, medicines, lighting, equipment)",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "changes_to_the_care_plan",
+   "label": "Changes to the care plan",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "note",
+   "text": "A fall that leads to hospital admission or death must be notified on form NF03 within 2 working days."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Person in charge"
+   ]
+  }
+ ]
+}

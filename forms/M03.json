@@ -1,0 +1,177 @@
+{
+ "order": 56,
+ "id": "M03",
+ "title": "Medicine fridge and room temperature",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "pharmacist"
+ ],
+ "group": "Medicines",
+ "purpose": "Proof that medicines were stored at the right temperature",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "Every day",
+ "keep": "As your national rules require",
+ "search": "fridge temperature medicine storage vaccine insulin",
+ "how_to_use": [
+  "Write the limits from the medicine leaflets or your pharmacist at the top.",
+  "Read lowest and highest, then reset the thermometer.",
+  "If it is out of range, keep the medicines apart, do not use them, and phone the pharmacist."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "fridge_or_room",
+     "label": "Fridge or room",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "limits_set_by_the_pharmacist",
+     "label": "Limits, set by the pharmacist",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "day",
+     "label": "Day",
+     "required": false,
+     "width": 0.5
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "now",
+     "label": "Now",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "lowest",
+     "label": "Lowest",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "highest",
+     "label": "Highest",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "in_range",
+     "label": "In range?",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "what_was_done",
+     "label": "What was done",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 31,
+   "row_height_mm": 6
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "thermometer_checked_on",
+     "label": "Thermometer checked on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "fridge_cleaned_on",
+     "label": "Fridge cleaned on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "fridge_service_due",
+     "label": "Fridge service due",
+     "required": false,
+     "width": 1
+    }
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Fridge 1, first floor",
+   "January 2027",
+   "As the pharmacist wrote"
+  ],
+  [
+   [
+    "1",
+    "08:00",
+    "5",
+    "4",
+    "6",
+    "Yes",
+    "",
+    "AE"
+   ],
+   [
+    "2",
+    "08:05",
+    "9",
+    "4",
+    "11",
+    "No",
+    "Door was open. Pharmacist phoned, 2 items returned",
+    "AE"
+   ]
+  ],
+  [
+   "2 Jan 2027",
+   "2 Jan 2027",
+   "June 2027"
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The lowest, highest and present temperature each day, and what was done if it was wrong.",
+  "what_we_did": "Added lowest and highest, because a fridge can be wrong at night and right in the morning."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "order": 21,
+ "id": "R01",
+ "title": "Directory of residents",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Moving in and moving out",
+ "purpose": "Who lives here, family contact, doctor, and key dates",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "On admission; update on every change",
+ "keep": "As your national rules require",
+ "search": "register next of kin gp contact list",
+ "how_to_use": [
+  "Fill it in on the day of admission.",
+  "Add each transfer and return on the same day.",
+  "Check phone numbers with the family twice a year."
+ ],
+ "layout": [
+  {
+   "type": "heading",
+   "text": "Resident"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "date_of_birth",
+     "label": "Date of birth",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "address_before_admission",
+     "label": "Address before admission",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "sex",
+     "label": "Sex",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "marital_status",
+     "label": "Marital status",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Next of kin or person authorised to act"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_2",
+     "label": "Name",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "telephone",
+     "label": "Telephone",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "address",
+     "label": "Address",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "General practitioner"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_3",
+     "label": "Name",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "telephone_2",
+     "label": "Telephone",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "address_2",
+     "label": "Address",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Public authority officer supervising the resident's welfare, if any"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_4",
+     "label": "Name",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "telephone_3",
+     "label": "Telephone",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "address_3",
+     "label": "Address",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Admission"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_first_admitted",
+     "label": "Date first admitted",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "admission_arranged_by_name_and_address",
+     "label": "Admission arranged by (name and address)",
+     "required": true,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Transfers, discharge and death"
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "transferred_to_centre_or_hospital",
+     "label": "Transferred to (centre or hospital)",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "returned",
+     "label": "Returned",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 3,
+   "row_height_mm": 8
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_discharged",
+     "label": "Date discharged",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "date_of_death",
+     "label": "Date of death",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "time_of_death",
+     "label": "Time of death",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "cause_of_death_when_established",
+     "label": "Cause of death, when established",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "1 January 1940"
+  ],
+  [
+   "1 Sample Street, Exampletown"
+  ],
+  [
+   "Female",
+   "Widowed",
+   "EX-001"
+  ],
+  [
+   "Tom Example (son)",
+   "On file"
+  ],
+  [
+   "2 Sample Street, Exampletown"
+  ],
+  [
+   "Dr Example",
+   "On file"
+  ],
+  [
+   "Example Medical Centre"
+  ],
+  [
+   "None",
+   ""
+  ],
+  [
+   ""
+  ],
+  [
+   "1 Dec 2026",
+   "Family and Dr Example, address above"
+  ],
+  [
+   [
+    "16 Dec 2026",
+    "Example General Hospital",
+    "18 Dec 2026"
+   ]
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   ""
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "Name, address, date of birth, sex, marital status, next of kin, doctor, admission, transfers, discharge and death.",
+  "what_we_did": "One page for each resident, with the details most rules ask for."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

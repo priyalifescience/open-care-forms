@@ -1,0 +1,263 @@
+{
+ "order": 86,
+ "id": "F12",
+ "title": "Outbreak preparedness and management plan",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "infection control specialist"
+ ],
+ "group": "Infection",
+ "purpose": "What we will do before, during and after an outbreak",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Keep current; review after each outbreak",
+ "keep": "As your national rules require",
+ "search": "outbreak covid flu norovirus plan",
+ "how_to_use": [
+  "Write it with infection control and public health advice.",
+  "Put real names and rooms in it.",
+  "Change it after every outbreak, using form F13."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "A template. It must be made specific to your centre, with infection control and public health advice."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "deputy",
+     "label": "Deputy",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "rows": [
+    [
+     "Outbreak lead",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection control link practitioner",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Doctor",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Public health",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Cleaning lead",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Family contact lead",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "how_we_spot_an_outbreak_early",
+   "label": "How we spot an outbreak early, and who we tell first",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "isolation_grouping_and_room_plan",
+   "label": "Isolation, grouping and room plan",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "staffing_plan_if_many_staff_are",
+   "label": "Staffing plan if many staff are sick",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "stocks_protective_equipment_tests_cleaning_supplies",
+   "label": "Stocks: protective equipment, tests, cleaning supplies",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "text",
+   "key": "cleaning_laundry_and_waste_during_an",
+   "label": "Cleaning, laundry and waste during an outbreak",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "visits_nominated_support_persons_and_keeping",
+   "label": "Visits, nominated support persons, and keeping residents company",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "how_we_tell_residents_families_and",
+   "label": "How we tell residents, families and staff",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "note",
+   "text": "Tell the inspectorate and the public health authority as your national rules require."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "7 Dec 2026",
+   "7 June 2027"
+  ],
+  [
+   [
+    "E. Example",
+    "A. Example",
+    "On file"
+   ],
+   [
+    "A. Example",
+    "B. Example",
+    "On file"
+   ],
+   [
+    "Dr Example",
+    "Example Doctor Service",
+    "On file"
+   ],
+   [
+    "Regional department",
+    "",
+    "On file"
+   ],
+   [
+    "L. Example",
+    "M. Example",
+    "On file"
+   ],
+   [
+    "F. Example",
+    "E. Example",
+    "On file"
+   ]
+  ],
+  "Two residents with the same new symptoms: tell the nurse in charge, who phones the doctor and public health.",
+  "Single rooms first. Rooms 1 to 8 can close off with their own staff and sluice.",
+  "Two staff teams that do not mix. Agency agreed in advance.",
+  "Supplies for two weeks, checked on the 1st of each month.",
+  "Touch points twice a day. Used linen in sealed bags. Extra waste collection.",
+  "Each resident names a support person, who can still visit. Daily phone or video calls.",
+  "Residents first, in person. Families by phone the same day. Staff at handover.",
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "Who leads, how an outbreak is found, isolation, staffing, supplies, cleaning, visits and communication.",
+  "what_we_did": "Gave visits and company a box of their own, because isolation also does harm."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

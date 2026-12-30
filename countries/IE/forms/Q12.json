@@ -1,0 +1,233 @@
+{
+ "reference": "Regs 15, 23, 31; HIQA guidance v3.1, p. 24, 48, 60",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Certain incidents are notified to the Chief Inspector, and the centre audits, reviews and learns from events. S.I. 415/2013, Regulations 31 and 26(1)(f), as amended by S.I. 98/2025.",
+  "findings": "Notification of incidents (Regulation 31): 4 of the 14 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The event, the place, the harm, and whether a HIQA form was needed.",
+  "what_we_did": "Added monthly totals and the pattern, because one line alone shows little."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "type_fall_injury_medicine_missing_staff",
+     "label": "Type (fall, injury, medicine, missing, staff, visitor)",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "place",
+     "label": "Place",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "what_happened_no_names",
+     "label": "What happened, no names",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "harm",
+     "label": "Harm",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "inspectorate_form",
+     "label": "HIQA form",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "closed",
+     "label": "Closed",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "blank_rows": 9,
+   "row_height_mm": 13
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "monthly_totals",
+     "label": "Monthly totals",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "this_month",
+     "label": "This month",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "last_month",
+     "label": "Last month",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "pattern_time_place_person_staffing",
+     "label": "Pattern: time, place, person, staffing",
+     "required": false,
+     "width": 3.4
+    }
+   ],
+   "rows": [
+    [
+     "Falls",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Falls with injury",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicine errors and near misses",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Other incidents",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Call-bell: average wait",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_we_will_change",
+   "label": "What we will change",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "Dec 2026"
+  ],
+  [
+   [
+    "12 Dec, 10:10",
+    "Medicine",
+    "Ground floor",
+    "Dose given 2 hours late",
+    "Mild",
+    "No",
+    "Yes"
+   ],
+   [
+    "14 Dec, 11:00",
+    "Missing",
+    "Room 7",
+    "EUR 40 missing from a drawer",
+    "Upset",
+    "NF06",
+    ""
+   ],
+   [
+    "16 Dec, 13:30",
+    "Fall",
+    "Room 4, bathroom",
+    "Resident slipped, hospital",
+    "Pain",
+    "NF03",
+    "Yes"
+   ]
+  ],
+  [
+   [
+    "3",
+    "4",
+    "Two in bathrooms, after lunch"
+   ],
+   [
+    "1",
+    "1",
+    "Slippers both times"
+   ],
+   [
+    "1",
+    "0",
+    "Nurse called away"
+   ],
+   [
+    "1",
+    "0",
+    ""
+   ],
+   [
+    "3 min",
+    "4 min",
+    "Slower on Monday mornings"
+   ]
+  ],
+  "One person walks the bathrooms at 13:15 each day. Two nurses share the morning medicine round.",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "31 Dec 2026"
+   ]
+  ]
+ ]
+}

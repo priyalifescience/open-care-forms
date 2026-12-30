@@ -1,0 +1,10 @@
+{
+ "reference": "Schedule 3 para 4(i)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The centre records any medication error or adverse reaction for each resident. S.I. 415/2013, Schedule 3, paragraph 4(i).",
+  "findings": "Medicines (Regulation 29): 3 of the 10 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What happened, to whom, and which medicine.",
+  "what_we_did": "Added near misses, so the centre can learn before anyone is harmed."
+ }
+}

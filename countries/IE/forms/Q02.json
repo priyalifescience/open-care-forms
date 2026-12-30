@@ -1,0 +1,10 @@
+{
+ "reference": "Reg 23(1)(h)",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The provider makes and carries out a quality improvement plan for the issues found in the yearly review. S.I. 415/2013, Regulation 23(1)(h), as amended by S.I. 98/2025.",
+  "findings": "Governance and management (Regulation 23): 27 of the 36 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Each issue from the yearly review, and the action for it.",
+  "what_we_did": "Added how each action is measured, so done means something."
+ }
+}

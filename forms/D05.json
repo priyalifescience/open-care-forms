@@ -1,0 +1,245 @@
+{
+ "order": 111,
+ "id": "D05",
+ "title": "Supplier data agreement checklist",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "Checking a company that handles our data",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Article 28",
+ "completed_by": "Data controller",
+ "when": "Before the contract; again when it is renewed",
+ "keep": "As your national rules require",
+ "search": "gdpr processor contract supplier software cloud agreement",
+ "how_to_use": [
+  "Use it for care software, payroll, cloud storage and shredding firms.",
+  "Write the page of the contract where each point is.",
+  "Do not send data until every line says yes."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "company",
+     "label": "Company",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "service",
+     "label": "Service",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "contract_date",
+     "label": "Contract date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "what_data_whose_and_for_how_long",
+     "label": "What data, whose, and for how long",
+     "required": true,
+     "width": 4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "the_contract_says_that_the_company",
+     "label": "The contract says that the company",
+     "required": false,
+     "width": 3.6
+    },
+    {
+     "key": "yes_or_no",
+     "label": "Yes or no",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "page_or_what_is_missing",
+     "label": "Page, or what is missing",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "rows": [
+    [
+     "Uses the data only on our written instructions",
+     "",
+     ""
+    ],
+    [
+     "Makes its staff keep the data confidential",
+     "",
+     ""
+    ],
+    [
+     "Keeps the data secure",
+     "",
+     ""
+    ],
+    [
+     "Uses another company only if we allow it, on the same terms",
+     "",
+     ""
+    ],
+    [
+     "Helps us answer people who use their data rights",
+     "",
+     ""
+    ],
+    [
+     "Helps us with security, breaches and impact assessments",
+     "",
+     ""
+    ],
+    [
+     "Deletes or returns the data at the end",
+     "",
+     ""
+    ],
+    [
+     "Shows us proof, and allows checks",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "where_the_data_is_kept_country",
+     "label": "Where the data is kept (country)",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "if_outside_the_eu_or_eea_how_it_is_protected",
+     "label": "If outside the EU or EEA, how it is protected",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "decision",
+   "label": "Decision",
+   "required": false,
+   "options": [
+    "Use this company",
+    "Use it when the gaps are closed",
+    "Do not use it"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data controller"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example Software (invented)",
+   "Care records system",
+   "1 Feb 2027"
+  ],
+  [
+   "Health and contact data of residents, while the contract lasts"
+  ],
+  [
+   [
+    "Yes",
+    "4"
+   ],
+   [
+    "Yes",
+    "4"
+   ],
+   [
+    "Yes",
+    "Annex 2"
+   ],
+   [
+    "No",
+    "Asked on 5 Jan"
+   ],
+   [
+    "Yes",
+    "5"
+   ],
+   [
+    "Yes",
+    "5"
+   ],
+   [
+    "Yes",
+    "6"
+   ],
+   [
+    "Yes",
+    "7"
+   ]
+  ],
+  [
+   "Ireland",
+   "Not needed"
+  ],
+  [
+   "Use it when the gaps are closed"
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "5 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "When another company handles personal data for the centre, there must be a written contract with the points listed in Article 28(3).",
+  "findings": null,
+  "must_hold": "Whether the written contract holds every point that Article 28(3) lists.",
+  "what_we_did": "One line for each point in the law, with the page of the contract beside it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

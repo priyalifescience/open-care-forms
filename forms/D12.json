@@ -1,0 +1,268 @@
+{
+ "order": 118,
+ "id": "D12",
+ "title": "Yearly data protection audit",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "Proof that we follow the data protection rules",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 5(2) and 24",
+ "completed_by": "Data protection contact",
+ "when": "Every year",
+ "keep": "As your national rules require",
+ "search": "gdpr audit accountability compliance yearly check",
+ "how_to_use": [
+  "Look at the proof itself. Do not tick from memory.",
+  "Ask two members of staff what they would do after a breach.",
+  "Put what is missing in the quality improvement plan (Q02)."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre",
+     "label": "Centre",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "year",
+     "label": "Year",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "done_by",
+     "label": "Done by",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "duty",
+     "label": "Duty",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "proof",
+     "label": "Proof",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "in_place",
+     "label": "In place?",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "what_is_missing_and_who_will_do_it",
+     "label": "What is missing, and who will do it",
+     "required": false,
+     "width": 2.4
+    }
+   ],
+   "rows": [
+    [
+     "We know what data we hold, and why (Art. 30)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "People are told (Arts. 13 and 14)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Rights requests are answered in one month (Art. 12)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Consent is recorded and can be taken back (Art. 7)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Suppliers have the right contract (Art. 28)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Data is secure, and this is tested (Art. 32)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Breaches are recorded and reported (Arts. 33 and 34)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "New systems are assessed first (Art. 35)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Records are not kept too long (Art. 5)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff are trained and have signed (Art. 32(4))",
+     "",
+     "",
+     ""
+    ],
+    [
+     "We have a data protection officer, or a reason why not (Art. 37)",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "text",
+   "key": "the_three_most_important_things_to_do_this_y",
+   "label": "The three most important things to do this year",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data protection contact",
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "2027",
+   "Q. Example"
+  ],
+  [
+   [
+    "L03",
+    "Yes",
+    ""
+   ],
+   [
+    "D01",
+    "Yes",
+    ""
+   ],
+   [
+    "D02",
+    "Yes",
+    ""
+   ],
+   [
+    "D06",
+    "Partly",
+    "4 consents are out of date. Nurse in charge"
+   ],
+   [
+    "D05",
+    "No",
+    "Payroll firm. Manager"
+   ],
+   [
+    "D10",
+    "Yes",
+    ""
+   ],
+   [
+    "L03, D04",
+    "Yes",
+    ""
+   ],
+   [
+    "D03",
+    "Yes",
+    ""
+   ],
+   [
+    "D08",
+    "Partly",
+    "Old visitor books"
+   ],
+   [
+    "D09",
+    "Yes",
+    ""
+   ],
+   [
+    "",
+    "No",
+    "Ask adviser"
+   ]
+  ],
+  "1. Payroll contract. 2. Decide on a data protection officer. 3. Renew consents.",
+  [
+   [
+    "Q. Example",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ],
+   [
+    "R. Example",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "The centre must follow the rules and be able to prove it. This is called accountability.",
+  "findings": null,
+  "must_hold": "Each duty, the form or file that proves it, and what is missing.",
+  "what_we_did": "Each line points to the form that gives the proof."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

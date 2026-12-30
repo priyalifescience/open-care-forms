@@ -1,0 +1,408 @@
+{
+ "order": 98,
+ "id": "G08",
+ "title": "Policy register and review tracker",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "All 21 required policies, and when each is due",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Registered provider",
+ "when": "Each policy on the review cycle your rules set",
+ "keep": "As your national rules require",
+ "search": "policy policies register review date",
+ "how_to_use": [
+  "Fill in the dates from the policies themselves.",
+  "Look at it every month for policies that are due.",
+  "Check that staff can find each policy."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "date_checked",
+     "label": "Date checked",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "schedule_5_policy",
+     "label": "Policy",
+     "required": true,
+     "width": 5
+    },
+    {
+     "key": "version",
+     "label": "Version",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "approved",
+     "label": "Approved",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "review_due",
+     "label": "Review due",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "owner",
+     "label": "Owner",
+     "required": false,
+     "width": 1.3
+    }
+   ],
+   "rows": [
+    [
+     "1. Prevention, detection and response to abuse",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2. Admissions",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3. Management of behaviour that is challenging",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4. Use of restraint",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5. Residents' personal property, personal finances and possessions",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6. Communication",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "7. End of life care",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "8. Staff training and development",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "9. Recruitment, selection and vetting of staff",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "10. Monitoring and documentation of nutritional intake",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "11. Provision of information to residents",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "12. Creation of, access to, retention of and destruction of records",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "13. Temporary absence and discharge of residents",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "14. Health and safety, including infection control and food safety",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "15. Risk management",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "16. Responding to emergencies",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "17. Fire safety management",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "18. Ordering, receipt, prescribing, storing and administration of medicines",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "19. Handling and disposal of unused or out of date medicines",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "20. Handling, investigation and review of complaints",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "21. Visitors (added 31 March 2025)",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "note",
+   "text": "Review each policy on the cycle your national rules set. Policies must be available to staff."
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "1 Dec 2026"
+  ],
+  [
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "3",
+    "Jan 2025",
+    "Jan 2028",
+    "E.E."
+   ],
+   [
+    "2",
+    "May 2024",
+    "May 2027",
+    "R.E."
+   ],
+   [
+    "2",
+    "May 2024",
+    "May 2027",
+    "R.E."
+   ],
+   [
+    "2",
+    "May 2024",
+    "May 2027",
+    "R.E."
+   ],
+   [
+    "2",
+    "May 2024",
+    "May 2027",
+    "R.E."
+   ],
+   [
+    "2",
+    "May 2024",
+    "May 2027",
+    "R.E."
+   ],
+   [
+    "2",
+    "May 2024",
+    "May 2027",
+    "R.E."
+   ],
+   [
+    "1",
+    "April 2025",
+    "April 2028",
+    "E.E."
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "Every policy your national rules require, its version, and its review date.",
+  "what_we_did": "Listed all 21, including the visitor policy added in 2025."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

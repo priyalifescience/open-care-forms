@@ -1,0 +1,167 @@
+{
+ "reference": "Reg 23(1)(b)-(c), 14(1)(b), 14(9)",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "There is a clear management structure, and arrangements for deputies in key roles. S.I. 415/2013, Regulation 23(1)(b) and (c), and Regulation 14(1) and (9), as amended by S.I. 98/2025.",
+  "findings": "Governance and management (Regulation 23): 27 of the 36 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Roles, responsibilities, who reports to whom, and the deputy for the person in charge.",
+  "what_we_did": "Put the checks for the deputy on the same page."
+ },
+ "how_to_use": [
+  "Write one name beside each role.",
+  "Check the deputy meets all three points in Regulation 14(9).",
+  "Show it to staff, so everyone knows who to call."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "management_role",
+     "label": "Management role",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "reports_to",
+     "label": "Reports to",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "responsible_for",
+     "label": "Responsible for",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "deputy",
+     "label": "Deputy",
+     "required": true,
+     "width": 2
+    }
+   ],
+   "blank_rows": 8,
+   "row_height_mm": 8
+  },
+  {
+   "type": "heading",
+   "text": "Deputy for the person in charge"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_2",
+     "label": "Name",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "nurse_registration_number",
+     "label": "NMBI number",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "deputy_checks",
+   "label": "Checks (Regulation 14(9))",
+   "required": false,
+   "options": [
+    "Registered nurse",
+    "Works in this centre",
+    "3 years' nursing of older persons in the last 6 years"
+   ]
+  },
+  {
+   "type": "note",
+   "text": "An absence of 42 days or more must be notified to the Chief Inspector (Regulation 32)."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "1 Dec 2026",
+   "1 June 2027"
+  ],
+  [
+   [
+    "Registered provider",
+    "R. Example",
+    "The board",
+    "Money, building, overall quality",
+    "Board member"
+   ],
+   [
+    "Person in charge",
+    "E. Example",
+    "R. Example",
+    "Care, staff, notifications",
+    "A. Example"
+   ],
+   [
+    "Catering",
+    "P. Example",
+    "E. Example",
+    "Menus, food safety",
+    "Second cook"
+   ]
+  ],
+  [
+   "A. Example",
+   "On file"
+  ],
+  [
+   "Registered nurse",
+   "Works in this centre",
+   "3 years' nursing of older persons in the last 6 years"
+  ],
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ]
+}

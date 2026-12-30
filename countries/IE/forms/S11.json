@@ -1,0 +1,10 @@
+{
+ "reference": "Reg 8; HIQA guidance v3.1, p. 100",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "No regulation asks for this sheet by name. It supports Regulation 8, on protecting residents. See HIQA's guidance for inspectors, version 3.1, page 100.",
+  "findings": "We did not find handover sheets mentioned in the inspection findings we read.",
+  "must_hold": "Who changed, how they are now, the risks, and what the next shift must do and by when.",
+  "what_we_did": "Used room and initials only, and added a line for staff gaps and broken equipment."
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "order": 39,
+ "id": "R25",
+ "title": "Individual risk assessment and plan",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "One resident's risks, choices and controls",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "On admission; with the care plan",
+ "keep": "As your national rules require",
+ "search": "risk assess falls choking smoking",
+ "how_to_use": [
+  "Talk about each risk with the resident.",
+  "Choose the control that limits them least.",
+  "Review after any fall, illness or change."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Weigh safety against the resident's right to choose. Record what the resident wants, even when it carries some risk."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "risk_falls_skin_choking_leaving_unseen",
+     "label": "Risk (falls, skin, choking, leaving unseen, smoking, other)",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "who_could_be_harmed_and_how",
+     "label": "Who could be harmed, and how",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "what_the_resident_wants",
+     "label": "What the resident wants",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "controls_least_restrictive_first",
+     "label": "Controls, least restrictive first",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "review",
+     "label": "Review",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "blank_rows": 7,
+   "row_height_mm": 24
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "assessment_tool_used_if_any",
+     "label": "Assessment tool used, if any",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "Falls",
+    "Nora: broken bone, loss of confidence",
+    "To walk to meals",
+    "Frame within reach, two staff this week, shoes on",
+    "18 Jan"
+   ],
+   [
+    "Skin damage on heels",
+    "Nora: pain, wound",
+    "To sit out in her own chair",
+    "Heels raised in bed, check each shift",
+    "18 Jan"
+   ],
+   [
+    "Weight loss",
+    "Nora: weakness",
+    "Tea and brown bread, no yoghurt",
+    "Two snacks a day, weigh each week",
+    "4 Jan"
+   ]
+  ],
+  [
+   "As named in the centre's falls policy",
+   "18 Dec 2026"
+  ],
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "18 Dec 2026"
+   ],
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "18 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "The risk, who could be harmed, what the resident wants, and the controls.",
+  "what_we_did": "Put what the resident wants beside each risk, before the controls."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "order": 100,
+ "id": "G13",
+ "title": "Management and staff meeting minutes",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "What was decided, who does it, and by when",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Every meeting",
+ "keep": "As your national rules require",
+ "search": "minutes meeting governance management",
+ "how_to_use": [
+  "Start with the open actions from last time.",
+  "Write decisions, not every word.",
+  "Share the notes within a week, with night staff too."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "meeting",
+     "label": "Meeting",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "chair",
+     "label": "Chair",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "present_and_apologies",
+   "label": "Present, and apologies",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "ticks",
+   "key": "standing_items_covered",
+   "label": "Standing items covered",
+   "required": false,
+   "options": [
+    "Safeguarding",
+    "Incidents",
+    "Complaints",
+    "Risk",
+    "Infection control",
+    "Fire safety",
+    "Staffing",
+    "Audits",
+    "Residents' feedback",
+    "Premises"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "item",
+     "label": "Item",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "what_was_said_and_decided",
+     "label": "What was said and decided",
+     "required": false,
+     "width": 4.5
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 8,
+   "row_height_mm": 15
+  },
+  {
+   "type": "text",
+   "key": "actions_from_last_time_done_or",
+   "label": "Actions from last time: done or still open",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "next_meeting",
+     "label": "Next meeting",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "minutes_shared_with",
+     "label": "Minutes shared with",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Chair"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Management meeting",
+   "7 Dec 2026",
+   "R. Example"
+  ],
+  "Present: R. Example, E. Example, A. Example. Apologies: P. Example.",
+  [
+   "Incidents",
+   "Complaints",
+   "Fire safety",
+   "Staffing",
+   "Audits"
+  ],
+  [
+   [
+    "Falls",
+    "Four in November, three in bathrooms. Check lights and mats",
+    "E. Example",
+    "14 Dec"
+   ],
+   [
+    "Staffing",
+    "Mondays are short from 07:30",
+    "R. Example",
+    "14 Dec"
+   ],
+   [
+    "Fire door",
+    "Room 6 door does not close. Test it in the drill on 8 December",
+    "E. Example",
+    "9 Dec"
+   ]
+  ],
+  "Laundry labels: done. New hoist: still open, price expected in January.",
+  [
+   "4 Jan 2027",
+   "All staff, on the board and by email"
+  ],
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What was discussed, the decision, the person and the date.",
+  "what_we_did": "Added a check on last month's actions, so nothing quietly disappears."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

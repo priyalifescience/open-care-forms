@@ -1,0 +1,244 @@
+{
+ "order": 49,
+ "id": "R55",
+ "title": "Going out: plan and return",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "A day out, a visit home or an appointment",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse on duty",
+ "when": "Before each outing, and on return",
+ "keep": "As your national rules require",
+ "search": "outing trip leave day out visit appointment",
+ "how_to_use": [
+  "Ask the person what they hope for from the day.",
+  "Give the companion the medicines and the phone number of the centre.",
+  "On return, ask about the day and check for any problem."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "where_and_why",
+     "label": "Where, and why",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "leaves_at",
+     "label": "Leaves at",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "back_by",
+     "label": "Back by",
+     "required": false,
+     "width": 0.8
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "goes_with_phone",
+     "label": "Goes with, phone",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "travels_by",
+     "label": "Travels by",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "bring",
+   "label": "Bring",
+   "required": false,
+   "options": [
+    "Medicines, with written times",
+    "Resident summary R37",
+    "Pads, clothes",
+    "Walking aid or wheelchair",
+    "Glasses, hearing aid",
+    "Food or drink",
+    "Money",
+    "Coat"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "what_could_go_wrong",
+     "label": "What could go wrong",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "what_we_will_do",
+     "label": "What we will do",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "medicines_given_to_times_explained_to",
+   "label": "Medicines given to, times explained to",
+   "required": false,
+   "height_mm": 11
+  },
+  {
+   "type": "heading",
+   "text": "On return"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "back_at",
+     "label": "Back at",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "how_was_the_day",
+     "label": "How was the day",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "medicines_taken",
+     "label": "Medicines taken?",
+     "required": false,
+     "width": 1.2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "anything_new_fall_skin_pain_food_mood",
+   "label": "Anything new: fall, skin, pain, food, mood",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Companion",
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Sunday dinner at Ann's house",
+   "10 Jan 2027",
+   "12:00",
+   "17:00"
+  ],
+  [
+   "Ann Example, 000 0000",
+   "Ann's car"
+  ],
+  [
+   "Medicines, with written times",
+   "Walking aid or wheelchair",
+   "Coat"
+  ],
+  [
+   [
+    "Two steps at Ann's door",
+    "Ann and her son help, one on each side"
+   ],
+   [
+    "Tired",
+    "Rest at 15:00"
+   ]
+  ],
+  "Ann. 14:00 tablet explained.",
+  [
+   "16:45",
+   "\"The best soup in years.\"",
+   "Yes"
+  ],
+  "None. Happy, tired.",
+  [
+   [
+    "Ann Example",
+    "(signed on paper)",
+    "10 Jan 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "10 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Where, with whom, what to bring, what could go wrong, and how the person was on return.",
+  "what_we_did": "Kept it to one page, so that a small risk does not stop a good day out."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

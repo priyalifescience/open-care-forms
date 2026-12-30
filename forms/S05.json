@@ -1,0 +1,167 @@
+{
+ "order": 68,
+ "id": "S05",
+ "title": "Volunteer role and vetting record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Staff",
+ "purpose": "What a volunteer does, and who supports them",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Before the person starts",
+ "keep": "As your national rules require",
+ "search": "volunteer vetting",
+ "how_to_use": [
+  "Finish vetting before the first visit.",
+  "Agree the role in writing, and give a copy.",
+  "Meet the volunteer often, and ask how it is going."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_volunteer",
+     "label": "Name of volunteer",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "telephone",
+     "label": "Telephone",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "role_and_responsibilities",
+   "label": "Role and responsibilities",
+   "required": true,
+   "height_mm": 40
+  },
+  {
+   "type": "text",
+   "key": "what_the_volunteer_must_not_do",
+   "label": "What the volunteer must not do",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "supervised_by",
+     "label": "Supervised by",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "vetting_disclosure_received",
+     "label": "Vetting disclosure received",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "support_and_supervision_arrangements",
+   "label": "Support and supervision arrangements",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "induction_done",
+     "label": "Induction done",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "safeguarding_briefing",
+     "label": "Safeguarding briefing",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "fire_briefing",
+     "label": "Fire briefing",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Volunteer",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "K. Example (invented)",
+   "On file",
+   "14 Jan 2027"
+  ],
+  "Plays music on Thursdays from 14:00 to 15:30 in the day room. Talks with residents who like company.",
+  "Personal care, lifting, feeding, giving medicines, handling money, or taking photographs.",
+  [
+   "F. Example, activities coordinator",
+   "8 Jan 2027"
+  ],
+  "F. Example is there at every visit. A short talk each month.",
+  [
+   "14 Jan",
+   "14 Jan",
+   "14 Jan"
+  ],
+  [
+   [
+    "K. Example",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The role and responsibilities, supervision and support, and the vetting disclosure.",
+  "what_we_did": "Added what the volunteer must not do, to protect both sides."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

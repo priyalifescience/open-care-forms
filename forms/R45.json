@@ -1,0 +1,182 @@
+{
+ "order": 35,
+ "id": "R45",
+ "title": "Blood glucose record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "prescriber"
+ ],
+ "group": "Health and wellbeing",
+ "purpose": "Readings, meals and what was done",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "At the times in the care plan",
+ "keep": "As your national rules require",
+ "search": "diabetes sugar insulin glucose hypo",
+ "how_to_use": [
+  "The doctor or nurse fills in the limits and the plan at the top first.",
+  "Wash the finger, not only with gel, or the reading may be wrong.",
+  "Write what you did about a low or high reading, and the next reading."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit_mmol_l_or_mg_dl",
+     "label": "Unit (mmol/l or mg/dl)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "lowest_and_highest_wanted_set_by",
+     "label": "Lowest and highest wanted, set by",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "check_at_these_times",
+     "label": "Check at these times",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_to_do_if_it_is_low_and_if_it_is_high_wr",
+   "label": "What to do if it is low, and if it is high (written by the prescriber)",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "reading",
+     "label": "Reading",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "before_or_after_which_meal",
+     "label": "Before or after which meal",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "signs_seen",
+     "label": "Signs seen",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "what_was_done",
+     "label": "What was done",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "next_reading_time",
+     "label": "Next reading, time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 14,
+   "row_height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Prescriber or nurse who set the plan"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "As on the meter",
+   "Set by Dr Example. See plan",
+   "Before breakfast and tea"
+  ],
+  "Written by Dr Example on 2 Jan (invented). See the medicine chart.",
+  [
+   [
+    "5 Jan, 07:50",
+    "In range",
+    "Before breakfast",
+    "None",
+    "Nothing needed",
+    "",
+    "AE"
+   ]
+  ],
+  [
+   [
+    "Dr Example",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each reading with its time and meal, what was done, and the person's own limits set by the prescriber.",
+  "what_we_did": "We print no target range. The prescriber writes it for this person."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

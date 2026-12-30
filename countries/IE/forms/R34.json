@@ -1,0 +1,180 @@
+{
+ "title": "Safeguarding contact log (Garda, HSE, advocacy)",
+ "reference": "Reg 8; HIQA guidance v3.1, p. 100",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "search": "abuse garda hse advocate protection",
+ "rulebook": {
+  "rule": "The provider takes all reasonable steps to protect residents from abuse, and the person in charge investigates. S.I. 415/2013, Regulation 8. HIQA's guidance for inspectors, version 3.1, looks at contact with other services.",
+  "findings": "Protection (Regulation 8): 3 of the 22 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Who was contacted, when, what they said, and the next step.",
+  "what_we_did": "Kept it apart from daily notes, because few people should read it."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Confidential. Keep apart from the daily notes, with limited access."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "incident_record_r11_no",
+     "label": "Incident record (R11) no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_opened",
+     "label": "Date opened",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "lead_person",
+     "label": "Lead person",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_and_time",
+     "label": "Date and time",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "contact_with",
+     "label": "Contact with (Garda, HSE safeguarding, HIQA, advocate, family)",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "what_was_said_or_advised",
+     "label": "What was said or advised",
+     "required": false,
+     "width": 3.6
+    },
+    {
+     "key": "next_step",
+     "label": "Next step",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "blank_rows": 8,
+   "row_height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "how_the_resident_was_kept_informed",
+   "label": "How the resident was kept informed, and what they want",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "closed_on",
+     "label": "Closed on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "outcome",
+     "label": "Outcome",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Sample (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   "2026-03",
+   "14 Dec 2026",
+   "E. Example"
+  ],
+  [
+   [
+    "14 Dec, 12:00",
+    "Peter Sample",
+    "Wants the Garda told. Does not want a fuss",
+    "Phone Garda",
+    "E.E."
+   ],
+   [
+    "14 Dec, 12:30",
+    "Local Garda station",
+    "Garda will call on 15 December",
+    "Meet them",
+    "E.E."
+   ],
+   [
+    "15 Dec, 10:00",
+    "HIQA",
+    "Notified on their system",
+    "Send update",
+    "E.E."
+   ]
+  ],
+  "Told each day by the person in charge. He wants a lock on his drawer and his daughter informed.",
+  [
+   "",
+   ""
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ]
+}

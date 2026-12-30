@@ -1,0 +1,189 @@
+{
+ "reference": "Regs 5, 6, 7; HIQA guidance v3.1, p. 80, 87, 93",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Assessment on admission, a care plan within 48 hours, and a review at least every 4 months. S.I. 415/2013, Regulation 5. HIQA's guidance for inspectors, version 3.1, asks about audits.",
+  "findings": "Assessment and care plan (Regulation 5): 9 of the 30 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Took each question from the regulation, then added what we saw go wrong in reports."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done_by",
+     "label": "Done by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "sample_size",
+     "label": "Sample size",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "yes_no_n_a",
+     "label": "Yes / no / n.a.",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "found",
+     "label": "Found",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Assessment done before or on admission",
+     "",
+     ""
+    ],
+    [
+     "Care plan prepared within 48 hours",
+     "",
+     ""
+    ],
+    [
+     "Reviewed within the last 4 months",
+     "",
+     ""
+    ],
+    [
+     "Resident took part; their own words are used",
+     "",
+     ""
+    ],
+    [
+     "Family consulted where appropriate",
+     "",
+     ""
+    ],
+    [
+     "Plan matches the care seen today",
+     "",
+     ""
+    ],
+    [
+     "Risks assessed, with least restrictive controls",
+     "",
+     ""
+    ],
+    [
+     "Advice from other professionals added",
+     "",
+     ""
+    ],
+    [
+     "Nurse's daily record signed and dated every day",
+     "",
+     ""
+    ],
+    [
+     "Weight, food and fluid charts complete where needed",
+     "",
+     ""
+    ],
+    [
+     "Evacuation plan up to date",
+     "",
+     ""
+    ],
+    [
+     "Restraint: reason, alternatives and duration recorded",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "action_needed",
+     "label": "Action needed",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last audit",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Auditor",
+    "Person in charge"
+   ]
+  }
+ ]
+}

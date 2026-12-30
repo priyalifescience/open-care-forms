@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 5, 27; HIQA guidance v3.1, p. 79, 165",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "Infection prevention and control procedures are in place and followed by staff. S.I. 415/2013, Regulation 27, as amended by S.I. 98/2025. HIQA's guidance for inspectors, version 3.1, asks how infection status is known and shared.",
+  "findings": "Infection control (Regulation 27): 11 of the 15 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The infection, the date, the precautions, and when it cleared.",
+  "what_we_did": "Added how daily life stays as normal as possible."
+ }
+}

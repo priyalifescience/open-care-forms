@@ -1,0 +1,198 @@
+{
+ "order": 4,
+ "id": "R04",
+ "title": "Care plan review",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Care plans",
+ "purpose": "What changed, and what the resident says",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "At the interval your rules set, and when needs change",
+ "keep": "As your national rules require",
+ "search": "careplan update four months",
+ "how_to_use": [
+  "Talk with the resident before you write.",
+  "Do a review sooner if something changes, for example after a fall.",
+  "Change the care plan itself too. This sheet only records the review."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "last_review",
+     "label": "Last review",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "this_review",
+     "label": "This review",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "next_review_within_4_months",
+     "label": "Next review due",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_the_resident_says_about_their",
+   "label": "What the resident says about their care",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "what_family_say_where_appropriate",
+   "label": "What family say, where appropriate",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last review",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "need",
+     "label": "Need",
+     "required": true,
+     "width": 2.5
+    },
+    {
+     "key": "change_to_the_plan",
+     "label": "Change to the plan",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "from_date",
+     "label": "From date",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 8
+  },
+  {
+   "type": "ticks",
+   "key": "outcome",
+   "label": "Outcome",
+   "required": false,
+   "options": [
+    "No change",
+    "Plan revised",
+    "New assessment needed"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "2 Dec 2026",
+   "18 Dec 2026",
+   "18 April 2027"
+  ],
+  "\"I was frightened after the fall. I still want to walk to dinner.\"",
+  "Tom (son) asks to be phoned the same day if there is another fall.",
+  "Fall on 16 December, seen in hospital, no broken bone. Slower to stand. New pain relief for 5 days.",
+  [
+   [
+    "Risk of falls",
+    "Two staff for the first week. Then the nurse checks again.",
+    "18 Dec"
+   ],
+   [
+    "Pain",
+    "Ask about pain before each walk and write it down.",
+    "18 Dec"
+   ]
+  ],
+  [
+   "Plan revised"
+  ],
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "18 Dec 2026"
+   ],
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "18 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "What the resident says, what changed since the last review, and what is different in the plan from today.",
+  "what_we_did": "Put the resident's own words first, before the staff view."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

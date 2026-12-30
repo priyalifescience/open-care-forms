@@ -1,0 +1,242 @@
+{
+ "order": 25,
+ "id": "R17",
+ "title": "Discharge plan",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Moving in and moving out",
+ "purpose": "A planned and safe move out",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "Before discharge",
+ "keep": "As your national rules require",
+ "search": "discharge going home leaving",
+ "how_to_use": [
+  "Start planning as soon as the resident talks about leaving.",
+  "Tick each arrangement only when it is confirmed.",
+  "Give the resident a copy of the plan."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "planned_date",
+     "label": "Planned date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "going_to",
+     "label": "Going to",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "resident_s_wishes_and_discussion_with",
+   "label": "Resident's wishes, and discussion with them",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "discussion_with_family_where_appropriate",
+   "label": "Discussion with family, where appropriate",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "arrangement",
+     "label": "Arrangement",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Doctor and pharmacy told",
+     "",
+     ""
+    ],
+    [
+     "Medicines and instructions",
+     "",
+     ""
+    ],
+    [
+     "Community services booked",
+     "",
+     ""
+    ],
+    [
+     "Equipment",
+     "",
+     ""
+    ],
+    [
+     "Transport",
+     "",
+     ""
+    ],
+    [
+     "Belongings and money returned",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "risks_and_how_they_will_be",
+   "label": "Risks and how they will be managed",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "ticks",
+   "key": "contract",
+   "label": "Contract",
+   "required": false,
+   "options": [
+    "In line with the contract for services"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge",
+    "Resident"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Sample (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   "15 Jan 2027",
+   "Home, with home support"
+  ],
+  "\"I am stronger now. I want my own bed.\"",
+  "Daughter agrees and will stay for the first week.",
+  [
+   [
+    "A. Example",
+    "Yes"
+   ],
+   [
+    "A. Example",
+    "Yes"
+   ],
+   [
+    "E. Example",
+    "Booked"
+   ],
+   [
+    "Walking frame ready",
+    "Yes"
+   ],
+   [
+    "Daughter's car",
+    "Yes"
+   ],
+   [
+    "E. Example",
+    "On the day"
+   ]
+  ],
+  "Stairs at home. An occupational therapist will visit before discharge.",
+  [
+   "In line with the contract for services"
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "7 Jan 2027"
+   ],
+   [
+    "Peter Sample",
+    "(signed on paper)",
+    "7 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "The resident's wishes, the discussion with family, and that the discharge follows the contract.",
+  "what_we_did": "Added a short list of what must be ready on the day."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

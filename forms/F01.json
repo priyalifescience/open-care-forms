@@ -1,0 +1,229 @@
+{
+ "order": 73,
+ "id": "F01",
+ "title": "Fire drill and fire test record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Fire and emergencies",
+ "purpose": "Each drill or test, and what was fixed",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Every drill and test",
+ "keep": "As your national rules require",
+ "search": "fire drill alarm test evacuation practice",
+ "how_to_use": [
+  "Practise with the number of staff you have at night.",
+  "Time it from the alarm until everyone is safe.",
+  "Give each problem a name and a date."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "led_by",
+     "label": "Led by",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type",
+   "label": "Type",
+   "required": true,
+   "options": [
+    "Fire drill",
+    "Alarm test",
+    "Emergency lighting test",
+    "Extinguisher check",
+    "Other"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "compartment_or_area",
+     "label": "Compartment or area",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "staff_taking_part",
+     "label": "Staff taking part",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "residents_taking_part",
+     "label": "Residents taking part",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "staffing_level_simulated_for_example_night",
+     "label": "Staffing level simulated (for example night)",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "time_to_evacuate",
+     "label": "Time to evacuate",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_was_practised_or_tested",
+   "label": "What was practised or tested",
+   "required": false,
+   "height_mm": 28
+  },
+  {
+   "type": "text",
+   "key": "what_went_well",
+   "label": "What went well",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "defects_or_problems_found",
+   "label": "Defects or problems found",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "action_to_fix",
+     "label": "Action to fix",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": true,
+     "width": 1
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "8 Dec 2026",
+   "14:00",
+   "E. Example"
+  ],
+  [
+   "Fire drill"
+  ],
+  [
+   "B, ground floor",
+   "3",
+   "4, by choice"
+  ],
+  [
+   "Night: 3 staff for 8 bedrooms",
+   "To be compared with our target"
+  ],
+  "Moving everyone from compartment B to C, with night staffing.",
+  "Staff knew the evacuation plans. The wheelchair was in place.",
+  "The door at room 6 did not close fully. One new staff member did not know where the ski sheet was.",
+  [
+   [
+    "Fix the door closer",
+    "Fire door company",
+    "9 Dec",
+    "9 Dec"
+   ],
+   [
+    "Show ski sheets to all new staff",
+    "E. Example",
+    "11 Dec",
+    "11 Dec"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "8 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "11 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The date, the type of drill or test, the defects found, and the action taken.",
+  "what_we_did": "Added the staffing level that was practised, because nights have fewer staff."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

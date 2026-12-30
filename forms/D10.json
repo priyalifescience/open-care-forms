@@ -1,0 +1,254 @@
+{
+ "order": 116,
+ "id": "D10",
+ "title": "Security check of paper and computers",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "A walk round to see that private information is safe",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Article 32",
+ "completed_by": "Data protection contact",
+ "when": "Every three months, or as your policy says",
+ "keep": "As your national rules require",
+ "search": "gdpr security access password backup lock computer cyber",
+ "how_to_use": [
+  "Walk round at a busy time, not a quiet one.",
+  "Try things: can you open the record room without a key?",
+  "Fix the simple things on the same day."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre",
+     "label": "Centre",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "checked_by",
+     "label": "Checked by",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "ok_or_not",
+     "label": "OK or not",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "what_we_found_and_what_to_do",
+     "label": "What we found, and what to do",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "who_by_when",
+     "label": "Who, by when",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "Record rooms, trolleys and desks are locked",
+     "",
+     "",
+     ""
+    ],
+    [
+     "No names or notes left in public areas",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Handover sheets are collected and shredded",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Screens lock by themselves and face away from visitors",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Each person has their own login, none is shared",
+     "",
+     "",
+     ""
+    ],
+    [
+     "People who left can no longer log in",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Each role sees only what it needs",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Phones, tablets and memory sticks have encryption",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Updates and virus protection are current",
+     "",
+     "",
+     ""
+    ],
+    [
+     "A backup was made, and a test copy was restored",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff know who to tell about a breach",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data protection contact"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "12 Jan 2027",
+   "Q. Example"
+  ],
+  [
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "Not",
+    "Diet list on the dining room door. Moved to the kitchen",
+    "Done"
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "Not",
+    "One shared login on the first floor",
+    "Manager, 20 Jan"
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ],
+   [
+    "Not",
+    "Backup made, never tested",
+    "Supplier, 31 Jan"
+   ],
+   [
+    "OK",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "Q. Example",
+    "(signed on paper)",
+    "12 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "The centre keeps personal data secure in a way that fits the risk, and tests its measures regularly.",
+  "findings": null,
+  "must_hold": "What was checked, what was found, and who will fix it.",
+  "what_we_did": "Put paper first, because many breaches in care homes are about paper."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

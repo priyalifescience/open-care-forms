@@ -1,0 +1,127 @@
+{
+ "reference": "Reg 34(1)(b)",
+ "keep": "No period set in these regulations",
+ "search": "complaint notice poster ombudsman display",
+ "rulebook": {
+  "rule": "The complaints procedure is displayed in a prominent place, and on the website if there is one. It covers review and independent advocacy. S.I. 415/2013, Regulation 34, as amended by S.I. 628/2022.",
+  "findings": "Complaints (Regulation 34): 3 of the 20 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The complaints officer, the review officer, the time limits, advocacy, and outside bodies.",
+  "what_we_did": "Wrote it in four short steps that a resident can follow."
+ },
+ "layout": [
+  {
+   "type": "note",
+   "text": "Fill in, print large and display in a prominent place. Put it on the website too, if there is one (Regulation 34(1)(b))."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "1. Tell us"
+  },
+  {
+   "type": "text",
+   "key": "how_to_complain_in_person_by",
+   "label": "How to complain: in person, by phone, in writing, or through someone you trust",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complaints_officer",
+     "label": "Complaints officer",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "phone_or_email",
+     "label": "Phone or email",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "2. We look into it"
+  },
+  {
+   "type": "note",
+   "text": "We finish as soon as we can, and no later than 30 working days after we receive your complaint. We reply in writing: if the complaint was upheld, why, what we will improve, and how to ask for a review. If we are late, we write to say why and when you will hear."
+  },
+  {
+   "type": "heading",
+   "text": "3. Ask for a review"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "review_officer",
+     "label": "Review officer",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "phone_or_email_2",
+     "label": "Phone or email",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "A review finishes within 20 working days of your request. You get the outcome in writing."
+  },
+  {
+   "type": "heading",
+   "text": "4. Help, and going outside the centre"
+  },
+  {
+   "type": "text",
+   "key": "independent_advocacy_service_with_contact_details",
+   "label": "Independent advocacy service, with contact details",
+   "required": true,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "external_body_with_contact_details",
+   "label": "Ombudsman or other external body, with contact details",
+   "required": true,
+   "height_mm": 14
+  },
+  {
+   "type": "note",
+   "text": "Making a complaint will not affect your care in any way."
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)"
+  ],
+  "Tell any staff member. Or write to us, phone us, or ask someone you trust to do it.",
+  [
+   "E. Example",
+   "On file"
+  ],
+  [
+   "R. Example",
+   "On file"
+  ],
+  "Name and phone number of the independent advocacy service. Leaflets at the front desk.",
+  "Office of the Ombudsman: ombudsman.ie. You can go there if you are not happy with our answer."
+ ]
+}

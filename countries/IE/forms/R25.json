@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 5, 26; HIQA guidance v3.1, p. 79, 156",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "Each resident's needs are assessed, and a care plan is prepared from the assessment. The provider also controls risks in the centre. S.I. 415/2013, Regulations 5 and 26.",
+  "findings": "Assessment and care plan (Regulation 5): 9 of the 30 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The risk, who could be harmed, what the resident wants, and the controls.",
+  "what_we_did": "Put what the resident wants beside each risk, before the controls."
+ }
+}

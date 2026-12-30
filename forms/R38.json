@@ -1,0 +1,160 @@
+{
+ "order": 32,
+ "id": "R38",
+ "title": "Pain record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "Where it hurts, how much, and what helped",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "At each check, and after pain relief",
+ "keep": "As your national rules require",
+ "search": "pain hurt relief analgesia",
+ "how_to_use": [
+  "Ask the person first, in words they use.",
+  "If they cannot say, write what you see: face, sound, holding, not eating.",
+  "Go back after the time the prescriber or your policy sets, and fill in the last column."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "how_this_person_shows_pain_and_what_usually",
+   "label": "How this person shows pain, and what usually helps",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "where",
+     "label": "Where",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "how_strong_in_their_words_or_0_to_10",
+     "label": "How strong, in their words or 0 to 10",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "at_rest_or_moving",
+     "label": "At rest or moving",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_was_done",
+     "label": "What was done",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "checked_again_time_result",
+     "label": "Checked again: time, result",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 12,
+   "row_height_mm": 13
+  },
+  {
+   "type": "text",
+   "key": "tell_the_doctor_when",
+   "label": "Tell the doctor when",
+   "required": false,
+   "height_mm": 11
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  "Goes quiet and rubs her knee. A warm blanket helps.",
+  [
+   [
+    "4 Jan, 09:00",
+    "Left knee",
+    "\"Bad\", 6",
+    "Moving",
+    "Prescribed tablet given, see chart",
+    "10:00, \"better\", 2",
+    "AE"
+   ]
+  ],
+  "The pain is new, stronger, or not better after relief.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "4 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Where the pain is, how strong, what it is like, what was done, and whether it helped.",
+  "what_we_did": "Added a column to go back and check, because relief is often given but not followed up."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

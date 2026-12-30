@@ -1,0 +1,295 @@
+{
+ "order": 71,
+ "id": "S13",
+ "title": "Agency and temporary staff check",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Staff",
+ "purpose": "Safe on the first shift",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse in charge",
+ "when": "Before each new agency worker starts",
+ "keep": "As your national rules require",
+ "search": "agency temporary staff check induction locum",
+ "how_to_use": [
+  "See a photo identity card yourself.",
+  "Check a nurse on the public register the same day.",
+  "Never let a new person give medicines before the last box is ticked."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "agency_phone",
+     "label": "Agency, phone",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_and_shift",
+     "label": "Date and shift",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "buddy_for_the_shift",
+     "label": "Buddy for the shift",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Before the shift"
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 3.2
+    },
+    {
+     "key": "seen_by",
+     "label": "Seen, by",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "notes",
+     "label": "Notes",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "rows": [
+    [
+     "Photo identity",
+     "",
+     ""
+    ],
+    [
+     "Registration number, checked on the register today",
+     "",
+     ""
+    ],
+    [
+     "Police vetting confirmed by the agency",
+     "",
+     ""
+    ],
+    [
+     "Training: moving people, fire, infection, safeguarding",
+     "",
+     ""
+    ],
+    [
+     "Right to work, confirmed by the agency",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "heading",
+   "text": "In the first hour"
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "shown",
+     "label": "Shown",
+     "required": false,
+     "width": 3.2
+    },
+    {
+     "key": "done_by",
+     "label": "Done, by",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "notes_2",
+     "label": "Notes",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "rows": [
+    [
+     "Fire exits, alarm and meeting point",
+     "",
+     ""
+    ],
+    [
+     "Emergency equipment and phone numbers",
+     "",
+     ""
+    ],
+    [
+     "Who is at risk today: choking, falls, allergies, leaving",
+     "",
+     ""
+    ],
+    [
+     "Records, and the promise of confidentiality (D09)",
+     "",
+     ""
+    ],
+    [
+     "Medicine keys and charts, nurses only",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "text",
+   "key": "feedback_after_the_shift_would_we_ask_them_b",
+   "label": "Feedback after the shift. Would we ask them back?",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Agency worker",
+    "Nurse in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "E. Example (invented)",
+   "Nurse",
+   "Example Agency, 000 0000"
+  ],
+  [
+   "12 Jan 2027, night",
+   "First floor",
+   "B. Example"
+  ],
+  [
+   [
+    "Yes, BE",
+    ""
+   ],
+   [
+    "Yes, BE",
+    "Checked 19:45"
+   ],
+   [
+    "Yes, BE",
+    "Letter on file"
+   ],
+   [
+    "Yes, BE",
+    ""
+   ],
+   [
+    "Yes, BE",
+    ""
+   ]
+  ],
+  [
+   [
+    "Yes, BE",
+    ""
+   ],
+   [
+    "Yes, BE",
+    ""
+   ],
+   [
+    "Yes, BE",
+    ""
+   ],
+   [
+    "Yes, BE",
+    ""
+   ],
+   [
+    "Yes, BE",
+    ""
+   ]
+  ],
+  "Calm and careful. Yes.",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "12 Jan 2027"
+   ],
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "12 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Proof of identity, registration and vetting, and the short introduction to the home.",
+  "what_we_did": "Joined the paper check and the first-hour tour on one page."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

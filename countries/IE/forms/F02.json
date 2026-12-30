@@ -1,0 +1,10 @@
+{
+ "reference": "Schedule 4 para 11",
+ "keep": "4 years from making (Reg 21(4))",
+ "rulebook": {
+  "rule": "The centre keeps a record of the number, type and maintenance of fire-fighting equipment. S.I. 415/2013, Schedule 4, paragraph 11.",
+  "findings": "Fire precautions (Regulation 28): 9 of the 12 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The type, the number, and the service or repair.",
+  "what_we_did": "One line for each item, with the next date."
+ }
+}

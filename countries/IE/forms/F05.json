@@ -1,0 +1,175 @@
+{
+ "reference": "Reg 26(1)(a)-(c)",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The risk policy covers risks across the centre and the controls for six named risks: abuse, unexplained absence, accidental injury, aggression and violence, self-harm, and infectious diseases. S.I. 415/2013, Regulation 26(1), as amended by S.I. 98/2025.",
+  "findings": "Risk management (Regulation 26): 1 of the 10 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The six named risks, and the controls for each.",
+  "what_we_did": "Printed the six named risks first. Your own risks go below."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "updated",
+     "label": "Updated",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "risk",
+     "label": "Risk",
+     "required": false,
+     "width": 2.1
+    },
+    {
+     "key": "controls_in_place",
+     "label": "Controls in place",
+     "required": true,
+     "width": 3.2
+    },
+    {
+     "key": "rating",
+     "label": "Rating",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "more_action_needed",
+     "label": "More action needed",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "owner_and_date",
+     "label": "Owner and date",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "rows": [
+    [
+     "Abuse",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Unexplained absence of a resident",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Accidental injury: residents, visitors, staff",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Aggression and violence",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Self-harm",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infectious diseases",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 15
+  },
+  {
+   "type": "note",
+   "text": "The first six risks are named in Regulation 26(1)(c). Add the other hazards found in your own centre."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ]
+}

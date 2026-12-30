@@ -1,0 +1,101 @@
+{
+ "reference": "Reg 29(3)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "Where a pharmacist gives a record of medication-related interventions, the centre keeps it in a safe and accessible place. S.I. 415/2013, Regulation 29(3).",
+  "findings": "Medicines (Regulation 29): 3 of the 10 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What the pharmacist reviewed or advised.",
+  "what_we_did": "Added what changed, so advice does not stop at the page."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Regulation 29(3): where a pharmacist provides a record of medication-related interventions, keep it in a safe and accessible place in the centre."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "what_the_pharmacist_reviewed_or_advised",
+     "label": "What the pharmacist reviewed or advised",
+     "required": true,
+     "width": 3.4
+    },
+    {
+     "key": "told_doctor_nurse_resident",
+     "label": "Told (doctor, nurse, resident)",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "what_changed",
+     "label": "What changed",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "pharmacist",
+     "label": "Pharmacist",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "blank_rows": 9,
+   "row_height_mm": 19
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "pharmacy",
+     "label": "Pharmacy",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "resident_s_own_choice_of_pharmacist",
+     "label": "Resident's own choice of pharmacist?",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ]
+}

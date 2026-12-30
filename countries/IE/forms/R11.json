@@ -1,0 +1,238 @@
+{
+ "reference": "Reg 8(3), Schedule 3 para 4(j)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The centre records any incident in which a resident suffers abuse or harm, with the details in Schedule 3, paragraph 4(j). The person in charge investigates any incident or allegation of abuse. S.I. 415/2013, Regulation 8(3).",
+  "findings": "Protection (Regulation 8): 3 of the 22 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The nature, date and time, medical treatment, who was in charge, witnesses, results of the investigation and action taken.",
+  "what_we_did": "Put safety first on the page, then the facts, then the investigation."
+ },
+ "how_to_use": [
+  "Make the resident safe first, and tell the person in charge at once.",
+  "Write facts only: what was seen and said.",
+  "Notify HIQA within 2 working days, and start the contact log (R34)."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "place",
+     "label": "Place",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "nature_of_the_incident",
+   "label": "Nature of the incident",
+   "required": true,
+   "options": [
+    "Physical",
+    "Financial or material",
+    "Psychological",
+    "Sexual",
+    "Discriminatory",
+    "Neglect",
+    "Other harm"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_happened_facts_only",
+   "label": "What happened (facts only)",
+   "required": true,
+   "height_mm": 30
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "person_in_charge_at_the_time",
+     "label": "Person in charge at the time",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "supervising_the_resident",
+     "label": "Supervising the resident",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "medical_treatment_required_what_was_given",
+     "label": "Medical treatment required? What was given",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "witness_name",
+     "label": "Witness name",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "contact_details",
+     "label": "Contact details",
+     "required": true,
+     "width": 3
+    }
+   ],
+   "blank_rows": 2,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "immediate_action_to_keep_the_resident",
+   "label": "Immediate action to keep the resident safe",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "results_of_the_investigation",
+   "label": "Results of the investigation",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "action_taken",
+   "label": "Action taken",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "inspectorate_form_and_reference",
+     "label": "HIQA form and reference",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_sent_within_2_working_days",
+     "label": "Date sent (within 2 working days)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "others_told",
+     "label": "Others told (HSE, Garda, family)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "If the person in charge is the subject, the registered provider must investigate or nominate someone suitable (Regulation 8(4))."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Sample (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   "14 Dec 2026",
+   "11:00",
+   "Bedroom 7"
+  ],
+  [
+   "Financial or material"
+  ],
+  "Peter said that EUR 40 was missing from his drawer. He last saw it on 12 December.",
+  [
+   "E. Example",
+   "A. Example"
+  ],
+  [
+   "No"
+  ],
+  [
+   [
+    "C. Example, healthcare assistant",
+    "Through the centre"
+   ]
+  ],
+  "Stayed with Peter. Offered the safe for his other money. Drawer locked.",
+  "Open. Staff on duty from 12 to 14 December are being asked. Garda told with Peter's agreement.",
+  "Daughter told with his consent. Lockable drawer fitted.",
+  [
+   "NF06, ref. on file",
+   "15 Dec 2026",
+   "Garda, family"
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ]
+}

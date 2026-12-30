@@ -1,0 +1,29 @@
+{
+ "code": "XX",
+ "name": "Country name",
+ "edition": "Country name edition",
+ "status": "draft",
+ "language": "en",
+ "regulator": "Official name of the inspectorate",
+ "law_line": "Based on <main law or regulation, with its number>.",
+ "not_official": "Not a <inspectorate short name> form.",
+ "not_approved": "These are not <inspectorate> forms, and <it has not / no authority has> approved them.",
+ "nurse_register": "the <name of the public nurse register>",
+ "never_approved_by": [
+  "<inspectorate short name>",
+  "<ministry>"
+ ],
+ "local_rule_boxes": false,
+ "required_basis": "the regulation above",
+ "cover_notes": [
+  "<b>Going to hospital:</b> <name your national transfer form, if there is one>. Our sheet R16 helps you check that nothing is missing, and records what came back."
+ ],
+ "site": {
+  "tagline": "<tagline: see countries/IE/profile.json for an example>",
+  "regulator_h2": "<regulator_h2: see countries/IE/profile.json for an example>",
+  "regulator_p": "<regulator_p: see countries/IE/profile.json for an example>",
+  "about_lead": "<about_lead: see countries/IE/profile.json for an example>",
+  "about_not": "<about_not: see countries/IE/profile.json for an example>",
+  "about_chosen": "<about_chosen: see countries/IE/profile.json for an example>"
+ }
+}

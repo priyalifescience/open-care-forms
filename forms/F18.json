@@ -1,0 +1,198 @@
+{
+ "order": 84,
+ "id": "F18",
+ "title": "Hoist, sling and bed check",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Building, kitchen and visitors",
+ "purpose": "Equipment that lifts people must be safe",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Before use, with a written check each week",
+ "keep": "As your national rules require",
+ "search": "hoist sling bed lift equipment service loler wheelchair",
+ "how_to_use": [
+  "Look at every seam, loop and label of the sling before each use.",
+  "No label, no use: you cannot know the safe load.",
+  "Mark a faulty item, take it away, and tell the person in charge."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "service_company_phone",
+     "label": "Service company, phone",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "item_and_number",
+     "label": "Item and number",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "safe_load",
+     "label": "Safe load",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "expert_check_due",
+     "label": "Expert check due",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "week_1",
+     "label": "Week 1",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "week_2",
+     "label": "Week 2",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "week_3",
+     "label": "Week 3",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "week_4",
+     "label": "Week 4",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "week_5",
+     "label": "Week 5",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "blank_rows": 12,
+   "row_height_mm": 10
+  },
+  {
+   "type": "note",
+   "text": "Check: labels, seams, loops, clips, brakes, wheels, battery, emergency stop and lowering, bed height and rails."
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "fault_date_item",
+     "label": "Fault: date, item",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "taken_out_of_use_by",
+     "label": "Taken out of use by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "repaired_checked_back_on",
+     "label": "Repaired, checked, back on",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "January 2027",
+   "Example Lifts, 000 0000"
+  ],
+  [
+   [
+    "Hoist 1",
+    "200 kg",
+    "March 2027",
+    "OK, CE",
+    "OK, DE",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Sling M-3",
+    "190 kg",
+    "March 2027",
+    "OK, CE",
+    "Worn",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "12 Jan, sling M-3",
+    "D. Example, cut and thrown away",
+    "New sling M-7, 14 Jan"
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "31 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each item, its safe load, the weekly check, faults, and the date of the next expert inspection.",
+  "what_we_did": "Slings are listed one by one, because a worn sling is a common cause of harm."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

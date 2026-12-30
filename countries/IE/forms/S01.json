@@ -1,0 +1,145 @@
+{
+ "reference": "Regs 14-15, Schedule 2",
+ "keep": "7 years after the person leaves (Reg 21(2))",
+ "search": "garda vetting references recruitment new staff",
+ "rulebook": {
+  "rule": "Eight kinds of document must be held for the person in charge and for each member of staff. S.I. 415/2013, Regulations 14 and 15, and Schedule 2.",
+  "findings": "Records fell short in 4 of the 12 homes where they were checked. Some staff files lacked a full work history or proof of a qualification.",
+  "must_hold": "Identity, vetting, qualifications, registration, full work history, other records, past experience and two references.",
+  "what_we_did": "Added a box for gaps in work history, because that is what was missing."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_staff_member",
+     "label": "Name of staff member",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "required_by_schedule_2",
+     "label": "Required by Schedule 2",
+     "required": false,
+     "width": 6
+    },
+    {
+     "key": "seen_on",
+     "label": "Seen on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "checked_by",
+     "label": "Checked by",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "1. Proof of identity: full name, address, date of birth, recent photograph",
+     "",
+     ""
+    ],
+    [
+     "2. Vetting disclosure (National Vetting Bureau Act 2012)",
+     "",
+     ""
+    ],
+    [
+     "3. Evidence of relevant qualifications or accredited training",
+     "",
+     ""
+    ],
+    [
+     "4. Current professional registration, where it applies",
+     "",
+     ""
+    ],
+    [
+     "5. Full employment history, with any gaps explained",
+     "",
+     ""
+    ],
+    [
+     "6. Letters, reports, disciplinary and other employment records",
+     "",
+     ""
+    ],
+    [
+     "7. Any previous experience of running a designated centre",
+     "",
+     ""
+    ],
+    [
+     "8(a). Written reference: most recent employer, if any",
+     "",
+     ""
+    ],
+    [
+     "8(b). Second written reference",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "employment_gaps_and_explanation",
+   "label": "Employment gaps and explanation",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "anything_still_missing_and_the_date",
+   "label": "Anything still missing, and the date due",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "note",
+   "text": "Keep for at least 7 years after the person leaves (Regulation 21(2))."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Checked by",
+    "Person in charge"
+   ]
+  }
+ ]
+}

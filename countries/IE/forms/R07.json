@@ -1,0 +1,10 @@
+{
+ "reference": "Schedule 3 para 4(e)-(f)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The centre keeps a record of ongoing medical assessment and treatment, where available, and of all medical referrals and follow-up appointments. S.I. 415/2013, Schedule 3, paragraph 4(e) and (f).",
+  "findings": "Health care (Regulation 6): 4 of the 21 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The date, who the resident was referred to, why, what happened, and the next date.",
+  "what_we_did": "One line from referral to outcome, so nothing is lost between shifts."
+ }
+}

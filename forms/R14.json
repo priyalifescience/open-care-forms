@@ -1,0 +1,165 @@
+{
+ "order": 29,
+ "id": "R14",
+ "title": "Communication needs",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "How this resident communicates best",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "On admission; with the care plan",
+ "keep": "As your national rules require",
+ "search": "hearing sight speech language interpreter dementia",
+ "how_to_use": [
+  "Ask the resident, and people who know them well.",
+  "Try each method, and write what works.",
+  "Tell every shift, including new and agency staff."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "needs_support_with",
+   "label": "Needs support with",
+   "required": false,
+   "options": [
+    "Hearing",
+    "Sight",
+    "Speech",
+    "Memory or understanding",
+    "Language"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "first_language",
+     "label": "First language",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "interpreter_needed",
+     "label": "Interpreter needed?",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "specialist_communication_needs",
+   "label": "Specialist communication needs",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "methods_that_work_for_this_resident",
+   "label": "Methods that work for this resident",
+   "required": true,
+   "height_mm": 30
+  },
+  {
+   "type": "text",
+   "key": "equipment_hearing_aid_glasses_picture_board",
+   "label": "Equipment (hearing aid, glasses, picture board) and who looks after it",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "how_the_resident_shows_pain_worry",
+   "label": "How the resident shows pain, worry or disagreement",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "how_staff_were_told",
+   "label": "How staff were told",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Hearing"
+  ],
+  [
+   "English",
+   "No"
+  ],
+  "Hard of hearing in both ears. Worse on the left without the aid.",
+  "Sit on her right side. Face her. Speak clearly, one thing at a time. Turn the television down.",
+  "Hearing aid, left ear. Care staff check the battery each morning.",
+  "Holds her hip and goes quiet when she has pain. Says no by turning away.",
+  "Handover on 1 Dec, and a note at the front of the care plan.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The need, and the ways of communicating that work for this resident.",
+  "what_we_did": "Added how the resident shows pain or worry, because not everyone can say it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

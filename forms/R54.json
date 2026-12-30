@@ -1,0 +1,165 @@
+{
+ "order": 13,
+ "id": "R54",
+ "title": "Family contact record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Daily care",
+ "purpose": "What we told the family, and what they told us",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse on duty",
+ "when": "Each contact that matters",
+ "keep": "As your national rules require",
+ "search": "family phone call relative contact update",
+ "how_to_use": [
+  "Ask the resident who may be told, and what.",
+  "Check who is calling before you share anything.",
+  "Write what you promised, and when it was done."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "the_resident_says_we_may_tell",
+     "label": "The resident says we may tell",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "but_not_about_or_not_to",
+     "label": "But not about, or not to",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "main_contact_phone",
+     "label": "Main contact, phone",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "call_at_night_for",
+     "label": "Call at night for",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "who_phone_or_visit",
+     "label": "Who, phone or visit",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "what_we_told_them",
+     "label": "What we told them",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "what_they_told_us_or_asked",
+     "label": "What they told us or asked",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "promised_done_on",
+     "label": "Promised, done on",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 12,
+   "row_height_mm": 14
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Ann, everything",
+   "Not my money"
+  ],
+  [
+   "Ann Example, 000 0000",
+   "Fall, hospital"
+  ],
+  [
+   [
+    "6 Jan, 10:00",
+    "Ann, phone",
+    "Small sore under the denture. Dentist called",
+    "Will bring new slippers",
+    "Phone after the dentist",
+    "AE"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Who may be told what, each contact, and what was promised.",
+  "what_we_did": "Put the resident's own wishes at the top: who may be told, and what."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "code": "IE",
+ "name": "Ireland",
+ "edition": "Ireland edition",
+ "status": "full",
+ "language": "en",
+ "regulator": "HIQA (Health Information and Quality Authority)",
+ "law_line": "Based on S.I. 415/2013 as amended to S.I. 98/2025.",
+ "not_official": "Not a HIQA form.",
+ "not_approved": "These are not HIQA or HSE forms, and neither body has approved them.",
+ "nurse_register": "the NMBI public register",
+ "never_approved_by": [
+  "HIQA",
+  "the HSE"
+ ],
+ "local_rule_boxes": false,
+ "cover_notes": [
+  "<b>Going to hospital:</b> use the HSE's National Transfer Document. Our sheet R16 helps you check that nothing is missing, and records what came back."
+ ],
+ "site": {
+  "tagline": "Printable forms for Irish nursing homes",
+  "regulator_h2": "What about HIQA?",
+  "regulator_p": "HIQA inspects nursing homes, so it may not be able to check or approve outside forms. These are not HIQA forms, and we never say that HIQA has approved them. The person in charge decides if a form suits the home. A form does not make a home compliant.",
+  "about_lead": "A free, open set of care forms for Irish nursing homes. It starts on paper, because some homes still work on paper.",
+  "about_not": "It is not a HIQA or HSE project, and neither body has approved it. It gives no medical or legal advice. It does not replace your own policies, or the HSE National Transfer Document.",
+  "about_chosen": "We read the results of 36 inspection reports for nursing homes, all published by HIQA on 10 December 2026, and chose the first 12 forms because they match the record problems we saw or that staff use every day. We added the other forms because the regulations or the HIQA guidance point to them, or because homes need them in daily work. The reading is a small first look. We used an AI tool to help read the reports, and a person has not yet checked the counts. We name no home."
+ },
+ "required_basis": "the regulation above"
+}

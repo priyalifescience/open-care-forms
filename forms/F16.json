@@ -1,0 +1,176 @@
+{
+ "order": 82,
+ "id": "F16",
+ "title": "Water temperature and flushing record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "water safety specialist"
+ ],
+ "group": "Building, kitchen and visitors",
+ "purpose": "To prevent scalds and Legionella",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Maintenance person",
+ "when": "As your water safety plan says",
+ "keep": "As your national rules require",
+ "search": "legionella water temperature scald tap shower flush",
+ "how_to_use": [
+  "Write the limits from your water safety plan at the top.",
+  "Measure at the tap the resident uses, after it has run.",
+  "Stop the use of a tap that is too hot, and put up a sign."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_floor",
+     "label": "Centre, floor",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "water_safety_plan_date",
+     "label": "Water safety plan, date",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "hottest_allowed_at_resident_taps",
+     "label": "Hottest allowed at resident taps",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "hot_water_store_and_return_lowest_allowed",
+     "label": "Hot water store and return, lowest allowed",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "tap_shower_or_tank_room",
+     "label": "Tap, shower or tank, room",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "hot_after_how_long",
+     "label": "Hot, after how long",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "cold",
+     "label": "Cold",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "not_used_since_flushed_for",
+     "label": "Not used since, flushed for",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "in_limits_what_was_done",
+     "label": "In limits? What was done",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 17,
+   "row_height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House, first floor (invented)",
+   "January 2027",
+   "1 Sept 2026"
+  ],
+  [
+   "As in the plan",
+   "As in the plan"
+  ],
+  [
+   [
+    "4 Jan",
+    "Bath, room 4",
+    "In limits, 1 minute",
+    "In limits",
+    "",
+    "Yes",
+    "ME"
+   ],
+   [
+    "4 Jan",
+    "Shower, room 9, empty",
+    "In limits",
+    "In limits",
+    "28 Dec, 5 minutes",
+    "Yes",
+    "ME"
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "31 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each tap or shower, the temperature, flushing of outlets not in use, and any action.",
+  "what_we_did": "Two risks on one page: water too hot for skin, and water that stands still."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

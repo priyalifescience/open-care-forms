@@ -1,0 +1,254 @@
+{
+ "order": 114,
+ "id": "D08",
+ "title": "Records kept and destroyed",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "How long each record is kept, and proof it was destroyed",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 5(1)(e) and 17",
+ "completed_by": "Data controller",
+ "when": "Look at it every year; fill in part B at each clear-out",
+ "keep": "As your national rules require",
+ "search": "gdpr retention destroy shred archive delete storage",
+ "how_to_use": [
+  "Fill in part A from your national rules.",
+  "Check for a complaint, claim or inspection before you destroy anything.",
+  "Two people sign for each clear-out."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre",
+     "label": "Centre",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "plan_checked_on",
+     "label": "Plan checked on",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "A. Keeping plan"
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "kind_of_record",
+     "label": "Kind of record",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "keep_for",
+     "label": "Keep for",
+     "required": true,
+     "width": 1.2
+    },
+    {
+     "key": "the_rule_that_says_so",
+     "label": "The rule that says so",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "where_it_is_kept",
+     "label": "Where it is kept",
+     "required": false,
+     "width": 1.6
+    }
+   ],
+   "rows": [
+    [
+     "Resident care records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicine records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff files",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Rosters and visitor book",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints and incidents",
+     "",
+     "",
+     ""
+    ],
+    [
+     "CCTV, if used",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 9
+  },
+  {
+   "type": "heading",
+   "text": "B. Destroyed"
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "what_and_from_which_years",
+     "label": "What, and from which years",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "how_shredded_wiped",
+     "label": "How (shredded, wiped)",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "checked_for_open_claims",
+     "label": "Checked for open claims",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "two_sets_of_initials",
+     "label": "Two sets of initials",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data controller"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "2 Jan 2027"
+  ],
+  [
+   [
+    "To confirm",
+    "National rule here",
+    "Locked room"
+   ],
+   [
+    "To confirm",
+    "",
+    "Locked room"
+   ],
+   [
+    "To confirm",
+    "",
+    "Office safe"
+   ],
+   [
+    "To confirm",
+    "",
+    "Office"
+   ],
+   [
+    "To confirm",
+    "",
+    "Office"
+   ],
+   [
+    "30 days",
+    "Our policy",
+    "Recorder, locked"
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "2 Jan",
+    "Visitor books, 2016 to 2018",
+    "Shredded by a firm, certificate on file",
+    "Yes, none",
+    "PE, QE"
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Personal data is kept no longer than is needed for its purpose. National care, tax and employment rules set many of the periods.",
+  "findings": null,
+  "must_hold": "Each kind of record, how long it is kept and why, and what was destroyed, when and how.",
+  "what_we_did": "Joined the keeping plan and the destruction log, so that nothing is destroyed too early."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

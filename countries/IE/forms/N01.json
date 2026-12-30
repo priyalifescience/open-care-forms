@@ -1,0 +1,118 @@
+{
+ "purpose": "What must be reported to HIQA, and by when",
+ "reference": "Reg 31, Schedule 4 para 7",
+ "keep": "7 years from making (Reg 21(5))",
+ "search": "hiqa incident deadline report nf",
+ "rulebook": {
+  "rule": "Certain events must be reported to the Chief Inspector within 2 working days, and others every quarter. S.I. 415/2013, Regulation 31 and Schedule 4, as amended by S.I. 98/2025.",
+  "findings": "Fell short in 4 of the 14 homes where it was checked. Reports of safeguarding concerns, absences and pressure ulcers were late or not sent.",
+  "must_hold": "The event, the HIQA form to use, the date it is due, the date it was sent, and HIQA's reference.",
+  "what_we_did": "One line for each event, with the due date in view. The report itself still goes through HIQA's own system."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "centre_id_osv",
+     "label": "Centre ID (OSV)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "year",
+     "label": "Year",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "event_date",
+     "label": "Event date",
+     "required": true,
+     "width": 1.1
+    },
+    {
+     "key": "form",
+     "label": "Form",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "what_happened_no_resident_names",
+     "label": "What happened (no resident names)",
+     "required": true,
+     "width": 3.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "sent",
+     "label": "Sent",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "inspectorate_ref",
+     "label": "HIQA ref.",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "closed",
+     "label": "Closed",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 15,
+   "row_height_mm": 11
+  },
+  {
+   "type": "note",
+   "text": "NF01 to NF09: within 2 working days. NF39A to E: 30 April, 31 July, 31 October, 31 January. NF40 nil return: 31 July, 31 January. Some patient safety incidents also go on NIMS within 7 days."
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "OSV-0000000",
+   "2026"
+  ],
+  [
+   [
+    "20 Oct",
+    "NF39E",
+    "Category 2 pressure ulcer, one resident",
+    "31 Jan",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16 Dec",
+    "NF03",
+    "Fall, resident sent to hospital the same day",
+    "18 Dec",
+    "17 Dec",
+    "Example",
+    "Yes"
+   ]
+  ]
+ ]
+}

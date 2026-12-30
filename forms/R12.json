@@ -1,0 +1,196 @@
+{
+ "order": 14,
+ "id": "R12",
+ "title": "Pressure ulcer record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Skin",
+ "purpose": "The wound, the treatment and the prevention plan",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every event",
+ "keep": "As your national rules require",
+ "search": "wound skin bedsore",
+ "how_to_use": [
+  "The nurse fills it in on the day it is found.",
+  "Add a line each time the wound is checked.",
+  "For category 2 or higher, add it to the notification log (N01) the same day."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_found",
+     "label": "Date found",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "where_on_the_body",
+     "label": "Where on the body",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "category",
+     "label": "Category",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "where_it_began",
+   "label": "Where it began",
+   "required": false,
+   "options": [
+    "In this centre",
+    "Before admission",
+    "In hospital"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "size_mm",
+     "label": "Size (mm)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "condition_of_the_wound",
+     "label": "Condition of the wound",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "treatment_given",
+     "label": "Treatment given",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "nurse",
+     "label": "Nurse",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 10,
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "prevention_plan_position_equipment_skin_care",
+   "label": "Prevention plan (position, equipment, skin care, food and fluids)",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "note",
+   "text": "Report pressure ulcers to the inspectorate if your national rules require it."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "20 Dec 2026",
+   "Left heel",
+   "1"
+  ],
+  [
+   "In this centre"
+  ],
+  [
+   [
+    "20 Dec",
+    "20 x 15",
+    "Skin not broken. Red, does not fade when pressed.",
+    "Pressure taken off the heel. Checked by the nurse twice a day.",
+    "A.E."
+   ],
+   [
+    "21 Dec",
+    "20 x 15",
+    "No change. Skin not broken.",
+    "As above.",
+    "B.E."
+   ]
+  ],
+  "Heel raised off the bed. New position as set in the care plan. Snacks and drinks offered between meals.",
+  [
+   [
+    "A. Example",
+    "(signed on paper)",
+    "20 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "When and where it was found, the condition of the wound, the treatment, and the plan to prevent another.",
+  "what_we_did": "Added where it began, and a reminder about the quarterly report."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

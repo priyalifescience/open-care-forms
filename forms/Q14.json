@@ -1,0 +1,438 @@
+{
+ "order": 105,
+ "id": "Q14",
+ "title": "Inspection day index",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "Where every record is, and who can open it",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "Keep current",
+ "keep": "As your national rules require",
+ "search": "inspection inspector visit ready index",
+ "how_to_use": [
+  "Fill it in with the people who keep each record.",
+  "Test it: ask a nurse to find five records.",
+  "Ask inspectors for their identification first."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "Keep this at the front desk or nurses' station so that any person in charge of a shift can find each record quickly. Ask inspectors for their identification first."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "centre_id_osv",
+     "label": "Centre ID (OSV)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "updated",
+     "label": "Updated",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "record",
+     "label": "Record",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "where_it_is_kept",
+     "label": "Where it is kept",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "who_can_open_it",
+     "label": "Who can open it",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "up_to_date",
+     "label": "Up to date?",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Certificate of registration, on display",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Statement of purpose and residents' guide",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Insurance certificate",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Required policies",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Directory of residents",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Care plans, assessments and daily records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicine records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Restraint records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Accident, incident and safeguarding records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Notifications sent to the inspectorate",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Duty roster, planned and worked",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff files and police vetting",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Training records and matrix",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire register, drills and evacuation plans",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Risk register and major incident plan",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Outbreak plan, cleaning and infection audits",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Maintenance and equipment records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Menus and food records",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Visitor record",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Meeting minutes: management, staff, residents",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Audits and quality improvement plan",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Annual review",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Last inspection report, and actions since",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "if_the_person_in_charge_is",
+     "label": "If the person in charge is away, call",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "OSV-0000000",
+   "7 Dec 2026"
+  ],
+  [
+   [
+    "Front hall",
+    "Everyone",
+    "Yes"
+   ],
+   [
+    "Front desk, folder 1",
+    "Everyone",
+    "Yes"
+   ],
+   [
+    "Office, folder 2",
+    "Nurse in charge",
+    "Yes"
+   ],
+   [
+    "Staff room and office",
+    "All staff",
+    "2 due"
+   ],
+   [
+    "Office, folder 3",
+    "Nurse in charge",
+    "Yes"
+   ],
+   [
+    "Nurses' station",
+    "Nurses",
+    "Yes"
+   ],
+   [
+    "Medicine room",
+    "Nurses",
+    "Yes"
+   ],
+   [
+    "Nurses' station",
+    "Nurses",
+    "Yes"
+   ],
+   [
+    "Office, locked press",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ],
+   [
+    "Office, folder 4",
+    "Person in charge, deputy",
+    "Yes"
+   ]
+  ],
+  [
+   "A. Example, deputy",
+   "On file"
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "Where each record is kept, and who can open it.",
+  "what_we_did": "Wrote it for the nurse in charge at a weekend, not for the manager."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

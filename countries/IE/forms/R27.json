@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 7, 8, 29; HIQA guidance v3.1, p. 93, 100, 177",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "Medicines are given as the prescriber directs, taking account of the pharmacist's advice. S.I. 415/2013, Regulation 29(5). Each medicine given is recorded, Schedule 3, paragraph 4(d).",
+  "findings": "Medicines (Regulation 29): 3 of the 10 homes where it was checked fell short. The rule covers more than this form. In one, the record of a dose was not clear.",
+  "must_hold": "The reason, what was tried first, the dose, the effect, and the nurse.",
+  "what_we_did": "Added the effect and the time it was checked. This sheet sits beside the medicine chart and does not replace it."
+ }
+}

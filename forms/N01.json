@@ -1,0 +1,148 @@
+{
+ "order": 17,
+ "id": "N01",
+ "title": "Notification log and deadline tracker",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Problems found at inspections",
+ "purpose": "What must be reported to the inspectorate, and by when",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "Every event",
+ "keep": "As your national rules require",
+ "search": "inspectorate incident deadline report notification",
+ "how_to_use": [
+  "Add the event the day it happens.",
+  "Write the due date before anything else.",
+  "Never write a resident's name here."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "centre_id_osv",
+     "label": "Centre ID (OSV)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "year",
+     "label": "Year",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "event_date",
+     "label": "Event date",
+     "required": true,
+     "width": 1.1
+    },
+    {
+     "key": "form",
+     "label": "Form",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "what_happened_no_resident_names",
+     "label": "What happened (no resident names)",
+     "required": true,
+     "width": 3.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "sent",
+     "label": "Sent",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "inspectorate_ref",
+     "label": "Inspectorate ref.",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "closed",
+     "label": "Closed",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 15,
+   "row_height_mm": 11
+  },
+  {
+   "type": "note",
+   "text": "Write your national deadlines here: which events, which form, and how many days."
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "OSV-0000000",
+   "2026"
+  ],
+  [
+   [
+    "20 Oct",
+    "Quarterly report",
+    "Category 2 pressure ulcer, one resident",
+    "31 Jan",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16 Dec",
+    "Serious injury report",
+    "Fall, resident sent to hospital the same day",
+    "18 Dec",
+    "17 Dec",
+    "Example",
+    "Yes"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "The event, the form to use, the date it is due, the date it was sent, and the inspectorate's reference.",
+  "what_we_did": "One line for each event, with the due date in view. The report itself still goes through the inspectorate's own system."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

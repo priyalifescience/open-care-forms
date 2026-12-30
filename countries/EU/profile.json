@@ -1,0 +1,33 @@
+{
+ "code": "EU",
+ "name": "Any EU country",
+ "edition": "EU core edition",
+ "status": "core",
+ "language": "en",
+ "regulator": "your national or regional inspectorate",
+ "law_line": "Check your national rules.",
+ "not_official": "Not an official form of any authority.",
+ "not_approved": "These are not official forms of any authority, and no inspectorate or government has approved them.",
+ "nurse_register": "the public register of nurses in the reviewer's own country",
+ "never_approved_by": [
+  "the inspectorate",
+  "the government",
+  "the ministry",
+  "the European Commission",
+  "the EU"
+ ],
+ "local_rule_boxes": true,
+ "cover_notes": [
+  "<b>Your national rules come first.</b> Each form has a box at the top for your own rule and one at the bottom for how long to keep it. Fill them in once, then copy.",
+  "<b>Going to hospital:</b> if your country has a national transfer form, use it. Our sheet R16 helps you check that nothing is missing, and records what came back."
+ ],
+ "site": {
+  "tagline": "Printable care forms for care homes across the EU",
+  "regulator_h2": "What about our inspectorate?",
+  "regulator_p": "Every EU country, and in some countries every region, has its own rules and its own inspectorate. These forms are a neutral starting point, not official forms. Write your national rule in the box at the top of each form, and change the form in Word if your rules ask for more. The person in charge decides if a form suits the home. A form does not make a home compliant.",
+  "about_lead": "A free, open set of care forms for care homes in every EU country. It starts on paper, because many homes still work on paper.",
+  "about_not": "It is not a project of any inspectorate, government or EU body, and none of them has approved it. It gives no medical or legal advice. It does not replace your own policies or any national form.",
+  "about_chosen": "The forms began as an Irish set, built from the Irish regulations, the inspectorate's guidance and a first reading of 36 inspection reports. This edition keeps the questions and removes the Irish rules, so that any country can add its own. Countries with a full profile get their own edition with their national rules in place."
+ },
+ "required_basis": "most national rules"
+}

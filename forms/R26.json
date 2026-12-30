@@ -1,0 +1,165 @@
+{
+ "order": 30,
+ "id": "R26",
+ "title": "Activities and participation record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "What the resident enjoyed, and what they would like next",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every activity",
+ "keep": "As your national rules require",
+ "search": "activity hobbies music social",
+ "how_to_use": [
+  "Write what the resident enjoys first.",
+  "Record offers that were refused too.",
+  "Use the last box to plan next month."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_this_resident_enjoys_and_wants",
+   "label": "What this resident enjoys, and wants to try",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "activity",
+     "label": "Activity",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "took_part_yes_a_little_watched",
+     "label": "Took part (yes, a little, watched, no)",
+     "required": false,
+     "width": 1.7
+    },
+    {
+     "key": "how_they_felt_in_their_words",
+     "label": "How they felt, in their words",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "blank_rows": 13,
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "what_to_change_next_month",
+   "label": "What to change next month",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Activities coordinator"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  "Traditional music, baking, sitting in the garden. Wants to try the choir.",
+  [
+   [
+    "4 Dec",
+    "Music with a visiting group",
+    "Yes",
+    "\"I knew every tune.\"",
+    "F.E."
+   ],
+   [
+    "11 Dec",
+    "Baking scones",
+    "Yes",
+    "\"Mine were the best.\"",
+    "F.E."
+   ],
+   [
+    "19 Dec",
+    "Bingo",
+    "No",
+    "Tired. Chose to rest",
+    "F.E."
+   ]
+  ],
+  "Ask the choir for a chair near the front, on her right side.",
+  [
+   [
+    "F. Example",
+    "(signed on paper)",
+    "31 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What was offered, whether the resident took part, and how they felt.",
+  "what_we_did": "Asked for the resident's words, not only a tick."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

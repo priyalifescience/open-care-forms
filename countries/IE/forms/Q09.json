@@ -1,0 +1,10 @@
+{
+ "reference": "Reg 29; HIQA guidance v3.1, p. 177",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Medicines are stored securely, given as prescribed, and disposed of safely when out of date. S.I. 415/2013, Regulation 29(4) to (6).",
+  "findings": "Medicines (Regulation 29): 3 of the 10 homes where it was checked fell short. The rule covers more than this form. In one, the record of a dose was not clear. In another, a medicine was given early.",
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Asked first for a clear prescription, because the rest depends on it."
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "order": 92,
+ "id": "Q07",
+ "title": "Residents' and families' feedback record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Complaints and feedback",
+ "purpose": "Praise, ideas and small worries, and what we did",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "Ongoing",
+ "keep": "As your national rules require",
+ "search": "compliment suggestion feedback thank you",
+ "how_to_use": [
+  "Write it when you hear it.",
+  "If it is a complaint, use form Q03.",
+  "Go back and tell the person what happened."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "from_resident_family_staff",
+     "label": "From (resident, family, staff)",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "what_they_said",
+     "label": "What they said",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "what_we_did",
+     "label": "What we did",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "told_them",
+     "label": "Told them",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "blank_rows": 11,
+   "row_height_mm": 17
+  },
+  {
+   "type": "note",
+   "text": "Do not name the person if they asked you not to. A complaint goes on form Q03 instead."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "Dec 2026"
+  ],
+  [
+   [
+    "4 Dec",
+    "Resident",
+    "\"The music was the best day of the year.\"",
+    "Group booked again for January",
+    "8 Dec"
+   ],
+   [
+    "9 Dec",
+    "Family",
+    "Hard to find parking on Sundays",
+    "Staff now park at the back",
+    "13 Dec"
+   ],
+   [
+    "15 Dec",
+    "Staff",
+    "Tea comes too early after lunch",
+    "Asked residents. Moved to 15:00",
+    "18 Dec"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "31 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "What was said, what was done, and whether the person was told.",
+  "what_we_did": "Added a column for telling the person, which is easy to forget."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "reference": "Reg 5(3), Schedule 3 para 1",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "A written plan, based on an assessment, no later than 48 hours after admission. S.I. 415/2013, Regulation 5(3).",
+  "findings": "Care plans fell short in 9 of the 30 homes where they were checked. Plans did not match the assessment, or were too general to guide staff.",
+  "must_hold": "The need, the assessment it came from, what the resident wants, the care to give, and who gives it.",
+  "what_we_did": "Put the assessment and its date beside each need, so a mismatch is easy to see."
+ },
+ "when": "Within 48 hours of admission",
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_and_time_of_admission",
+     "label": "Date and time of admission",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_and_time_plan_prepared_within",
+     "label": "Date and time plan prepared (within 48 hours)",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "review_due_within_4_months",
+     "label": "Review due (within 4 months)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "assessed_need",
+     "label": "Assessed need",
+     "required": true,
+     "width": 2.1
+    },
+    {
+     "key": "assessment_used_and_its_date",
+     "label": "Assessment used, and its date",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "what_the_resident_wants",
+     "label": "What the resident wants",
+     "required": false,
+     "width": 2.1
+    },
+    {
+     "key": "care_and_support_to_give",
+     "label": "Care and support to give",
+     "required": true,
+     "width": 3.2
+    },
+    {
+     "key": "who_and_when",
+     "label": "Who and when",
+     "required": false,
+     "width": 1.5
+    }
+   ],
+   "blank_rows": 7,
+   "row_height_mm": 15
+  },
+  {
+   "type": "ticks",
+   "key": "resident",
+   "label": "Resident",
+   "required": false,
+   "options": [
+    "Took part in this plan",
+    "Offered a copy",
+    "Agrees to share with family"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ]
+}

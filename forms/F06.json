@@ -1,0 +1,210 @@
+{
+ "order": 80,
+ "id": "F06",
+ "title": "Record of food provided",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Building, kitchen and visitors",
+ "purpose": "What was served, choices, and special diets",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every day",
+ "keep": "As your national rules require",
+ "search": "menu meals kitchen diet cook",
+ "how_to_use": [
+  "Write what was really served, not the planned menu.",
+  "Write both choices at each meal.",
+  "Tell the nurse if someone with a special diet eats little."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "cook_in_charge",
+     "label": "Cook in charge",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "meal",
+     "label": "Meal",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "food_and_drink_provided_with_choices",
+     "label": "Food and drink provided, with choices",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "special_or_modified_diets_prepared",
+     "label": "Special or modified diets prepared",
+     "required": true,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Breakfast",
+     "",
+     ""
+    ],
+    [
+     "Mid-morning",
+     "",
+     ""
+    ],
+    [
+     "Midday meal",
+     "",
+     ""
+    ],
+    [
+     "Afternoon",
+     "",
+     ""
+    ],
+    [
+     "Evening meal",
+     "",
+     ""
+    ],
+    [
+     "Supper",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "resident_with_a_special_diet",
+     "label": "Resident with a special diet",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "diet_prepared",
+     "label": "Diet prepared",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "ate_well_concerns",
+     "label": "Ate well? Concerns",
+     "required": false,
+     "width": 2.4
+    }
+   ],
+   "blank_rows": 7,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "19 Dec 2026",
+   "P. Example"
+  ],
+  [
+   [
+    "Porridge, eggs, brown bread, fruit",
+    "Soft: porridge, mashed banana"
+   ],
+   [
+    "Tea, brown bread, fruit",
+    "Yoghurt"
+   ],
+   [
+    "Fish pie or roast chicken, carrots, potato",
+    "Soft: fish pie, mashed carrots"
+   ],
+   [
+    "Tea, scones",
+    "Soft: custard"
+   ],
+   [
+    "Soup and bread, or omelette",
+    "Soft: soup, omelette"
+   ],
+   [
+    "Milk, toast",
+    "Warm milk"
+   ]
+  ],
+  [
+   [
+    "Room 12",
+    "Soft diet, as in the care plan",
+    "Yes, all of lunch"
+   ],
+   [
+    "Room 15",
+    "Diabetic diet, as in the care plan",
+    "Left half of dinner. Nurse told"
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "19 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The food provided, and special diets prepared for individual residents.",
+  "what_we_did": "Asked if people ate well, so the kitchen hears it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

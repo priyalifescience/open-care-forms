@@ -1,0 +1,125 @@
+{
+ "reference": "Reg 20",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The provider gives residents a guide with a summary of services, the terms of living there, how to see inspection reports, complaints, visits and independent advocacy. S.I. 415/2013, Regulation 20(2), as amended by S.I. 628/2022 and S.I. 98/2025.",
+  "findings": "Information for residents (Regulation 20): none of the 3 homes where it was checked fell short.",
+  "must_hold": "All the items listed in Regulation 20(2).",
+  "what_we_did": "Added the formats offered, so every resident can use the guide."
+ },
+ "layout": [
+  {
+   "type": "note",
+   "text": "Checklist for the residents' guide. The items below are required by Regulation 20(2)."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "version",
+     "label": "Version",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "the_guide_must_include",
+     "label": "The guide must include",
+     "required": false,
+     "width": 6
+    },
+    {
+     "key": "page",
+     "label": "Page",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Summary of services and facilities",
+     "",
+     ""
+    ],
+    [
+     "Terms and conditions of living in the centre",
+     "",
+     ""
+    ],
+    [
+     "How to see inspection reports on the centre",
+     "",
+     ""
+    ],
+    [
+     "Complaints procedure, including external bodies such as the Ombudsman",
+     "",
+     ""
+    ],
+    [
+     "Arrangements for visits",
+     "",
+     ""
+    ],
+    [
+     "Information on independent advocacy services",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "formats_offered_large_print_easy_read",
+   "label": "Formats offered (large print, easy read, other languages)",
+   "required": false,
+   "height_mm": 25
+  },
+  {
+   "type": "text",
+   "key": "how_residents_were_asked_about_the",
+   "label": "How residents were asked about the guide",
+   "required": false,
+   "height_mm": 25
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ]
+}

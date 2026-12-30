@@ -1,0 +1,333 @@
+{
+ "order": 95,
+ "id": "G01",
+ "title": "Statement of purpose",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "Check that all 17 required items are there",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Before registration; review at least yearly",
+ "keep": "As your national rules require",
+ "search": "statement purpose registration",
+ "how_to_use": [
+  "Write the statement in your own words first.",
+  "Then use this sheet to find gaps.",
+  "Check that it matches your certificate of registration."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "Use this sheet to write and check the statement of purpose. The 17 items below come from one national rule book. Add or remove items to match yours."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "version",
+     "label": "Version",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review_at_least_yearly",
+     "label": "Next review (at least yearly)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "item_required_by_schedule_1",
+     "label": "Item",
+     "required": false,
+     "width": 6
+    },
+    {
+     "key": "page",
+     "label": "Page",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "1. Information in the certificate of registration",
+     "",
+     ""
+    ],
+    [
+     "2(a). Aims and objectives",
+     "",
+     ""
+    ],
+    [
+     "2(b). Care needs the centre is intended to meet",
+     "",
+     ""
+    ],
+    [
+     "2(c). Facilities provided to meet those needs",
+     "",
+     ""
+    ],
+    [
+     "2(d). Services provided to meet those needs",
+     "",
+     ""
+    ],
+    [
+     "2(e). Admission criteria, including any emergency admissions",
+     "",
+     ""
+    ],
+    [
+     "3. Age range and sex of residents",
+     "",
+     ""
+    ],
+    [
+     "4. Rooms: size and main use (text or floor plan)",
+     "",
+     ""
+    ],
+    [
+     "5. Separate day care facilities, if any",
+     "",
+     ""
+    ],
+    [
+     "6. Total staff in whole time equivalents, with management and nursing",
+     "",
+     ""
+    ],
+    [
+     "7. Organisational structure",
+     "",
+     ""
+    ],
+    [
+     "8. Cover when the person in charge is absent or runs another centre",
+     "",
+     ""
+    ],
+    [
+     "9. Care plan review arrangements",
+     "",
+     ""
+    ],
+    [
+     "10. Specific therapeutic techniques and their supervision",
+     "",
+     ""
+    ],
+    [
+     "11. Privacy and dignity",
+     "",
+     ""
+    ],
+    [
+     "12. Social activities, hobbies and leisure",
+     "",
+     ""
+    ],
+    [
+     "13. Consultation with residents",
+     "",
+     ""
+    ],
+    [
+     "14. Religious services",
+     "",
+     ""
+    ],
+    [
+     "15. Contact between residents and their family",
+     "",
+     ""
+    ],
+    [
+     "16. Dealing with complaints",
+     "",
+     ""
+    ],
+    [
+     "17. Fire precautions and emergency procedures",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "6",
+   "1 Dec 2027"
+  ],
+  [
+   [
+    "1",
+    "Yes"
+   ],
+   [
+    "2",
+    "Yes"
+   ],
+   [
+    "2",
+    "Yes"
+   ],
+   [
+    "3",
+    "Yes"
+   ],
+   [
+    "3",
+    "Yes"
+   ],
+   [
+    "4",
+    "Yes"
+   ],
+   [
+    "4",
+    "Yes"
+   ],
+   [
+    "5",
+    "Yes"
+   ],
+   [
+    "Not offered",
+    "Yes"
+   ],
+   [
+    "6",
+    "Yes"
+   ],
+   [
+    "6",
+    "Yes"
+   ],
+   [
+    "7",
+    "Yes"
+   ],
+   [
+    "7",
+    "Yes"
+   ],
+   [
+    "8",
+    "Yes"
+   ],
+   [
+    "8",
+    "Yes"
+   ],
+   [
+    "9",
+    "Yes"
+   ],
+   [
+    "9",
+    "Yes"
+   ],
+   [
+    "9",
+    "Yes"
+   ],
+   [
+    "10",
+    "Yes"
+   ],
+   [
+    "10",
+    "Yes"
+   ],
+   [
+    "11",
+    "To check"
+   ]
+  ],
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "All the items your national rules list for this statement.",
+  "what_we_did": "Turned the list of required items into a checklist with page numbers."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

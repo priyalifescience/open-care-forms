@@ -1,0 +1,153 @@
+{
+ "order": 38,
+ "id": "R52",
+ "title": "Behaviour observation record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "What happened before, during and after",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Person who saw it",
+ "when": "Straight after each event",
+ "keep": "As your national rules require",
+ "search": "behaviour distress dementia trigger abc aggression",
+ "how_to_use": [
+  "Write what you saw. Do not write words like difficult or attention seeking.",
+  "Check for pain, infection, hunger, thirst and the toilet first.",
+  "Look at a week of records together to find the pattern."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date_time_place",
+     "label": "Date, time, place",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "just_before_who_was_there_noise_care",
+     "label": "Just before (who was there, noise, care)",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "what_the_person_did_and_said",
+     "label": "What the person did and said",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "what_staff_did_and_what_helped",
+     "label": "What staff did, and what helped",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "what_they_may_have_needed",
+     "label": "What they may have needed",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 9,
+   "row_height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "the_pattern_we_see_and_what_to_add_to_the_su",
+   "label": "The pattern we see, and what to add to the support plan (R30)",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Example (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   [
+    "6 Jan, 18:00, dining room",
+    "Loud television, six people talking",
+    "Stood up, shouted \"get out\", pushed his chair",
+    "C. Example walked with him to the quiet room. Tea",
+    "Quiet. Rest",
+    "CE"
+   ],
+   [
+    "8 Jan, 18:05, dining room",
+    "Same noise",
+    "Covered his ears, left the table",
+    "Ate in the quiet room",
+    "Quiet",
+    "DE"
+   ]
+  ],
+  "Noise at the evening meal. Offer him the quiet room before 18:00.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "9 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The time, place, what happened just before, what the person did, what staff did, and what helped.",
+  "what_we_did": "Asks what the person may have been trying to say. Behaviour is often pain, fear or need."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

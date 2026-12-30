@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 8, 11, 12, 17, 18, 34; HIQA guidance v3.1, p. 71, 100, 119, 123, 137, 143",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Residents may be consulted about, and take part in, how the centre is run. S.I. 415/2013, Regulation 9(3)(d). HIQA's guidance for inspectors, version 3.1, looks at what residents asked for and what changed.",
+  "findings": "Residents' rights (Regulation 9): 11 of the 32 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What residents said, and what the centre did.",
+  "what_we_did": "Added a table called You asked, so every meeting starts with answers."
+ }
+}

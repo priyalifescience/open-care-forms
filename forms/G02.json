@@ -1,0 +1,199 @@
+{
+ "order": 96,
+ "id": "G02",
+ "title": "Residents' guide",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "Check that the residents' guide has everything",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Keep current",
+ "keep": "As your national rules require",
+ "search": "guide booklet information residents",
+ "how_to_use": [
+  "Ask two residents to read it before you print it.",
+  "Give it before or on admission.",
+  "Check it when a service, a price or a name changes."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "Checklist for the residents' guide. Check the items against your national rules."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "version",
+     "label": "Version",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "the_guide_must_include",
+     "label": "The guide must include",
+     "required": false,
+     "width": 6
+    },
+    {
+     "key": "page",
+     "label": "Page",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Summary of services and facilities",
+     "",
+     ""
+    ],
+    [
+     "Terms and conditions of living in the centre",
+     "",
+     ""
+    ],
+    [
+     "How to see inspection reports on the centre",
+     "",
+     ""
+    ],
+    [
+     "Complaints procedure, including external bodies such as an ombudsman",
+     "",
+     ""
+    ],
+    [
+     "Arrangements for visits",
+     "",
+     ""
+    ],
+    [
+     "Information on independent advocacy services",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "formats_offered_large_print_easy_read",
+   "label": "Formats offered (large print, easy read, other languages)",
+   "required": false,
+   "height_mm": 25
+  },
+  {
+   "type": "text",
+   "key": "how_residents_were_asked_about_the",
+   "label": "How residents were asked about the guide",
+   "required": false,
+   "height_mm": 25
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "4",
+   "1 Dec 2026"
+  ],
+  [
+   [
+    "2",
+    "Yes"
+   ],
+   [
+    "4",
+    "Yes"
+   ],
+   [
+    "6",
+    "Yes"
+   ],
+   [
+    "7",
+    "Yes"
+   ],
+   [
+    "8",
+    "Yes"
+   ],
+   [
+    "9",
+    "Yes"
+   ]
+  ],
+  "Large print. Read aloud by staff. Polish version on request.",
+  "Shown at the residents' meeting on 10 November. They asked for bigger print and a map.",
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "1 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "All the items your national rules list for the residents' guide.",
+  "what_we_did": "Added the formats offered, so every resident can use the guide."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

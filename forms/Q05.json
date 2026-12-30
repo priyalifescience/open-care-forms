@@ -1,0 +1,192 @@
+{
+ "order": 103,
+ "id": "Q05",
+ "title": "Incident review and learning record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "Why it happened, and what staff learned",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Registered provider",
+ "when": "After each serious incident",
+ "keep": "As your national rules require",
+ "search": "serious incident review root cause learning",
+ "how_to_use": [
+  "Hold it soon after the event, with the people who were there.",
+  "Ask why several times.",
+  "Share what was learned with every shift."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "incident_record_no",
+     "label": "Incident record no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "incident_date",
+     "label": "Incident date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "review_date",
+     "label": "Review date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "people_at_the_review",
+     "label": "People at the review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_happened_step_by_step_no",
+   "label": "What happened, step by step (no names)",
+   "required": false,
+   "height_mm": 32
+  },
+  {
+   "type": "text",
+   "key": "why_it_happened_causes_and_conditions",
+   "label": "Why it happened: causes and conditions",
+   "required": false,
+   "height_mm": 32
+  },
+  {
+   "type": "text",
+   "key": "what_was_done_well",
+   "label": "What was done well",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "action_or_recommendation",
+     "label": "Action or recommendation",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": true,
+     "width": 1
+    }
+   ],
+   "blank_rows": 6,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_staff_learned_and_how_it",
+   "label": "What staff learned, and how it was shared",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge",
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "2026-19",
+   "16 Dec 2026",
+   "21 Dec 2026"
+  ],
+  [
+   "E. Example, A. Example, C. Example, night nurse by phone"
+  ],
+  "13:15 lunch ended. 13:25 the resident went alone to the bathroom. 13:30 found on the floor. 14:00 doctor. 14:20 ambulance.",
+  "The frame was moved to clean the floor and not put back. Slippers. All staff were in the dining room.",
+  "Staff kept the resident still and warm. The family was phoned at 14:10.",
+  [
+   [
+    "Frame goes back before staff leave a room",
+    "All staff",
+    "Now",
+    "Yes"
+   ],
+   [
+    "One person on the corridor at mealtimes",
+    "E. Example",
+    "21 Dec",
+    "Yes"
+   ],
+   [
+    "Shoes, not slippers, in the care plan",
+    "A. Example",
+    "18 Dec",
+    "Yes"
+   ]
+  ],
+  "A walking frame out of reach is a fall waiting to happen. Shared at three handovers and at the staff meeting.",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "21 Dec 2026"
+   ],
+   [
+    "R. Example",
+    "(signed on paper)",
+    "22 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "What happened, why, the actions, and how the learning was shared.",
+  "what_we_did": "Asked for causes in the system before any question about a person."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

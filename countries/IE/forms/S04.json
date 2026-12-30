@@ -1,0 +1,166 @@
+{
+ "reference": "Reg 16, Schedule 4 para 8(c)",
+ "keep": "7 years from making (Reg 21(5))",
+ "rulebook": {
+  "rule": "The centre keeps a record of staff training. S.I. 415/2013, Schedule 4, paragraph 8(c). The regulations name training on abuse, challenging behaviour, infection control and fire.",
+  "findings": "Training and staff development (Regulation 16): 12 of the 31 homes where it was checked fell short. The rule covers more than this form. Two of them had gaps in training. Most of the others were about supervision.",
+  "must_hold": "The training and the date it was done.",
+  "what_we_did": "Listed the subjects named in the regulations first. The centre sets how often each is repeated."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_staff_member",
+     "label": "Name of staff member",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "training",
+     "label": "Training",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "date_done",
+     "label": "Date done",
+     "required": true,
+     "width": 1.2
+    },
+    {
+     "key": "provider",
+     "label": "Provider",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "next_due",
+     "label": "Next due",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "Safeguarding: detecting, preventing and responding to abuse",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Responding to behaviour that is challenging",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection prevention and control",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire prevention, evacuation and emergency procedures",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints procedure and how to recognise a complaint",
+     "",
+     "",
+     ""
+    ],
+    [
+     "The Health Act 2007 and its regulations",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Moving and handling",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicines (nurses)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "note",
+   "text": "The regulations do not set refresher intervals. The centre sets them in its training policy."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Staff member",
+    "Person in charge"
+   ]
+  }
+ ]
+}

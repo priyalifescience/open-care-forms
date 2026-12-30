@@ -1,0 +1,306 @@
+{
+ "order": 122,
+ "id": "Q10",
+ "title": "Audit: infection control and cleanliness",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Audits",
+ "purpose": "Hand hygiene, cleaning and equipment",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Set by the audit calendar",
+ "keep": "As your national rules require",
+ "search": "audit infection hygiene cleaning check",
+ "how_to_use": [
+  "Choose the records or rooms yourself, at random.",
+  "Write what you saw, not what the policy says.",
+  "Give each action one person and one date."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done_by",
+     "label": "Done by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "sample_size",
+     "label": "Sample size",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "yes_no_n_a",
+     "label": "Yes / no / n.a.",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "found",
+     "label": "Found",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Hand hygiene seen at the right moments",
+     "",
+     ""
+    ],
+    [
+     "Hand gel, soap and towels available",
+     "",
+     ""
+    ],
+    [
+     "Protective equipment available and used correctly",
+     "",
+     ""
+    ],
+    [
+     "Rooms, bathrooms and equipment visibly clean",
+     "",
+     ""
+    ],
+    [
+     "Cleaning records complete",
+     "",
+     ""
+    ],
+    [
+     "Shared equipment cleaned between residents",
+     "",
+     ""
+    ],
+    [
+     "Sluice clean and tidy",
+     "",
+     ""
+    ],
+    [
+     "Clean and used linen kept apart",
+     "",
+     ""
+    ],
+    [
+     "Sharps and waste handled safely",
+     "",
+     ""
+    ],
+    [
+     "Infection status known and in the care plan",
+     "",
+     ""
+    ],
+    [
+     "Outbreak plan current; staff know it",
+     "",
+     ""
+    ],
+    [
+     "Antibiotic use logged and reviewed",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "action_needed",
+     "label": "Action needed",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last audit",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Auditor",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "14 Dec 2026",
+   "A. Example",
+   "Whole centre"
+  ],
+  [
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    "Masks low, more ordered"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "One hoist sling used for two residents"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ]
+  ],
+  [
+   [
+    "A sling for each resident who needs one",
+    "E. Example",
+    "18 Dec",
+    ""
+   ],
+   [
+    "Order masks",
+    "L. Example",
+    "15 Dec",
+    "Yes"
+   ]
+  ],
+  "September: sluice was not tidy. Now it is.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Chose things you can see on a walk, not in a folder."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

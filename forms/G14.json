@@ -1,0 +1,184 @@
+{
+ "order": 93,
+ "id": "G14",
+ "title": "Residents' meeting minutes",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Complaints and feedback",
+ "purpose": "What residents asked for, and what changed",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every meeting",
+ "keep": "As your national rules require",
+ "search": "residents meeting committee minutes",
+ "how_to_use": [
+  "Start with what was done since last time.",
+  "Visit residents who could not come, and ask them too.",
+  "Put the notes up in large print."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "place",
+     "label": "Place",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "led_by",
+     "label": "Led by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "number_of_residents",
+     "label": "Number of residents",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "support",
+   "label": "Support",
+   "required": false,
+   "options": [
+    "Advocate present",
+    "Large print or easy read used",
+    "Interpreter",
+    "Residents who could not come were asked"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "topic_food_activities_visits_rooms_laundry",
+     "label": "Topic (food, activities, visits, rooms, laundry, staff, safety)",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "what_residents_said",
+     "label": "What residents said",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "what_we_will_do",
+     "label": "What we will do",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "blank_rows": 8,
+   "row_height_mm": 15
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "you_asked_last_time",
+     "label": "You asked, last time",
+     "required": false,
+     "width": 3.5
+    },
+    {
+     "key": "what_we_did_or_why_we",
+     "label": "What we did, or why we could not",
+     "required": false,
+     "width": 4.5
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 11
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "10 Dec 2026",
+   "Day room",
+   "F. Example",
+   "11"
+  ],
+  [
+   "Large print or easy read used",
+   "Residents who could not come were asked"
+  ],
+  [
+   [
+    "Food",
+    "\"More fish. Less chicken.\"",
+    "Cook will add fish on Tuesdays"
+   ],
+   [
+    "Activities",
+    "Would like a choir",
+    "F. Example to ask the parish choir"
+   ],
+   [
+    "Laundry",
+    "Two cardigans lost",
+    "Name labels for all clothes by January"
+   ]
+  ],
+  [
+   [
+    "Tea later in the afternoon",
+    "Moved to 15:00"
+   ],
+   [
+    "A second television",
+    "Not yet. Waiting for a price"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "11 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What residents said, and what the centre did.",
+  "what_we_did": "Added a table called You asked, so every meeting starts with answers."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

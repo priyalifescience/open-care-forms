@@ -1,0 +1,232 @@
+{
+ "order": 12,
+ "id": "R53",
+ "title": "Food, drink and swallowing needs",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "speech and language therapist or dietitian"
+ ],
+ "group": "Daily care",
+ "purpose": "The safe and right food and drink for this person",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "On admission; the same day anything changes",
+ "keep": "As your national rules require",
+ "search": "diet texture swallowing choking allergy thickened food kitchen",
+ "how_to_use": [
+  "Copy the texture and thickness exactly from the specialist's letter.",
+  "Give the kitchen a copy, and write the time.",
+  "Take away the old sheet at once. An old sheet can cause choking."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "allergies_and_foods_that_must_never_be_given",
+   "label": "ALLERGIES and foods that must never be given",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "food_texture_as_the_specialist_wrote_it",
+     "label": "Food texture, as the specialist wrote it",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "drink_thickness_as_the_specialist_wrote_it",
+     "label": "Drink thickness, as the specialist wrote it",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "set_by_date_of_letter",
+     "label": "Set by, date of letter",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "look_at_it_again_on",
+     "label": "Look at it again on",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "help_at_meals",
+   "label": "Help at meals",
+   "required": false,
+   "options": [
+    "Eats alone",
+    "Food cut up",
+    "Reminders",
+    "One person helps",
+    "Special cup or cutlery",
+    "Glasses, hearing aid or dentures in"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "position_pace_and_other_safety_steps",
+   "label": "Position, pace and other safety steps",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "text",
+   "key": "signs_to_stop_at_once_coughing_wet_voice_sho",
+   "label": "Signs to stop at once: coughing, wet voice, short of breath. Then do",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "loves",
+     "label": "Loves",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "does_not_like",
+     "label": "Does not like",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "faith_culture_or_other_choice",
+     "label": "Faith, culture or other choice",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "extra_snacks_or_drinks",
+     "label": "Extra snacks or drinks",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "kitchen_told_name_time",
+     "label": "Kitchen told: name, time",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "old_sheets_removed_by",
+     "label": "Old sheets removed by",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  "None known.",
+  [
+   "Normal, soft bread",
+   "Normal"
+  ],
+  [
+   "No specialist needed. Nurse check, 2 Jan",
+   "2 April 2027"
+  ],
+  [
+   "Food cut up",
+   "Glasses, hearing aid or dentures in"
+  ],
+  "Upright in a chair. No hurry. Stays up for 30 minutes after.",
+  "Stop, call the nurse, follow the choking steps in your first aid training.",
+  [
+   "Brown bread, soup, tea",
+   "Yoghurt"
+  ],
+  [
+   "Fish on Friday",
+   "11:00 and 15:00"
+  ],
+  [
+   "Chef Example, 2 Jan, 12:00",
+   "C. Example"
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Allergies, texture, thickness, help and position, likes, and who set the plan.",
+  "what_we_did": "One page for the kitchen and one for the room, with the same words."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

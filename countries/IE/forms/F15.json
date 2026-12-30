@@ -1,0 +1,10 @@
+{
+ "reference": "Reg 27; HIQA guidance v3.1, p. 79, 165",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Infection control procedures that match the national standards are in place and followed. S.I. 415/2013, Regulation 27, as amended by S.I. 98/2025. HIQA's guidance for inspectors, version 3.1, looks at antibiotic use.",
+  "findings": "Infection control (Regulation 27): 11 of the 15 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The infection, the test, the antibiotic, and the review date.",
+  "what_we_did": "Used record numbers, not names, so the page can be discussed at a meeting."
+ }
+}

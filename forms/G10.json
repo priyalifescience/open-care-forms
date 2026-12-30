@@ -1,0 +1,158 @@
+{
+ "order": 90,
+ "id": "G10",
+ "title": "Displayed complaints procedure",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Complaints and feedback",
+ "purpose": "A clear notice: how to complain, and what happens next",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Registered provider",
+ "when": "Always on display, and on the website if there is one",
+ "keep": "As your national rules require",
+ "search": "complaint notice poster display",
+ "how_to_use": [
+  "Fill it in, and print it large.",
+  "Put it where residents and visitors stop, not in the office.",
+  "Check the names every three months."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "Fill in, print large and display in a prominent place. Put it on the website too, if there is one."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "1. Tell us"
+  },
+  {
+   "type": "text",
+   "key": "how_to_complain_in_person_by",
+   "label": "How to complain: in person, by phone, in writing, or through someone you trust",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complaints_officer",
+     "label": "Complaints officer",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "phone_or_email",
+     "label": "Phone or email",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "2. We look into it"
+  },
+  {
+   "type": "note",
+   "text": "We finish as soon as we can, and within the time limit in our complaints procedure. We reply in writing: if the complaint was upheld, why, what we will improve, and how to ask for a review. If we are late, we write to say why and when you will hear."
+  },
+  {
+   "type": "heading",
+   "text": "3. Ask for a review"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "review_officer",
+     "label": "Review officer",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "phone_or_email_2",
+     "label": "Phone or email",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "A review finishes within the time limit in our complaints procedure. You get the outcome in writing."
+  },
+  {
+   "type": "heading",
+   "text": "4. Help, and going outside the centre"
+  },
+  {
+   "type": "text",
+   "key": "independent_advocacy_service_with_contact_details",
+   "label": "Independent advocacy service, with contact details",
+   "required": true,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "external_body_with_contact_details",
+   "label": "External body (for example an ombudsman), with contact details",
+   "required": true,
+   "height_mm": 14
+  },
+  {
+   "type": "note",
+   "text": "Making a complaint will not affect your care in any way."
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)"
+  ],
+  "Tell any staff member. Or write to us, phone us, or ask someone you trust to do it.",
+  [
+   "E. Example",
+   "On file"
+  ],
+  [
+   "R. Example",
+   "On file"
+  ],
+  "Name and phone number of the independent advocacy service. Leaflets at the front desk.",
+  "The national ombudsman (contact details here). You can go there if you are not happy with our answer."
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The complaints officer, the review officer, the time limits, advocacy, and outside bodies.",
+  "what_we_did": "Wrote it in four short steps that a resident can follow."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

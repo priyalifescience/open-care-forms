@@ -1,0 +1,175 @@
+{
+ "order": 59,
+ "id": "R09",
+ "title": "Refusal of treatment record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Rights and choices",
+ "purpose": "What was refused, why, and how the person was supported",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every occasion",
+ "keep": "As your national rules require",
+ "search": "refuse consent decline treatment",
+ "how_to_use": [
+  "Ask why, and listen. Do not push.",
+  "Explain benefits, risks and other choices.",
+  "Offer again later, and tell the doctor."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "prescriber_or_clinician",
+     "label": "Prescriber or clinician",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type",
+   "label": "Type",
+   "required": true,
+   "options": [
+    "Refused on this occasion",
+    "Decision not to receive this treatment"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "treatment_refused",
+   "label": "Treatment refused",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "reason_given_in_the_resident_s",
+   "label": "Reason given, in the resident's own words",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "information_given_about_benefits_risks_and",
+   "label": "Information given about benefits, risks and choices",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "text",
+   "key": "how_the_resident_was_supported_to",
+   "label": "How the resident was supported to decide",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "who_was_told_and_next_steps",
+   "label": "Who was told, and next steps",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "19 Dec 2026",
+   "11:30",
+   "Physiotherapist"
+  ],
+  [
+   "Refused on this occasion"
+  ],
+  "Walking exercises after the fall.",
+  "\"Not today, love. I am sore and I am tired.\"",
+  "Told that gentle exercise helps the hip, and that waiting a day is safe.",
+  "Asked again after lunch, with her hearing aid in. She chose to wait.",
+  "Nurse and Tom told. Physiotherapist will come back on 21 December.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "19 Dec 2026"
+   ],
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "19 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The treatment refused, and the date.",
+  "what_we_did": "Added the reason in the resident's own words, and the information they were given."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

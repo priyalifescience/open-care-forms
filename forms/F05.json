@@ -1,0 +1,259 @@
+{
+ "order": 101,
+ "id": "F05",
+ "title": "Risk register",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Running the centre",
+ "purpose": "The centre's risks, controls and actions",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Registered provider",
+ "when": "Keep current",
+ "keep": "As your national rules require",
+ "search": "risk register hazard",
+ "how_to_use": [
+  "Start with the six, then walk the building and add your own.",
+  "Give each action one owner and one date.",
+  "Look at it every month, and after each serious incident."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "updated",
+     "label": "Updated",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "risk",
+     "label": "Risk",
+     "required": false,
+     "width": 2.1
+    },
+    {
+     "key": "controls_in_place",
+     "label": "Controls in place",
+     "required": true,
+     "width": 3.2
+    },
+    {
+     "key": "rating",
+     "label": "Rating",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "more_action_needed",
+     "label": "More action needed",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "owner_and_date",
+     "label": "Owner and date",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "rows": [
+    [
+     "Abuse",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Unexplained absence of a resident",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Accidental injury: residents, visitors, staff",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Aggression and violence",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Self-harm",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infectious diseases",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 15
+  },
+  {
+   "type": "note",
+   "text": "The first six risks are common to most care homes. Add the other hazards found in your own centre."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "7 Dec 2026",
+   "4 Jan 2027"
+  ],
+  [
+   [
+    "Vetting, training, contact log",
+    "Medium",
+    "Lockable drawers in all rooms",
+    "E.E., 31 Jan"
+   ],
+   [
+    "Door alarm, photographs, search plan",
+    "Medium",
+    "Practise a search",
+    "E.E., 20 Jan"
+   ],
+   [
+    "Handrails, floor checks, hoist service",
+    "High",
+    "New bathroom mats",
+    "R.E., 18 Dec"
+   ],
+   [
+    "Support plans, training",
+    "Medium",
+    "Course for 1 nurse",
+    "E.E., 20 Jan"
+   ],
+   [
+    "Assessment, doctor, safe rooms",
+    "Low",
+    "None now",
+    "E.E."
+   ],
+   [
+    "Vaccines, hand hygiene, plan F12",
+    "Medium",
+    "More masks",
+    "L.E., 11 Jan"
+   ]
+  ],
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "The six named risks, and the controls for each.",
+  "what_we_did": "Printed the six named risks first. Your own risks go below."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "order": 108,
+ "id": "D02",
+ "title": "Data rights request record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "When someone asks to see, correct or erase their data",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 12 and 15 to 22",
+ "completed_by": "Data protection contact",
+ "when": "On the day a request arrives; answer within one month",
+ "keep": "As your national rules require",
+ "search": "gdpr subject access request sar copy erase correct rights",
+ "how_to_use": [
+  "A request does not need a form or the word GDPR. Speaking is enough.",
+  "Check who is asking, and their right to act for the resident.",
+  "Remove other people's private details before you give a copy."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "request_no",
+     "label": "Request no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_received",
+     "label": "Date received",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "answer_due_one_month",
+     "label": "Answer due (one month)",
+     "required": true,
+     "width": 1.2
+    },
+    {
+     "key": "new_date_if_extended",
+     "label": "New date, if extended",
+     "required": false,
+     "width": 1.2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "who_is_asking",
+     "label": "Who is asking",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "resident_or_person_the_data_is_about",
+     "label": "Resident or person the data is about",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "what_they_ask_for",
+   "label": "What they ask for",
+   "required": false,
+   "options": [
+    "See or get a copy",
+    "Correct",
+    "Erase",
+    "Limit use",
+    "Move to another provider",
+    "Object"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "the_request_in_their_words",
+   "label": "The request, in their words",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "ticks",
+   "key": "identity_and_right_to_ask",
+   "label": "Identity and right to ask",
+   "required": false,
+   "options": [
+    "Identity checked",
+    "Acts for the resident, proof seen",
+    "More proof asked for"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_we_searched_and_what_we_removed_about_o",
+   "label": "What we searched, and what we removed about other people",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "what_we_decided_and_the_reason_if_we_refused",
+   "label": "What we decided, and the reason if we refused any part",
+   "required": true,
+   "height_mm": 18
+  },
+  {
+   "type": "ticks",
+   "key": "told_the_person",
+   "label": "Told the person",
+   "required": false,
+   "options": [
+    "Answer sent",
+    "How to complain to the authority",
+    "Right to go to court",
+    "Reason for any delay"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_answered",
+     "label": "Date answered",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "how_it_was_sent_safely",
+     "label": "How it was sent safely",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data protection contact"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "DR-01",
+   "4 Jan 2027",
+   "4 Feb 2027",
+   ""
+  ],
+  [
+   "Ann Example, daughter",
+   "Nora Example (invented)"
+  ],
+  [
+   "See or get a copy"
+  ],
+  "\"I would like to see Mum's care notes since October.\"",
+  [
+   "Identity checked",
+   "Acts for the resident, proof seen"
+  ],
+  "Care file and daily notes. Names of two other residents covered.",
+  "Full copy given. Nothing refused.",
+  [
+   "Answer sent",
+   "How to complain to the authority"
+  ],
+  [
+   "20 Jan 2027",
+   "By hand, signed for"
+  ],
+  [
+   [
+    "Q. Example",
+    "(signed on paper)",
+    "20 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "The centre answers without undue delay and within one month of the request (Article 12(3)). A complex case may take two more months if the person is told why within the first month. It is normally free.",
+  "findings": null,
+  "must_hold": "Who asked, what for, how we checked who they are, the date due, what we gave, and any refusal with its reason.",
+  "what_we_did": "Put the date due at the top, because the one-month limit is easy to miss."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

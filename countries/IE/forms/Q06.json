@@ -1,0 +1,424 @@
+{
+ "reference": "Reg 23(1)(d)",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Management systems make sure that the service is safe and effectively monitored. S.I. 415/2013, Regulation 23(1)(d), as amended by S.I. 98/2025. The calendar is our suggestion.",
+  "findings": "Governance and management (Regulation 23): 27 of the 36 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Each audit, the month planned, and whether it was done.",
+  "what_we_did": "Left the timing to the centre, because the regulations set no interval."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "year",
+     "label": "Year",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Plan each month with P. Change it to D when done. The centre decides how often; the regulations set no interval."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "audit",
+     "label": "Audit",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "jan",
+     "label": "Jan",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "feb",
+     "label": "Feb",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "mar",
+     "label": "Mar",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "apr",
+     "label": "Apr",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "may",
+     "label": "May",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "jun",
+     "label": "Jun",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "jul",
+     "label": "Jul",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "aug",
+     "label": "Aug",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "sep",
+     "label": "Sep",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "oct",
+     "label": "Oct",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "nov",
+     "label": "Nov",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "dec",
+     "label": "Dec",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "rows": [
+    [
+     "Care plans and records",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicines",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection control",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Cleanliness",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Falls",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Incidents",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Pressure ulcers",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Nutrition and weight",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Restrictive practice",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire safety",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Risk and premises",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff files",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Training",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Call-bell times",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "main_findings_this_year_for_the",
+   "label": "Main findings this year, for the annual review",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ]
+}

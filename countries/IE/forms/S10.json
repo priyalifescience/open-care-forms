@@ -1,0 +1,182 @@
+{
+ "reference": "Reg 16; HIQA guidance v3.1, p. 24, 31",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Staff have access to appropriate training, are supervised, and are told about the Act and the regulations. S.I. 415/2013, Regulation 16(1).",
+  "findings": "Training and staff development (Regulation 16): 12 of the 31 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "What was shown, the date, and both sets of initials.",
+  "what_we_did": "Put meeting the residents first, before the paperwork."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "buddy_or_mentor",
+     "label": "Buddy or mentor",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "shown_and_understood",
+     "label": "Shown and understood",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "initials_staff",
+     "label": "Initials, staff",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "initials_trainer",
+     "label": "Initials, trainer",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Met the residents, and learned how each likes to be cared for",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire exits, alarm, and evacuation aids",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Residents' evacuation plans",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Safeguarding: signs, and who to tell",
+     "",
+     "",
+     ""
+    ],
+    [
+     "How to raise a concern",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Hand hygiene and protective equipment",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Moving and handling equipment",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Recording care, and keeping records private",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints: how to recognise one and what to do",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Residents' rights, dignity, consent and choice",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Policies: where they are kept",
+     "",
+     "",
+     ""
+    ],
+    [
+     "The Act, regulations and standards",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Call bells and handover",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "shadow_shifts_done_and_what_the",
+   "label": "Shadow shifts done, and what the new person still needs",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Staff member",
+    "Person in charge"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "reference": "Reg 26(2)",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The provider has a plan for major incidents that could cause death or injury, serious disruption or damage. S.I. 415/2013, Regulation 26(2).",
+  "findings": "Risk management (Regulation 26): 1 of the 10 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The incident, the first actions, who leads, and who to call.",
+  "what_we_did": "Kept it to first actions, so it can be read in a hurry."
+ },
+ "layout": [
+  {
+   "type": "note",
+   "text": "A template to start from. The plan must fit your own building, staffing and residents."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "major_incident",
+     "label": "Major incident",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "first_actions",
+     "label": "First actions",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who_leads",
+     "label": "Who leads",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "who_to_call",
+     "label": "Who to call",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "rows": [
+    [
+     "Fire",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Loss of power",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Loss of heating",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Loss of water",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Flood or storm",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Outbreak of infection",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Missing resident",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Not enough staff",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Loss of records or computer system",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "place_of_safety_if_we_must",
+     "label": "Place of safety if we must leave",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "transport",
+     "label": "Transport",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "residents_who_need_most_help_to",
+   "label": "Residents who need most help to leave (see their evacuation plans, R24)",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "text",
+   "key": "what_to_bring_medicines_records_contact",
+   "label": "What to bring: medicines, records, contact lists",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "note",
+   "text": "Some of these events must be notified to HIQA within 2 working days. Check NF02, NF05 and NF09."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "last_tested",
+     "label": "Last tested",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_we_learned",
+     "label": "What we learned",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "7 Dec 2026",
+   "7 June 2027"
+  ],
+  [
+   [
+    "Raise the alarm, call 999 or 112, start moving people",
+    "Nurse in charge",
+    "Fire service"
+   ],
+   [
+    "Torches, check oxygen and air mattresses",
+    "Nurse in charge",
+    "ESB Networks"
+   ],
+   [
+    "Blankets, warm drinks, one warm room",
+    "Nurse in charge",
+    "Heating company"
+   ],
+   [
+    "Bottled water for drinking and washing",
+    "Cook",
+    "Uisce Éireann"
+   ],
+   [
+    "Move from ground floor, stay off roads",
+    "Person in charge",
+    "Council"
+   ],
+   [
+    "Separate, tell public health, start plan F12",
+    "Person in charge",
+    "Public health"
+   ],
+   [
+    "Search, call the Garda, tell the family",
+    "Nurse in charge",
+    "Garda"
+   ],
+   [
+    "Phone list, agency, provider",
+    "Person in charge",
+    "Provider"
+   ],
+   [
+    "Use printed charts and resident summaries",
+    "Nurse in charge",
+    "IT company"
+   ]
+  ],
+  [
+   "Example Parish Hall",
+   "Example Bus Company"
+  ],
+  "Rooms 2, 10 and 14 need a hoist. Room 5 uses oxygen.",
+  "Medicine trolley, printed summaries (R37), contact list (F08), glasses and hearing aids.",
+  [
+   "15 Oct 2026, power loss",
+   "Torches needed new batteries. Now checked every month."
+  ],
+  [
+   [
+    "R. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ]
+}

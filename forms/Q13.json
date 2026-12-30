@@ -1,0 +1,298 @@
+{
+ "order": 94,
+ "id": "Q13",
+ "title": "Resident, family and staff survey",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Complaints and feedback",
+ "purpose": "Questions for residents, families and staff",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Set by the centre",
+ "keep": "As your national rules require",
+ "search": "survey questionnaire satisfaction",
+ "how_to_use": [
+  "Say clearly that no name is needed.",
+  "Offer someone independent to help fill it in.",
+  "Share the results, and what will change."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "You do not have to give your name. Your answers will not affect care. Ask for large print, or for someone independent to help."
+  },
+  {
+   "type": "ticks",
+   "key": "i_am",
+   "label": "I am",
+   "required": false,
+   "options": [
+    "A resident",
+    "Family or friend",
+    "Staff"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "question",
+     "label": "Question",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "always",
+     "label": "Always",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "mostly",
+     "label": "Mostly",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "rarely",
+     "label": "Rarely",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "never",
+     "label": "Never",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "rows": [
+    [
+     "I feel safe here",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff treat me with respect",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I choose how I spend my day",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I get help when I need it",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I like the food, and have a choice",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "My room is clean and feels like mine",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I have things to do that I enjoy",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I can see visitors in private",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "My belongings are safe",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I know how to complain, and would feel able to",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "I am asked what I think, and things change",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_is_best_about_living_visiting",
+   "label": "What is best about living, visiting or working here?",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "what_one_thing_should_we_change",
+   "label": "What one thing should we change?",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_only_if_you_wish",
+     "label": "Name, only if you wish",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  }
+ ],
+ "example": [
+  [
+   "A resident"
+  ],
+  [
+   [
+    "X",
+    "",
+    "",
+    ""
+   ],
+   [
+    "X",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "X",
+    "",
+    ""
+   ],
+   [
+    "",
+    "X",
+    "",
+    ""
+   ],
+   [
+    "",
+    "X",
+    "",
+    ""
+   ],
+   [
+    "X",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "X",
+    "",
+    ""
+   ],
+   [
+    "X",
+    "",
+    "",
+    ""
+   ],
+   [
+    "X",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "X",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "X",
+    ""
+   ]
+  ],
+  "The music, and the morning staff.",
+  "Tell us what happens after the residents' meeting.",
+  [
+   "",
+   "7 Dec 2026"
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "Honest answers, with no need to give a name.",
+  "what_we_did": "Used the same short questions for everyone, so answers can be compared."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

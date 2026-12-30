@@ -1,0 +1,176 @@
+{
+ "reference": "Regs 23, 27; HIQA guidance v3.1, p. 48, 161, 165",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "Infection control procedures are in place, and national guidance on outbreaks is followed. S.I. 415/2013, Regulation 27, as amended by S.I. 98/2025. HIQA's guidance for inspectors, version 3.1, asks for an outbreak plan made for the centre.",
+  "findings": "Infection control (Regulation 27): 11 of the 15 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Who leads, how an outbreak is found, isolation, staffing, supplies, cleaning, visits and communication.",
+  "what_we_did": "Gave visits and company a box of their own, because isolation also does harm."
+ },
+ "layout": [
+  {
+   "type": "note",
+   "text": "A template. It must be made specific to your centre, with infection control and public health advice."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "deputy",
+     "label": "Deputy",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "rows": [
+    [
+     "Outbreak lead",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection control link practitioner",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Doctor",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Public health",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Cleaning lead",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Family contact lead",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "how_we_spot_an_outbreak_early",
+   "label": "How we spot an outbreak early, and who we tell first",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "isolation_grouping_and_room_plan",
+   "label": "Isolation, grouping and room plan",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "staffing_plan_if_many_staff_are",
+   "label": "Staffing plan if many staff are sick",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "stocks_protective_equipment_tests_cleaning_supplies",
+   "label": "Stocks: protective equipment, tests, cleaning supplies",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "text",
+   "key": "cleaning_laundry_and_waste_during_an",
+   "label": "Cleaning, laundry and waste during an outbreak",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "visits_nominated_support_persons_and_keeping",
+   "label": "Visits, nominated support persons, and keeping residents company",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "how_we_tell_residents_families_and",
+   "label": "How we tell residents, families and staff",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "note",
+   "text": "Notify HIQA on NF02 within 2 working days, and tell the Department of Public Health promptly."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Registered provider"
+   ]
+  }
+ ]
+}

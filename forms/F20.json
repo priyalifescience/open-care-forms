@@ -1,0 +1,257 @@
+{
+ "order": 26,
+ "id": "F20",
+ "title": "Clothing and belongings record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Moving in and moving out",
+ "purpose": "So that nothing is lost, and lost things are found",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "On admission; when something is added, lost or found",
+ "keep": "As your national rules require",
+ "search": "clothes laundry lost property labels belongings glasses dentures",
+ "how_to_use": [
+  "Go through it with the resident or family.",
+  "Mark items in a discreet way, with permission.",
+  "Search at once for lost glasses, hearing aids or dentures. Do not wait for the laundry."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "must_not_be_lost",
+     "label": "Must not be lost",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "has_it",
+     "label": "Has it?",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "description",
+     "label": "Description",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "marked",
+     "label": "Marked",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Glasses",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Hearing aid, left and right",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Dentures",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Walking aid",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 9
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "clothes_and_other_items",
+     "label": "Clothes and other items",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "how_many",
+     "label": "How many",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "marked_2",
+     "label": "Marked",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "added_or_removed_on",
+     "label": "Added or removed on",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "blank_rows": 11,
+   "row_height_mm": 9
+  },
+  {
+   "type": "table",
+   "key": "table_3",
+   "columns": [
+    {
+     "key": "lost_date_item",
+     "label": "Lost: date, item",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "searched_where_by",
+     "label": "Searched where, by",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "found_or_replaced_by",
+     "label": "Found, or replaced by",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 10
+  },
+  {
+   "type": "note",
+   "text": "Money and valuables go on form R15."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Member of staff",
+    "Resident or family"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   [
+    "Yes",
+    "Brown frame",
+    "Yes"
+   ],
+   [
+    "Yes",
+    "Left ear only",
+    "Yes"
+   ],
+   [
+    "Yes",
+    "Upper",
+    "Yes"
+   ],
+   [
+    "Yes",
+    "Frame with red tape",
+    "Yes"
+   ]
+  ],
+  [
+   [
+    "Cardigans",
+    "3",
+    "Yes",
+    ""
+   ],
+   [
+    "Shoes, pairs",
+    "2",
+    "Yes",
+    ""
+   ]
+  ],
+  [
+   [
+    "7 Jan, blue cardigan",
+    "Laundry, C. Example",
+    "Found in room 6"
+   ]
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ],
+   [
+    "Ann Example",
+    "(signed on paper)",
+    "2 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each item, whether it is marked, and what was lost and found.",
+  "what_we_did": "Puts glasses, hearing aids and dentures first, because losing them harms health."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

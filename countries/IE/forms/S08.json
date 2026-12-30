@@ -1,0 +1,202 @@
+{
+ "reference": "Reg 15; HIQA guidance v3.1, p. 24",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The number and skills of staff suit the residents' assessed needs and the size and layout of the centre. S.I. 415/2013, Regulation 15(1).",
+  "findings": "Staffing (Regulation 15): 3 of the 31 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "How much help residents need, the staff planned, the staff who worked, and the decision.",
+  "what_we_did": "Asked for signs from the floor, not only a score."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "scale_used_if_any",
+     "label": "Scale used, if any",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "residents",
+     "label": "Residents",
+     "required": false,
+     "width": 0.8
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "dependency",
+     "label": "Dependency",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "number_of_residents",
+     "label": "Number of residents",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "main_needs",
+     "label": "Main needs",
+     "required": false,
+     "width": 4
+    }
+   ],
+   "rows": [
+    [
+     "Low",
+     "",
+     ""
+    ],
+    [
+     "Medium",
+     "",
+     ""
+    ],
+    [
+     "High",
+     "",
+     ""
+    ],
+    [
+     "Maximum",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "shift",
+     "label": "Shift",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "nurses_planned",
+     "label": "Nurses planned",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "assistants_planned",
+     "label": "Assistants planned",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "nurses_worked",
+     "label": "Nurses worked",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "assistants_worked",
+     "label": "Assistants worked",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "gap_and_how_it_was_filled",
+     "label": "Gap, and how it was filled",
+     "required": false,
+     "width": 2.6
+    }
+   ],
+   "rows": [
+    [
+     "Morning",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Afternoon",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Evening",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Night",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "text",
+   "key": "signs_that_staffing_is_or_is",
+   "label": "Signs that staffing is or is not enough (call bells, falls, complaints, rushed care)",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "decision_and_reasons",
+   "label": "Decision and reasons",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "note",
+   "text": "Give each shift at least one registered nurse, unless Regulation 15(3) applies."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ]
+}

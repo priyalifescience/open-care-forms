@@ -1,0 +1,205 @@
+{
+ "order": 72,
+ "id": "S14",
+ "title": "Skill check at work",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Staff",
+ "purpose": "Seeing a skill done well, not only taught",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "After training; again as your policy says",
+ "keep": "As your national rules require",
+ "search": "competency observation assessment skill practice staff",
+ "how_to_use": [
+  "Write the steps from your own policy before you start.",
+  "Ask the resident's permission to be watched.",
+  "Give the good points first, then one or two things to work on."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "skill",
+     "label": "Skill",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "policy_used_version",
+     "label": "Policy used, version",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "training_done_on",
+     "label": "Training done on",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "step_from_your_policy",
+     "label": "Step (from your policy)",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "first_time_date_seen",
+     "label": "First time: date, seen?",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "second_time_date_seen",
+     "label": "Second time: date, seen?",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "notes",
+     "label": "Notes",
+     "required": false,
+     "width": 1.8
+    }
+   ],
+   "blank_rows": 10,
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "questions_asked_and_the_answers",
+   "label": "Questions asked, and the answers",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "ticks",
+   "key": "result",
+   "label": "Result",
+   "required": false,
+   "options": [
+    "May do it alone",
+    "May do it with someone",
+    "Needs more training"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "check_again_on",
+     "label": "Check again on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_to_work_on",
+     "label": "What to work on",
+     "required": false,
+     "width": 3
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Member of staff",
+    "Assessor"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "C. Example (invented)",
+   "Healthcare assistant",
+   "Moving a person with a hoist"
+  ],
+  [
+   "Moving policy, version 2",
+   "5 Jan 2027"
+  ],
+  [
+   [
+    "Checks the sling size and the load",
+    "8 Jan, yes",
+    "12 Jan, yes",
+    ""
+   ],
+   [
+    "Explains and asks permission",
+    "8 Jan, yes",
+    "12 Jan, yes",
+    "Kind and clear"
+   ],
+   [
+    "Two staff, brakes as the policy says",
+    "8 Jan, no",
+    "12 Jan, yes",
+    "Reminded once"
+   ]
+  ],
+  "What if the battery stops? Answer: emergency lowering, correct.",
+  [
+   "May do it alone"
+  ],
+  [
+   "Jan 2028",
+   "Slow down near doors"
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "12 Jan 2027"
+   ],
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "12 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The skill, what good looks like, what was seen, and whether the person may do it alone.",
+  "what_we_did": "Works for any skill: the assessor writes the steps from the centre's own policy."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

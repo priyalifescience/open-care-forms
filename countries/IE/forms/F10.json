@@ -1,0 +1,10 @@
+{
+ "reference": "Regs 17, 27; HIQA guidance v3.1, p. 137",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The building is clean, and infection control procedures are followed. S.I. 415/2013, Regulations 17 and 27, and Schedule 6, Part 1.",
+  "findings": "Infection control (Regulation 27): 11 of the 15 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Each task, each day, and who did it.",
+  "what_we_did": "Added a box for what was not done, because an honest gap is useful."
+ }
+}

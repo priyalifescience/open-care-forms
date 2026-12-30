@@ -1,0 +1,110 @@
+{
+ "reference": "Reg 21, Schedule 4 para 4",
+ "keep": "No period set in these regulations",
+ "search": "fees money bill invoice fair deal",
+ "rulebook": {
+  "rule": "The centre keeps a record of its charges, any extra amounts, and what each resident has paid. S.I. 415/2013, Schedule 4, paragraph 4.",
+  "findings": "Records (Regulation 21): 4 of the 12 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The agreed charge, each extra service, the amount, and the amount paid.",
+  "what_we_did": "One line for each charge, so a resident or family can check it."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "agreed_charge",
+     "label": "Agreed charge",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "period_covered",
+     "label": "Period covered",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "nursing_homes_support_scheme",
+     "label": "Nursing Homes Support Scheme?",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "charge_or_extra_service",
+     "label": "Charge or extra service",
+     "required": true,
+     "width": 4
+    },
+    {
+     "key": "amount_eur",
+     "label": "Amount EUR",
+     "required": true,
+     "width": 1.3
+    },
+    {
+     "key": "paid_eur",
+     "label": "Paid EUR",
+     "required": true,
+     "width": 1.3
+    },
+    {
+     "key": "paid_by",
+     "label": "Paid by",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 16,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "reference": "Schedule 3 para 4(k)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "A record of any pressure ulcer and of the treatment given. S.I. 415/2013, Schedule 3, paragraph 4(k). Category 2 or higher is also reported to HIQA each quarter, on form NF39E.",
+  "findings": "Notifications fell short in 4 of the 14 homes where they were checked. Reports of pressure ulcers were among those late or not sent.",
+  "must_hold": "When and where it was found, the condition of the wound, the treatment, and the plan to prevent another.",
+  "what_we_did": "Added where it began, and a reminder about the quarterly report."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_found",
+     "label": "Date found",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "where_on_the_body",
+     "label": "Where on the body",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "category",
+     "label": "Category",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "where_it_began",
+   "label": "Where it began",
+   "required": false,
+   "options": [
+    "In this centre",
+    "Before admission",
+    "In hospital"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "size_mm",
+     "label": "Size (mm)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "condition_of_the_wound",
+     "label": "Condition of the wound",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "treatment_given",
+     "label": "Treatment given",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "nurse",
+     "label": "Nurse",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 10,
+   "row_height_mm": 12
+  },
+  {
+   "type": "text",
+   "key": "prevention_plan_position_equipment_skin_care",
+   "label": "Prevention plan (position, equipment, skin care, food and fluids)",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "note",
+   "text": "Report category 2 or higher each quarter on HIQA form NF39E."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ]
+}

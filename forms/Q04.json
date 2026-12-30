@@ -1,0 +1,222 @@
+{
+ "order": 91,
+ "id": "Q04",
+ "title": "Complaint reply letters (decision, delay, review)",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Complaints and feedback",
+ "purpose": "Decision, delay and review letters",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Complaints and review officers",
+ "when": "Within the time limits in the complaints procedure",
+ "keep": "As your national rules require",
+ "search": "complaint letter reply response",
+ "how_to_use": [
+  "Use the person's own words for the problem.",
+  "Say sorry if something went wrong.",
+  "Send it within the time limit, and keep a copy with Q03."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "Three letters. Fill in the one you need. Use plain words and the format the person prefers."
+  },
+  {
+   "type": "heading",
+   "text": "A. Decision letter (within the time limit in the complaints procedure)"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "to",
+     "label": "To",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "complaint_no",
+     "label": "Complaint no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "your_complaint_was",
+   "label": "Your complaint was",
+   "required": true,
+   "options": [
+    "Upheld",
+    "Partly upheld",
+    "Not upheld"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "reasons_for_this_decision",
+   "label": "Reasons for this decision",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_we_will_improve",
+   "label": "What we will improve",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "how_to_ask_for_a_review",
+   "label": "How to ask for a review, and the review officer's name",
+   "required": true,
+   "height_mm": 12
+  },
+  {
+   "type": "heading",
+   "text": "B. Delay letter"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "to_2",
+     "label": "To",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "complaint_no_2",
+     "label": "Complaint no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "new_date_for_our_reply",
+     "label": "New date for our reply",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "why_we_are_late",
+   "label": "Why we are late",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "heading",
+   "text": "C. Review letter (within the time limit in the complaints procedure)"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "to_3",
+     "label": "To",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "complaint_no_3",
+     "label": "Complaint no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_2",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "outcome_of_the_review",
+   "label": "Outcome of the review",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "where_to_go_next_including_the",
+   "label": "Where to go next, including an ombudsman and advocacy",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Complaints or review officer"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Tom Example (invented)",
+   "2026-07",
+   "11 Dec 2026"
+  ],
+  [
+   "Upheld"
+  ],
+  "Your mother's hearing aid was missing for three days and we did not tell you. We are sorry. It was in the laundry.",
+  "We check hearing aids each morning, and we phone the family the same day if one is lost.",
+  "Write to or phone R. Example, review officer. We finish a review within 20 days, as our procedure says.",
+  [
+   "",
+   "",
+   ""
+  ],
+  "",
+  [
+   "",
+   "",
+   ""
+  ],
+  "",
+  "",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "11 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The decision, the reasons, the improvements, and the review process.",
+  "what_we_did": "Put all three letters on one page, so the time limits stay together."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

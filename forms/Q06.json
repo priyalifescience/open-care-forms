@@ -1,0 +1,556 @@
+{
+ "order": 119,
+ "id": "Q06",
+ "title": "Audit calendar",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Audits",
+ "purpose": "Which audit is due in which month",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Registered provider",
+ "when": "Set by the centre",
+ "keep": "As your national rules require",
+ "search": "audit plan calendar year",
+ "how_to_use": [
+  "Spread the audits over the year.",
+  "Change P to D only when the actions are written too.",
+  "Use the results in the yearly review."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "year",
+     "label": "Year",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Plan each month with P. Change it to D when done. The centre decides how often, unless its national rules set an interval."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "audit",
+     "label": "Audit",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "jan",
+     "label": "Jan",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "feb",
+     "label": "Feb",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "mar",
+     "label": "Mar",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "apr",
+     "label": "Apr",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "may",
+     "label": "May",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "jun",
+     "label": "Jun",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "jul",
+     "label": "Jul",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "aug",
+     "label": "Aug",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "sep",
+     "label": "Sep",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "oct",
+     "label": "Oct",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "nov",
+     "label": "Nov",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "dec",
+     "label": "Dec",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "rows": [
+    [
+     "Care plans and records",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicines",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection control",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Cleanliness",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Falls",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Incidents",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Pressure ulcers",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Nutrition and weight",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Restrictive practice",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire safety",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Risk and premises",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff files",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Training",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Call-bell times",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "main_findings_this_year_for_the",
+   "label": "Main findings this year, for the annual review",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "2027"
+  ],
+  [
+   [
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    ""
+   ],
+   [
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    ""
+   ],
+   [
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P",
+    "",
+    "",
+    "P"
+   ],
+   [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ],
+   [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
+  ],
+  "To be written in December 2027.",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "4 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "Each audit, the month planned, and whether it was done.",
+  "what_we_did": "Left the timing to the centre, because rules seldom set an interval."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

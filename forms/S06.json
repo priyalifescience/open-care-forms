@@ -1,0 +1,193 @@
+{
+ "order": 66,
+ "id": "S06",
+ "title": "Staff supervision record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Staff",
+ "purpose": "A regular talk about work, support and training",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "Set by the centre",
+ "keep": "As your national rules require",
+ "search": "supervision appraisal meeting one to one",
+ "how_to_use": [
+  "Choose a quiet place and enough time.",
+  "Let the staff member speak first.",
+  "Give a copy, and follow up each goal."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_staff_member",
+     "label": "Name of staff member",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type",
+   "label": "Type",
+   "required": false,
+   "options": [
+    "Supervision",
+    "Yearly appraisal",
+    "Return to work",
+    "Probation"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_is_going_well",
+   "label": "What is going well",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_is_hard_and_support_needed",
+   "label": "What is hard, and support needed",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "practice_discussed_for_example_safeguarding_dignity",
+   "label": "Practice discussed (for example safeguarding, dignity, record keeping)",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "concerns_the_staff_member_wants_to",
+   "label": "Concerns the staff member wants to raise",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "goal_or_training",
+     "label": "Goal or training",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "by_when",
+     "label": "By when",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 8
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "next_meeting",
+     "label": "Next meeting",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Staff member",
+    "Supervisor"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "C. Example (invented)",
+   "Healthcare assistant",
+   "10 Dec 2026"
+  ],
+  [
+   "Supervision"
+  ],
+  "Residents ask for C. by name. Notes are clear and on time.",
+  "Mornings are rushed on Mondays. Would like a second person for the first hour.",
+  "Writing what a resident says when they refuse food. Good examples shared.",
+  "Hoist on the first floor is slow. Reported to maintenance today.",
+  [
+   [
+    "Human rights course",
+    "27 Jan 2027",
+    ""
+   ],
+   [
+    "Lead one handover",
+    "31 Jan 2027",
+    ""
+   ]
+  ],
+  [
+   "10 March 2027"
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "10 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "10 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "What was discussed, the support needed, and the goals.",
+  "what_we_did": "Gave the staff member's own concerns a box of their own."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

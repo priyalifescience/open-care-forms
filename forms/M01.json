@@ -1,0 +1,163 @@
+{
+ "order": 54,
+ "id": "M01",
+ "title": "Medicines received, returned and disposed of",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "pharmacist"
+ ],
+ "group": "Medicines",
+ "purpose": "Every medicine that comes in or goes out",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "Each delivery, return or disposal",
+ "keep": "As your national rules require",
+ "search": "medicine delivery stock pharmacy return disposal",
+ "how_to_use": [
+  "Check each item against the prescription and the order.",
+  "Phone the pharmacy at once about anything missing or different.",
+  "Never use one resident's medicine for another."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "month",
+     "label": "Month",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "pharmacy_phone",
+     "label": "Pharmacy, phone",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "in_or_out",
+     "label": "In or out",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "resident",
+     "label": "Resident",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "medicine_strength_form",
+     "label": "Medicine, strength, form",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "amount",
+     "label": "Amount",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "batch_expiry",
+     "label": "Batch, expiry",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "from_or_to_reason",
+     "label": "From or to, reason",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "initials_two_if_needed",
+     "label": "Initials, two if needed",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 16,
+   "row_height_mm": 12
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Checked by"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "January 2027",
+   "Example Pharmacy, 000 0000"
+  ],
+  [
+   [
+    "4 Jan",
+    "In",
+    "Nora Example",
+    "Example tablet (invented)",
+    "28",
+    "EX1, 12/2028",
+    "Pharmacy, monthly order",
+    "AE, BE"
+   ],
+   [
+    "5 Jan",
+    "Out",
+    "Peter Example",
+    "Example cream (invented)",
+    "1 tube",
+    "EX2, 12/2026",
+    "Pharmacy, out of date",
+    "AE, BE"
+   ]
+  ],
+  [
+   [
+    "P. Example",
+    "(signed on paper)",
+    "31 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The medicine, strength, amount, batch, whose it is, and two signatures where your policy asks for them.",
+  "what_we_did": "Put in and out on one page, so the count can be followed."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

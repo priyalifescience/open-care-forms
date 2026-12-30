@@ -1,0 +1,306 @@
+{
+ "order": 120,
+ "id": "Q08",
+ "title": "Audit: care plans and records",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Audits",
+ "purpose": "Care plans and daily records, checked against the rules",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Set by the audit calendar",
+ "keep": "As your national rules require",
+ "search": "audit care plan records check",
+ "how_to_use": [
+  "Choose the records or rooms yourself, at random.",
+  "Write what you saw, not what the policy says.",
+  "Give each action one person and one date."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done_by",
+     "label": "Done by",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "sample_size",
+     "label": "Sample size",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check",
+     "required": false,
+     "width": 5
+    },
+    {
+     "key": "yes_no_n_a",
+     "label": "Yes / no / n.a.",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "found",
+     "label": "Found",
+     "required": false,
+     "width": 3
+    }
+   ],
+   "rows": [
+    [
+     "Assessment done before or on admission",
+     "",
+     ""
+    ],
+    [
+     "Care plan prepared within the time limit",
+     "",
+     ""
+    ],
+    [
+     "Reviewed within the review interval",
+     "",
+     ""
+    ],
+    [
+     "Resident took part; their own words are used",
+     "",
+     ""
+    ],
+    [
+     "Family consulted where appropriate",
+     "",
+     ""
+    ],
+    [
+     "Plan matches the care seen today",
+     "",
+     ""
+    ],
+    [
+     "Risks assessed, with least restrictive controls",
+     "",
+     ""
+    ],
+    [
+     "Advice from other professionals added",
+     "",
+     ""
+    ],
+    [
+     "Nurse's daily record signed and dated every day",
+     "",
+     ""
+    ],
+    [
+     "Weight, food and fluid charts complete where needed",
+     "",
+     ""
+    ],
+    [
+     "Evacuation plan up to date",
+     "",
+     ""
+    ],
+    [
+     "Restraint: reason, alternatives and duration recorded",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "action_needed",
+     "label": "Action needed",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 8
+  },
+  {
+   "type": "text",
+   "key": "what_has_changed_since_the_last",
+   "label": "What has changed since the last audit",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Auditor",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "14 Dec 2026",
+   "A. Example",
+   "10"
+  ],
+  [
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "No",
+    "1 of 10 was 5 months old"
+   ],
+   [
+    "No",
+    "2 of 10 had no words from the resident"
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "Yes",
+    ""
+   ],
+   [
+    "n.a.",
+    "No restraint in these 10"
+   ]
+  ],
+  [
+   [
+    "Review the late care plan today",
+    "B. Example",
+    "14 Dec",
+    "Yes"
+   ],
+   [
+    "Add residents' own words to 2 plans",
+    "B. Example",
+    "18 Dec",
+    ""
+   ]
+  ],
+  "September: 3 of 10 were late. Now 1 of 10.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What was checked, what was found, and the action.",
+  "what_we_did": "Took each question from common care home rules, then added what inspectors often find wrong."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

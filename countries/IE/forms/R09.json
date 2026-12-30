@@ -1,0 +1,10 @@
+{
+ "reference": "Schedule 3 para 4(h)",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "The centre records a resident's decision not to have certain treatment, and any time a resident refuses treatment. S.I. 415/2013, Schedule 3, paragraph 4(h).",
+  "findings": "Records (Regulation 21): 4 of the 12 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "The treatment refused, and the date.",
+  "what_we_did": "Added the reason in the resident's own words, and the information they were given."
+ }
+}

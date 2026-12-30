@@ -1,0 +1,245 @@
+{
+ "reference": "Regs 23, 27; HIQA guidance v3.1, p. 48, 161",
+ "keep": "No period set in these regulations",
+ "rulebook": {
+  "rule": "The centre learns from events and follows national outbreak guidance. S.I. 415/2013, Regulations 26(1)(f) and 27, as amended by S.I. 98/2025.",
+  "findings": "Infection control (Regulation 27): 11 of the 15 homes where it was checked fell short. The rule covers more than this form.",
+  "must_hold": "Dates, numbers, who was told, what worked, and what will change.",
+  "what_we_did": "Asked about the effect on residents, not only the numbers."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "infection",
+     "label": "Infection",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "first_case",
+     "label": "First case",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "declared_over",
+     "label": "Declared over",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "people_affected",
+     "label": "People affected",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "cases",
+     "label": "Cases",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "hospital",
+     "label": "Hospital",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "deaths",
+     "label": "Deaths",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "rows": [
+    [
+     "Residents",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "inspectorate_told",
+     "label": "HIQA told (NF02)",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "public_health_told",
+     "label": "Public health told",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "reference",
+     "label": "Reference",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "timeline",
+   "label": "Timeline",
+   "required": false,
+   "height_mm": 30
+  },
+  {
+   "type": "text",
+   "key": "what_worked",
+   "label": "What worked",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_did_not_work",
+   "label": "What did not work",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "effect_on_residents_isolation_mood_visits",
+   "label": "Effect on residents: isolation, mood, visits",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "change_to_make",
+     "label": "Change to make",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "who",
+     "label": "Who",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "due",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 8
+  },
+  {
+   "type": "ticks",
+   "key": "now_update",
+   "label": "Now update",
+   "required": false,
+   "options": [
+    "Outbreak plan",
+    "Risk register",
+    "Training",
+    "Cleaning schedule"
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge",
+    "Registered provider"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Flu",
+   "19 Dec 2026",
+   "4 Jan 2027"
+  ],
+  [
+   [
+    "5",
+    "1",
+    "0"
+   ],
+   [
+    "3",
+    "0",
+    "0"
+   ]
+  ],
+  [
+   "21 Dec 2026",
+   "20 Dec 2026",
+   "On file"
+  ],
+  "19 Dec first symptoms. 20 Dec first positive test, public health told. 21 Dec HIQA told. 4 Jan declared over.",
+  "Early testing. Two teams that did not mix.",
+  "Masks ran low on 24 December. Night staff heard late.",
+  "Two residents were lonely. One ate less. Support visits began on day 3, and should begin on day 1.",
+  [
+   [
+    "Bigger stock of masks",
+    "L. Example",
+    "11 Jan",
+    ""
+   ],
+   [
+    "Night staff on the message list",
+    "E. Example",
+    "6 Jan",
+    "6 Jan"
+   ]
+  ],
+  [
+   "Outbreak plan",
+   "Training"
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "8 Jan 2027"
+   ],
+   [
+    "R. Example",
+    "(signed on paper)",
+    "8 Jan 2027"
+   ]
+  ]
+ ]
+}

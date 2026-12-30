@@ -1,0 +1,201 @@
+{
+ "order": 45,
+ "id": "R31",
+ "title": "Infection and colonisation status",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "Infections, precautions and vaccines",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "On admission, transfer and any change",
+ "keep": "As your national rules require",
+ "search": "mrsa flu covid vaccine isolation infection",
+ "how_to_use": [
+  "Check the status on admission and after each hospital stay.",
+  "Tell the hospital or ambulance before a transfer.",
+  "Write the date it cleared, and who decided."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Private health information. Share only with people who need it for this resident's care."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "infection_or_colonisation",
+     "label": "Infection or colonisation",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "date_found",
+     "label": "Date found",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "site_and_test",
+     "label": "Site and test",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "precautions",
+     "label": "Precautions",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "cleared",
+     "label": "Cleared",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 13
+  },
+  {
+   "type": "ticks",
+   "key": "vaccines_with_the_resident_s_consent",
+   "label": "Vaccines, with the resident's consent",
+   "required": false,
+   "options": [
+    "Flu",
+    "COVID-19",
+    "Pneumococcal",
+    "Shingles",
+    "Declined"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "dates",
+     "label": "Dates",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "status_shared_on",
+   "label": "Status shared on",
+   "required": false,
+   "options": [
+    "Admission",
+    "Transfer to hospital",
+    "Return",
+    "Outpatient visit"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_the_resident_and_family_were",
+   "label": "What the resident and family were told",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "how_we_keep_daily_life_as",
+   "label": "How we keep daily life as normal as possible",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Sample (invented)",
+   "7",
+   "EX-002"
+  ],
+  [
+   [
+    "Flu",
+    "20 Dec",
+    "Nose swab, 19 Dec",
+    "Own room, masks and gloves as in the policy",
+    ""
+   ]
+  ],
+  [
+   "Flu",
+   "COVID-19"
+  ],
+  [
+   "Flu and COVID-19, October 2026"
+  ],
+  [
+   "Admission"
+  ],
+  "Told Peter and his daughter on 20 December. Leaflet given.",
+  "Radio and newspaper in his room. Phone call with his daughter every evening. Window visit on Sunday.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "20 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "The infection, the date, the precautions, and when it cleared.",
+  "what_we_did": "Added how daily life stays as normal as possible."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

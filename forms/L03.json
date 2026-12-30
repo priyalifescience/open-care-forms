@@ -1,0 +1,270 @@
+{
+ "order": 106,
+ "id": "L03",
+ "title": "Data protection file: processing record and breach log",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "What personal data we hold, and any breach",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 30 and 33(5)",
+ "completed_by": "Data controller",
+ "when": "Report a breach within 72 hours where feasible, unless risk is unlikely",
+ "keep": "As your national rules require",
+ "search": "gdpr data protection breach privacy",
+ "how_to_use": [
+  "Fill in part A once, and check it each year.",
+  "Write every breach in part B, even a small one.",
+  "Ask your data protection contact before you decide not to report."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "data_controller_centre",
+     "label": "Data controller (centre)",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "data_protection_contact",
+     "label": "Data protection contact",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "A. Processing record"
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "what_data_and_whose",
+     "label": "What data, and whose",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "why_we_hold_it",
+     "label": "Why we hold it",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "legal_basis",
+     "label": "Legal basis",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "shared_with",
+     "label": "Shared with",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "kept_for",
+     "label": "Kept for",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "Resident records",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Staff files",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Visitors",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "CCTV, if used",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 13
+  },
+  {
+   "type": "heading",
+   "text": "B. Breach log"
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "date_found",
+     "label": "Date found",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_happened",
+     "label": "What happened",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "risk_to_people",
+     "label": "Risk to people",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "regulator_told_72_hours",
+     "label": "Regulator told (72 hours)",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "people_told",
+     "label": "People told",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 13
+  },
+  {
+   "type": "note",
+   "text": "Under GDPR a breach is reported to the regulator within 72 hours where feasible, unless it is unlikely to put people at risk."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Data protection contact"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "Q. Example",
+   "7 Dec 2026"
+  ],
+  [
+   [
+    "Care",
+    "To confirm with adviser",
+    "Hospital, doctor",
+    ""
+   ],
+   [
+    "Employment",
+    "To confirm with adviser",
+    "Payroll",
+    ""
+   ],
+   [
+    "Safety",
+    "To confirm with adviser",
+    "None",
+    ""
+   ],
+   [
+    "Law",
+    "To confirm with adviser",
+    "Ombudsman, if asked",
+    ""
+   ],
+   [
+    "Not used",
+    "",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "9 Dec",
+    "Handover sheet left in the day room for 10 minutes",
+    "Low. A nurse found it",
+    "No, reason on file",
+    "Not needed"
+   ]
+  ],
+  [
+   [
+    "Q. Example",
+    "(signed on paper)",
+    "9 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "The GDPR applies in every EU country. A care home handles health data, so it keeps a record of its processing activities (Article 30) and documents every personal data breach (Article 33(5)). Your national data protection authority may add more.",
+  "findings": null,
+  "must_hold": "What data is held, why, the legal basis, who sees it, how long it is kept, and each breach.",
+  "what_we_did": "Left a column for how long to keep each record, because national rules differ."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

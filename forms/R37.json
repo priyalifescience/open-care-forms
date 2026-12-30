@@ -1,0 +1,327 @@
+{
+ "order": 1,
+ "id": "R37",
+ "title": "Resident summary (one page)",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Going to hospital and back",
+ "purpose": "The key facts about a resident on one page",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "When anything on it changes; replace the old copy the same day",
+ "keep": "As your national rules require",
+ "search": "hospital emergency passport allergies patient summary",
+ "how_to_use": [
+  "A nurse fills it in from the resident's record and signs it.",
+  "Attach a copy of the current medicine chart. Do not copy medicines by hand.",
+  "When a key fact changes, make a new sheet the same day and file the old one in the record."
+ ],
+ "layout": [
+  {
+   "type": "note",
+   "text": "Draft. One page for daily use and emergencies. A nurse fills it in and signs it. Keep it private: not on a wall or door. When anything changes, sign a new one, file the old original in the record, and shred loose copies."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "full_name",
+     "label": "Full name",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "likes_to_be_called",
+     "label": "Likes to be called",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date_of_birth",
+     "label": "Date of birth",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "health_identifier_ihi_if_known",
+     "label": "Health identifier (IHI), if known",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "gp_and_phone",
+     "label": "Family doctor and phone",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "person_to_contact_and_link_to",
+     "label": "Person to contact, and link to the resident",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "alerts",
+   "label": "Alerts",
+   "required": false,
+   "options": [
+    "No known alerts",
+    "Falls",
+    "Choking",
+    "Skin damage",
+    "Confusion",
+    "May leave unseen",
+    "Infection precautions",
+    "Other"
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "allergies_and_intolerances",
+   "label": "Allergies and intolerances",
+   "required": false,
+   "options": [
+    "No known allergies",
+    "Not known, ask the doctor",
+    "Yes, written below"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_to_what_happened_and_how",
+   "label": "What to, what happened, and how serious",
+   "required": false,
+   "height_mm": 9
+  },
+  {
+   "type": "text",
+   "key": "health_conditions",
+   "label": "Health conditions",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "medicine_chart_dated_attach_a_copy",
+     "label": "Medicine chart dated (attach a copy, do not copy it out)",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "medicines_that_must_not_be_late",
+     "label": "Medicines that must not be late",
+     "required": false,
+     "width": 2.2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "vaccines_and_dates",
+     "label": "Vaccines and dates",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "devices_or_implants",
+     "label": "Devices or implants",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "weight_and_date",
+     "label": "Weight and date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "operations_and_treatments_that_matter_now",
+   "label": "Operations and treatments that matter now, and recent test results",
+   "required": false,
+   "height_mm": 9
+  },
+  {
+   "type": "ticks",
+   "key": "walking_and_moving",
+   "label": "Walking and moving",
+   "required": false,
+   "options": [
+    "Alone",
+    "With help",
+    "Wheelchair",
+    "Hoist",
+    "In bed"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "eating_and_drinking_help_texture_thickness",
+     "label": "Eating and drinking: help, texture, thickness",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "usual_memory_and_understanding",
+     "label": "Usual memory and understanding",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "how_i_communicate_and_what_matters",
+   "label": "How I communicate, and what matters to me",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "ticks",
+   "key": "advance_healthcare_directive",
+   "label": "Advance healthcare directive",
+   "required": false,
+   "options": [
+    "None recorded",
+    "Yes, copy attached"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "designated_healthcare_representative_if_any_and",
+     "label": "Designated healthcare representative, if any, and phone",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "care_plan_now_what_to_watch",
+   "label": "Care plan now: what to watch for, and appointments due",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "Nora",
+   "1 January 1940"
+  ],
+  [
+   "EX-001",
+   "Not known yet",
+   "Dr Example, phone on file"
+  ],
+  [
+   "Tom Example, son",
+   "On file"
+  ],
+  [
+   "Falls"
+  ],
+  [
+   "Yes, written below"
+  ],
+  "Penicillin: rash. Date not known.",
+  "Parkinson's disease. High blood pressure.",
+  [
+   "14 December 2026",
+   "Parkinson's medicine: give on time"
+  ],
+  [
+   "Flu, October 2026",
+   "Hearing aid, left ear",
+   "58 kg, 10 Dec 2026"
+  ],
+  "None that matter now.",
+  [
+   "With help"
+  ],
+  [
+   "Normal diet, cut up. Sits upright",
+   "Clear most days. Tired by evening"
+  ],
+  "\"Sit on my right side when you talk to me. I like the window open.\"",
+  [
+   "None recorded"
+  ],
+  [
+   "None"
+  ],
+  "Two falls in the last 6 months. Physiotherapy review due 11 January 2027.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "15 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "Who the resident is, alerts, allergies, medicines, vaccines, and who signed it and when.",
+  "what_we_did": "Kept it to one page. It points to the medicine chart and does not copy it."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

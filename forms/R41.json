@@ -1,0 +1,173 @@
+{
+ "order": 15,
+ "id": "R41",
+ "title": "Repositioning record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Skin",
+ "purpose": "Each change of position, and how the skin looks",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "At the times in the care plan",
+ "keep": "As your national rules require",
+ "search": "turning position pressure skin bed chair",
+ "how_to_use": [
+  "The nurse sets how often, for this person.",
+  "Lift, do not drag. Use the equipment in the moving plan (R49).",
+  "Tell the nurse at once about red skin that does not fade when pressed, or skin that is darker, warm or hard."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "change_position_every_set_by_the_nurse",
+     "label": "Change position every (set by the nurse)",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "mattress_and_cushion",
+     "label": "Mattress and cushion",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "from",
+     "label": "From",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "to_left_right_back_chair",
+     "label": "To (left, right, back, chair)",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "skin_on_heels_hips_lower_back",
+     "label": "Skin on heels, hips, lower back",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "told_the_nurse",
+     "label": "Told the nurse?",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 20,
+   "row_height_mm": 8.5
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "6 Jan 2027",
+   "3 hours",
+   "Air mattress, gel cushion"
+  ],
+  [
+   [
+    "06:00",
+    "Back",
+    "Left side",
+    "Clear",
+    "",
+    "CE"
+   ],
+   [
+    "09:00",
+    "Left side",
+    "Chair",
+    "Left hip pink, faded in 10 minutes",
+    "Yes, 09:15",
+    "CE"
+   ]
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The planned times, the position each time, the skin, and the initials.",
+  "what_we_did": "Puts the skin check on the same line as the turn, so it is not forgotten."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "order": 79,
+ "id": "F10",
+ "title": "Cleaning record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Building, kitchen and visitors",
+ "purpose": "What was cleaned each day, and by whom",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every day",
+ "keep": "As your national rules require",
+ "search": "clean cleaning hygiene toilet",
+ "how_to_use": [
+  "Initial a task only when it is finished.",
+  "If something was not done, write why.",
+  "Tell the supervisor about broken or stained items."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "area_or_room",
+     "label": "Area or room",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "week_starting",
+     "label": "Week starting",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "task",
+     "label": "Task",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "mon",
+     "label": "Mon",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "tue",
+     "label": "Tue",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "wed",
+     "label": "Wed",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "thu",
+     "label": "Thu",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "fri",
+     "label": "Fri",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "sat",
+     "label": "Sat",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "sun",
+     "label": "Sun",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Floors",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Touch points: handles, rails, switches, call bell",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bed frame, mattress and locker",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Bathroom, toilet, shower",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Sinks and taps",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Commodes and shared equipment",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Sluice",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Dining area",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Waste and linen removed",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Deep clean, when due",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 10
+  },
+  {
+   "type": "text",
+   "key": "not_done_and_why",
+   "label": "Not done, and why",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "problem_reported_to",
+   "label": "Problem reported to",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Cleaner",
+    "Supervisor"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Bedrooms 1 to 8",
+   "14 Dec 2026"
+  ],
+  [
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "L.E.",
+    "L.E.",
+    "L.E.",
+    "M.E.",
+    "M.E.",
+    "M.E.",
+    "L.E."
+   ],
+   [
+    "",
+    "",
+    "",
+    "Room 3",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "Room 7 on Saturday: Peter was asleep. Done on Sunday.",
+  "Torn mattress cover in room 5, told E. Example.",
+  [
+   [
+    "L. Example",
+    "(signed on paper)",
+    "20 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "21 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "Each task, each day, and who did it.",
+  "what_we_did": "Added a box for what was not done, because an honest gap is useful."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

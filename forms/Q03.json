@@ -1,0 +1,283 @@
+{
+ "order": 18,
+ "id": "Q03",
+ "title": "Complaint record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "first",
+ "also_reviewed_by": [],
+ "group": "Problems found at inspections",
+ "purpose": "The complaint, the findings and the reply",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Complaints officer",
+ "when": "Every complaint; kept apart from the care plan",
+ "keep": "As your national rules require",
+ "search": "complain family ombudsman review",
+ "how_to_use": [
+  "Write the complaint in the person's own words, even if it was only spoken.",
+  "Work out the due date on the day it arrives.",
+  "Send a written reply every time, and say how to ask for a review."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complaint_no",
+     "label": "Complaint no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_received",
+     "label": "Date received",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "received_by",
+     "label": "Received by",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complainant",
+     "label": "Complainant",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "link_to_the_resident",
+     "label": "Link to the resident",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "contact",
+     "label": "Contact",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "made",
+   "label": "Made",
+   "required": false,
+   "options": [
+    "In person",
+    "By phone",
+    "In writing",
+    "Through an advocate"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "the_complaint_in_the_person_s",
+   "label": "The complaint, in the person's own words",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complaints_officer_not_involved_in_the",
+     "label": "Complaints officer (not involved in the matter)",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "decision_due_30_working_days",
+     "label": "Decision due",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "investigation_and_findings",
+   "label": "Investigation and findings",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "ticks",
+   "key": "outcome",
+   "label": "Outcome",
+   "required": true,
+   "options": [
+    "Upheld",
+    "Partly upheld",
+    "Not upheld"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "action_taken_and_improvements_recommended",
+   "label": "Action taken and improvements recommended",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "written_reply_sent",
+     "label": "Written reply sent",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "delay_letter_sent_if_late",
+     "label": "Delay letter sent, if late",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "advocacy_offered",
+     "label": "Advocacy offered",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Review, if requested"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_requested",
+     "label": "Date requested",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "review_officer",
+     "label": "Review officer",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "due_20_working_days",
+     "label": "Due",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "outcome_of_the_review",
+   "label": "Outcome of the review",
+   "required": true,
+   "height_mm": 12
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "written_reply_sent_2",
+     "label": "Written reply sent",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "told_about_external_review",
+     "label": "Told about external review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Keep apart from the resident's care plan. Use the centre's own complaints policy."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Complaints officer"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "2026-07",
+   "1 Dec 2026",
+   "C. Example, healthcare assistant"
+  ],
+  [
+   "Tom Example (invented)",
+   "Son",
+   "On file"
+  ],
+  [
+   "In person"
+  ],
+  "\"My mother's hearing aid was missing for three days and nobody told me.\"",
+  [
+   "E. Example, not involved in the matter",
+   "14 Jan 2027"
+  ],
+  "The aid was in the laundry. Staff noticed on day 1 but did not write it down or phone the family.",
+  [
+   "Upheld"
+  ],
+  "Hearing aids checked each morning and written in the daily care record. Families phoned the same day if one is lost.",
+  [
+   "11 Dec 2026",
+   "Not needed",
+   "Yes"
+  ],
+  [
+   "Not requested",
+   "",
+   ""
+  ],
+  "",
+  [
+   "",
+   "Yes, in the reply"
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "11 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The complaint in the person's own words, the findings, the decision and reasons, the written reply, and any review.",
+  "what_we_did": "Put both deadlines on the form, with a line for the letter that explains a delay."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-24",
+   "change": "First version in the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "order": 77,
+ "id": "F08",
+ "title": "Emergency contacts and building log",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Fire and emergencies",
+ "purpose": "Who to call, and where to turn things off",
+ "basis": "SHOW",
+ "reference": "Good practice",
+ "completed_by": "Registered provider",
+ "when": "Keep current",
+ "keep": "As your national rules require",
+ "search": "phone numbers emergency contacts plumber",
+ "how_to_use": [
+  "Phone each number once to check that it works.",
+  "Print it, and keep one copy at each nurses' station.",
+  "Update it on the day a number changes."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_review",
+     "label": "Next review",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "contact",
+     "label": "Contact",
+     "required": false,
+     "width": 2.6
+    },
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "phone_day",
+     "label": "Phone, day",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "phone_night",
+     "label": "Phone, night",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "rows": [
+    [
+     "Emergency services",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Person in charge",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Deputy",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Registered provider",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Out-of-hours doctor",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Pharmacy",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Public health",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Local safeguarding team",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Local police station",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire alarm company",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Electrician",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Gas or heating",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Plumber",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Lift company",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Water supplier",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "building_log_where_to_find_it",
+     "label": "Building log: where to find it",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "location",
+     "label": "Location",
+     "required": false,
+     "width": 4
+    }
+   ],
+   "rows": [
+    [
+     "Fire panel",
+     ""
+    ],
+    [
+     "Gas shut-off",
+     ""
+    ],
+    [
+     "Water shut-off",
+     ""
+    ],
+    [
+     "Main electrical board",
+     ""
+    ],
+    [
+     "Generator",
+     ""
+    ],
+    [
+     "Master keys",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "7 Dec 2026",
+   "7 March 2027"
+  ],
+  [
+   [
+    "Fire, police, ambulance",
+    "999 or 112",
+    "999 or 112"
+   ],
+   [
+    "E. Example",
+    "On file",
+    "On file"
+   ],
+   [
+    "A. Example",
+    "On file",
+    "On file"
+   ],
+   [
+    "R. Example",
+    "On file",
+    "On file"
+   ],
+   [
+    "Example Doctor Service",
+    "On file",
+    "On file"
+   ],
+   [
+    "Example Pharmacy",
+    "On file",
+    "On file"
+   ]
+  ],
+  [
+   [
+    "Front hall, beside the door"
+   ],
+   [
+    "Yard, green box"
+   ],
+   [
+    "Boiler room, left wall"
+   ],
+   [
+    "Office cupboard"
+   ],
+   [
+    "Yard shed"
+   ],
+   [
+    "Key safe in the office"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. Not every country requires this record. Inspectors may still ask how the centre shows this.",
+  "findings": null,
+  "must_hold": "Names and numbers for day and night, and where the shut-off points are.",
+  "what_we_did": "Put the building shut-off points on the same page as the numbers."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

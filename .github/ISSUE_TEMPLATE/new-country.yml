@@ -1,0 +1,15 @@
+name: Add or correct a country
+description: Offer to write a country edition, or correct a line in countries/registry.json
+labels: ["country"]
+body:
+  - type: input
+    id: country
+    attributes: { label: Country (and region, if rules differ by region) }
+    validations: { required: true }
+  - type: textarea
+    id: facts
+    attributes: { label: What you can add or correct, description: "Inspectorate, main law, nurse register, keeping periods, time limits. Give an official source for every fact." }
+    validations: { required: true }
+  - type: dropdown
+    id: nurse
+    attributes: { label: Can a registered nurse from this country review the forms?, options: ["Yes, I am one", "Yes, I know one", "Not yet"] }

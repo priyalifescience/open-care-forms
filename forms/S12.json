@@ -1,0 +1,219 @@
+{
+ "order": 70,
+ "id": "S12",
+ "title": "Absence and return to work",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "employment adviser"
+ ],
+ "group": "Staff",
+ "purpose": "A fair record, and a safe return",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Person in charge",
+ "when": "On the day of absence, and on return",
+ "keep": "As your national rules require",
+ "search": "sick leave absence return work staff illness",
+ "how_to_use": [
+  "Ask only if it affects work: infection risk, lifting, medicines that cause sleepiness.",
+  "Do not write the illness here. Keep any medical letter apart.",
+  "After sickness or diarrhoea, follow your infection policy on when to return."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "first_day_away",
+     "label": "First day away",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "told_us_at_by_phone_or_other",
+     "label": "Told us at, by phone or other",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "expected_back",
+     "label": "Expected back",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "kind_of_absence",
+   "label": "Kind of absence",
+   "required": false,
+   "options": [
+    "Sick",
+    "Accident at work",
+    "Family",
+    "Other agreed leave"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "cover_found",
+     "label": "Cover found",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "shifts_not_covered",
+     "label": "Shifts not covered",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "On return"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "back_on",
+     "label": "Back on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "days_away",
+     "label": "Days away",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "doctor_s_letter_needed_and_seen",
+     "label": "Doctor's letter needed and seen?",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "safe_to_work",
+   "label": "Safe to work",
+   "required": false,
+   "options": [
+    "Fit for all duties",
+    "Infection rule met",
+    "Needs lighter duties",
+    "Needs advice from a work doctor"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_the_person_needs_from_us_and_until_when",
+   "label": "What the person needs from us, and until when",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "is_work_part_of_the_cause_what_will_we_chang",
+   "label": "Is work part of the cause? What will we change?",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Member of staff",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "C. Example (invented)",
+   "Healthcare assistant",
+   "First floor"
+  ],
+  [
+   "11 Jan 2027",
+   "06:30, by phone",
+   "14 Jan"
+  ],
+  [
+   "Sick"
+  ],
+  [
+   "D. Example, 2 shifts",
+   "None"
+  ],
+  [
+   "14 Jan 2027",
+   "3",
+   "Not needed"
+  ],
+  [
+   "Fit for all duties",
+   "Infection rule met"
+  ],
+  "Nothing now.",
+  "No.",
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ],
+   [
+    "P. Example",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The dates, what cover was found, and what the person needs to return safely.",
+  "what_we_did": "Leaves out the illness itself. A manager seldom needs to know it, and health data has special protection."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

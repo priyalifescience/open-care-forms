@@ -1,0 +1,233 @@
+{
+ "order": 34,
+ "id": "R44",
+ "title": "Catheter care record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "The catheter, why it is there, and daily care",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "Every day while the catheter is in",
+ "keep": "As your national rules require",
+ "search": "catheter urine bag infection",
+ "how_to_use": [
+  "Wash your hands before and after you touch it.",
+  "Keep the bag below the bladder and off the floor.",
+  "Tell the nurse at once: no urine, pain, blood, fever or new confusion."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "why_it_is_needed",
+     "label": "Why it is needed",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "put_in_on_by",
+     "label": "Put in on, by",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "type_and_size",
+     "label": "Type and size",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "balloon_ml",
+     "label": "Balloon, ml",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "batch_no",
+     "label": "Batch no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "change_due",
+     "label": "Change due",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "cleaned_around_it",
+     "label": "Cleaned around it",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "bag_emptied_time_ml",
+     "label": "Bag emptied: time, ml",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "colour_smell",
+     "label": "Colour, smell",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "problem_told_whom",
+     "label": "Problem, told whom",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "bag_changed",
+     "label": "Bag changed",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 12,
+   "row_height_mm": 10
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "still_needed_week_of",
+     "label": "Still needed? Week of",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "yes_or_no_why",
+     "label": "Yes or no, why",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "nurse",
+     "label": "Nurse",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 9
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Cannot empty the bladder. Hospital letter on file",
+   "28 Dec 2026, hospital"
+  ],
+  [
+   "As in the hospital letter",
+   "10",
+   "EX-BATCH",
+   "As in the letter"
+  ],
+  [
+   [
+    "5 Jan",
+    "Yes",
+    "08:00, 400. 14:00, 300",
+    "Clear, yellow",
+    "None",
+    "No",
+    "AE"
+   ]
+  ],
+  [
+   [
+    "4 Jan",
+    "Yes. Review by Dr Example on 11 Jan",
+    "AE"
+   ]
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "5 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Why it is needed, the type and dates, daily care, and any problem.",
+  "what_we_did": "Asks every week if it is still needed, because each extra day raises the risk of infection."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

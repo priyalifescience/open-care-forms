@@ -1,0 +1,207 @@
+{
+ "order": 58,
+ "id": "L06",
+ "title": "Decision support and capacity record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "adviser on the 2015 decision-making law"
+ ],
+ "group": "Rights and choices",
+ "purpose": "Support to make one decision, step by step",
+ "basis": "OTHER",
+ "reference": "National law on decision-making capacity",
+ "completed_by": "Person in charge",
+ "when": "When a decision needs support",
+ "keep": "As your national rules require",
+ "search": "capacity decision supported consent",
+ "how_to_use": [
+  "Choose a good time and a quiet place.",
+  "Give the information in the way that works for this person.",
+  "Write their own words. An unwise choice is still their choice."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Start from the view that the resident can decide. Follow your national law and codes of practice on supported decisions. One form for each decision."
+  },
+  {
+   "type": "text",
+   "key": "the_decision_to_be_made",
+   "label": "The decision to be made",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "by_when",
+     "label": "By when",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "who_is_asking",
+     "label": "Who is asking",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "information_given_and_how_words_pictures",
+   "label": "Information given, and how (words, pictures, time of day, person present)",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "ticks",
+   "key": "the_resident_could",
+   "label": "The resident could",
+   "required": false,
+   "options": [
+    "Understand the information",
+    "Keep it long enough to decide",
+    "Weigh it up",
+    "Tell us their choice"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_was_tried_to_help_the",
+   "label": "What was tried to help the resident decide",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "text",
+   "key": "the_resident_s_will_and_preferences",
+   "label": "The resident's will and preferences, in their own words",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "decision_support_arrangement_if_any",
+     "label": "Decision support arrangement, if any",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "name_of_supporter",
+     "label": "Name of supporter",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "outcome_and_next_steps",
+   "label": "Outcome and next steps",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Completed by",
+    "Resident (if they wish)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Peter Sample (invented)",
+   "7",
+   "EX-002"
+  ],
+  "Whether to go home to live in January.",
+  [
+   "5 Jan 2027",
+   "8 Jan 2027",
+   "E. Example, person in charge"
+  ],
+  "Talked in the morning in his room. Photographs of his house. One question at a time. Daughter present, at his request.",
+  [
+   "Understand the information",
+   "Keep it long enough to decide",
+   "Weigh it up",
+   "Tell us their choice"
+  ],
+  "Two short talks, not one long one. He slept well before both.",
+  "\"I know the stairs are bad. I will sleep downstairs. I want my own bed.\"",
+  [
+   "None",
+   "None"
+  ],
+  "Peter decided to go home. Discharge plan (R17) started.",
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "5 Jan 2027"
+   ],
+   [
+    "Peter Sample",
+    "(signed on paper)",
+    "5 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Many countries have a law on supported decision-making and capacity, with codes of practice. Follow your national law.",
+  "findings": null,
+  "must_hold": "The decision, how information was given, the help tried, and the person's will and preferences.",
+  "what_we_did": "One form for one decision, because the answer can be different next time."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

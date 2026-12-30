@@ -1,0 +1,239 @@
+{
+ "reference": "Supports Regs 6, 21 and 25; section headings follow HIQA's draft National Standard for a Patient Summary, September 2026",
+ "keep": "7 years after the resident leaves (Reg 21(3))",
+ "rulebook": {
+  "rule": "No regulation asks for this sheet. It is our suggestion. The headings follow HIQA's draft national standard for a patient summary, September 2026.",
+  "findings": "In both hospital transfer findings we read, key facts were missing: an outbreak in one, diet and walking aids in the other.",
+  "must_hold": "Who the resident is, alerts, allergies, medicines, vaccines, and who signed it and when.",
+  "what_we_did": "Kept it to one page. It points to the medicine chart and does not copy it."
+ },
+ "layout": [
+  {
+   "type": "note",
+   "text": "Draft. One page for daily use and emergencies. A nurse fills it in and signs it. Keep it private: not on a wall or door. When anything changes, sign a new one, file the old original in the record, and shred loose copies."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "full_name",
+     "label": "Full name",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "likes_to_be_called",
+     "label": "Likes to be called",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "date_of_birth",
+     "label": "Date of birth",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "health_identifier_ihi_if_known",
+     "label": "Health identifier (IHI), if known",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "gp_and_phone",
+     "label": "GP and phone",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "person_to_contact_and_link_to",
+     "label": "Person to contact, and link to the resident",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "phone",
+     "label": "Phone",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "alerts",
+   "label": "Alerts",
+   "required": false,
+   "options": [
+    "No known alerts",
+    "Falls",
+    "Choking",
+    "Skin damage",
+    "Confusion",
+    "May leave unseen",
+    "Infection precautions",
+    "Other"
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "allergies_and_intolerances",
+   "label": "Allergies and intolerances",
+   "required": false,
+   "options": [
+    "No known allergies",
+    "Not known, ask the GP",
+    "Yes, written below"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_to_what_happened_and_how",
+   "label": "What to, what happened, and how serious",
+   "required": false,
+   "height_mm": 9
+  },
+  {
+   "type": "text",
+   "key": "health_conditions",
+   "label": "Health conditions",
+   "required": false,
+   "height_mm": 12
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "medicine_chart_dated_attach_a_copy",
+     "label": "Medicine chart dated (attach a copy, do not copy it out)",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "medicines_that_must_not_be_late",
+     "label": "Medicines that must not be late",
+     "required": false,
+     "width": 2.2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "vaccines_and_dates",
+     "label": "Vaccines and dates",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "devices_or_implants",
+     "label": "Devices or implants",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "weight_and_date",
+     "label": "Weight and date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "operations_and_treatments_that_matter_now",
+   "label": "Operations and treatments that matter now, and recent test results",
+   "required": false,
+   "height_mm": 9
+  },
+  {
+   "type": "ticks",
+   "key": "walking_and_moving",
+   "label": "Walking and moving",
+   "required": false,
+   "options": [
+    "Alone",
+    "With help",
+    "Wheelchair",
+    "Hoist",
+    "In bed"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "eating_and_drinking_help_texture_thickness",
+     "label": "Eating and drinking: help, texture, thickness",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "usual_memory_and_understanding",
+     "label": "Usual memory and understanding",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "how_i_communicate_and_what_matters",
+   "label": "How I communicate, and what matters to me",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "ticks",
+   "key": "advance_healthcare_directive",
+   "label": "Advance healthcare directive",
+   "required": false,
+   "options": [
+    "None recorded",
+    "Yes, copy attached"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "designated_healthcare_representative_if_any_and",
+     "label": "Designated healthcare representative, if any, and phone",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "care_plan_now_what_to_watch",
+   "label": "Care plan now: what to watch for, and appointments due",
+   "required": false,
+   "height_mm": 10
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "order": 42,
+ "id": "R08",
+ "title": "Restraint record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "Why it was used, what was tried first, and for how long",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every occasion",
+ "keep": "As your national rules require",
+ "search": "bedrail lap belt restrictive practice locked door",
+ "how_to_use": [
+  "Try other ways first, and write what you tried.",
+  "Check the resident while it is in use, and write the times.",
+  "Count it for any regular report your inspectorate asks for."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_time",
+     "label": "Start time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "end_time",
+     "label": "End time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "total_duration",
+     "label": "Total duration",
+     "required": true,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type_of_restraint",
+   "label": "Type of restraint",
+   "required": false,
+   "options": [
+    "Physical",
+    "Environmental",
+    "Chemical"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "nature_of_the_restraint_for_example",
+   "label": "Nature of the restraint (for example bedrail, lap belt, locked door)",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "reason_for_use",
+   "label": "Reason for use",
+   "required": true,
+   "height_mm": 20
+  },
+  {
+   "type": "text",
+   "key": "what_was_tried_first_to_manage",
+   "label": "What was tried first to manage the behaviour",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "resident_s_view_and_consent",
+   "label": "Resident's view and consent",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "checks_made_while_in_use_with",
+   "label": "Checks made while in use, with times",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "plan_to_reduce_or_end_its",
+   "label": "Plan to reduce or end its use",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "note",
+   "text": "Many national policies say chemical restraint is never acceptable. Report restrictive practices as your national rules require."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Rose Sample (invented)",
+   "9",
+   "EX-003"
+  ],
+  [
+   "12 Dec 2026",
+   "16:00",
+   "18:00",
+   "2 hours"
+  ],
+  [
+   "Environmental"
+  ],
+  "Front door locked with a code, so that Rose could not go out alone.",
+  "Walked out to the road in the dark on 11 December. Cars were passing.",
+  "Walk outside with staff at 15:30. Farm programme on the radio. A sensor on the door. She still went to the road.",
+  "\"I want to see to the cows.\" Rose was glad to walk in the garden with staff.",
+  "16:30, 17:00, 17:30, 18:00. Calm each time. In the garden with staff from 17:00 to 17:20.",
+  "Garden door opens on 15 December, with a fence and lights. Stop the door code for Rose that day and review.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "12 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The reason, what was tried first, the nature of the restraint and its duration.",
+  "what_we_did": "Added the resident's view and a plan to end its use."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

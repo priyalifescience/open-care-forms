@@ -1,0 +1,259 @@
+{
+ "order": 64,
+ "id": "S04",
+ "title": "Staff training record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Staff",
+ "purpose": "Training done by one person, and what is due",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Ongoing",
+ "keep": "As your national rules require",
+ "search": "training course certificate mandatory",
+ "how_to_use": [
+  "Add each course when the certificate arrives.",
+  "Write the next date from the centre's own policy.",
+  "Copy the dates into the training matrix (S09)."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_staff_member",
+     "label": "Name of staff member",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "training",
+     "label": "Training",
+     "required": false,
+     "width": 4
+    },
+    {
+     "key": "date_done",
+     "label": "Date done",
+     "required": true,
+     "width": 1.2
+    },
+    {
+     "key": "provider",
+     "label": "Provider",
+     "required": false,
+     "width": 1.8
+    },
+    {
+     "key": "next_due",
+     "label": "Next due",
+     "required": false,
+     "width": 1.2
+    }
+   ],
+   "rows": [
+    [
+     "Safeguarding: detecting, preventing and responding to abuse",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Responding to behaviour that is challenging",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Infection prevention and control",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Fire prevention, evacuation and emergency procedures",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Complaints procedure and how to recognise a complaint",
+     "",
+     "",
+     ""
+    ],
+    [
+     "The national law for care homes and its regulations",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Moving and handling",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Medicines (nurses)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 8
+  },
+  {
+   "type": "note",
+   "text": "Where the rules set no refresher intervals, the centre sets them in its training policy."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Staff member",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "C. Example (invented)",
+   "Healthcare assistant",
+   "3 March 2025"
+  ],
+  [
+   [
+    "10 March 2025",
+    "Example Training",
+    "As in policy"
+   ],
+   [
+    "12 May 2025",
+    "Example Training",
+    "As in policy"
+   ],
+   [
+    "2 Feb 2026",
+    "Online",
+    "As in policy"
+   ],
+   [
+    "6 Oct 2026",
+    "In the centre",
+    "As in policy"
+   ],
+   [
+    "2 Feb 2026",
+    "In the centre",
+    "As in policy"
+   ],
+   [
+    "10 March 2025",
+    "In the centre",
+    "As in policy"
+   ],
+   [
+    "15 June 2026",
+    "Example Training",
+    "As in policy"
+   ],
+   [
+    "Not needed",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "The training and the date it was done.",
+  "what_we_did": "Listed the subjects most rules name first. The centre sets how often each is repeated."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

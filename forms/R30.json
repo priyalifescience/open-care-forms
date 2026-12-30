@@ -1,0 +1,197 @@
+{
+ "order": 31,
+ "id": "R30",
+ "title": "Positive behaviour support plan",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Health and wellbeing",
+ "purpose": "What upsets the person, and what helps",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "When behaviour support is needed",
+ "keep": "As your national rules require",
+ "search": "behaviour dementia agitation distress challenging responsive",
+ "how_to_use": [
+  "Write it with the resident and people who know them.",
+  "Check for pain, infection and other causes first.",
+  "Read it at handover, and change it when something new works."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "about_me_my_life_work_and",
+   "label": "About me: my life, work, and what I value",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "what_the_behaviour_looks_like",
+     "label": "What the behaviour looks like",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "what_often_comes_before_it",
+     "label": "What often comes before it",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "what_the_person_may_be_telling",
+     "label": "What the person may be telling us",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "what_helps",
+     "label": "What helps",
+     "required": false,
+     "width": 2.6
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 19
+  },
+  {
+   "type": "text",
+   "key": "check_first_pain_infection_hunger_thirst",
+   "label": "Check first: pain, infection, hunger, thirst, toilet, noise, tiredness, medicines",
+   "required": false,
+   "height_mm": 16
+  },
+  {
+   "type": "text",
+   "key": "what_to_avoid",
+   "label": "What to avoid",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "text",
+   "key": "if_it_gets_worse_who_to",
+   "label": "If it gets worse: who to call, and how to keep everyone safe",
+   "required": false,
+   "height_mm": 18
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "specialist_advice_from",
+     "label": "Specialist advice from",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Restraint is a last resort and must follow the national policy. Record any use on R08."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident or representative"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Rose Sample (invented)",
+   "9",
+   "EX-003"
+  ],
+  "Farmer all her life. Up at 5 every day. Proud of her cattle. Quiet by nature.",
+  [
+   [
+    "Walks to the front door, pulls the handle",
+    "Late afternoon, noise in the hall",
+    "\"The cows need milking.\"",
+    "Walk outside with her. Ask about the farm"
+   ],
+   [
+    "Shouts during washing",
+    "Cold room, two people talking",
+    "Cold, or embarrassed",
+    "Warm room, one person, towel over shoulders"
+   ]
+  ],
+  "Constipation in November made her restless. Check this early.",
+  "Do not stand in front of the door. Do not argue about the cows.",
+  "Give her space. Call the nurse. Keep other residents away from the door.",
+  [
+   "Mental health team for older people",
+   "9 Dec 2026"
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "9 Dec 2026"
+   ],
+   [
+    "Daughter of Rose Sample",
+    "(signed on paper)",
+    "9 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "What the behaviour looks like, what comes before it, what it may mean, and what helps.",
+  "what_we_did": "Asked about the person's life first, because it often explains the behaviour."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "order": 10,
+ "id": "R43",
+ "title": "Mouth care plan and record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Daily care",
+ "purpose": "Teeth, dentures and a clean, comfortable mouth",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Healthcare assistant",
+ "when": "Morning and night, or as the plan says",
+ "keep": "As your national rules require",
+ "search": "mouth teeth dentures oral dentist brush",
+ "how_to_use": [
+  "Name the dentures, with permission.",
+  "Look for sore, red, white or bleeding places.",
+  "Tell the nurse the same day about pain, swelling or not eating."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "has",
+   "label": "Has",
+   "required": false,
+   "options": [
+    "Own teeth",
+    "Upper denture",
+    "Lower denture",
+    "No teeth"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "usual_routine_and_likes",
+     "label": "Usual routine and likes",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "help_needed",
+     "label": "Help needed",
+     "required": false,
+     "width": 1.4
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "last_dentist_visit",
+     "label": "Last dentist visit",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_visit",
+     "label": "Next visit",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "dentist_and_phone",
+     "label": "Dentist and phone",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "morning_done_by",
+     "label": "Morning: done, by",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "night_done_by",
+     "label": "Night: done, by",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "dentures_cleaned",
+     "label": "Dentures cleaned",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "what_i_saw_sore_dry_bleeding",
+     "label": "What I saw (sore, dry, bleeding)",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "told_the_nurse",
+     "label": "Told the nurse",
+     "required": false,
+     "width": 1
+    }
+   ],
+   "blank_rows": 15,
+   "row_height_mm": 9
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Own teeth",
+   "Upper denture"
+  ],
+  [
+   "Soft brush, mint paste, after breakfast",
+   "Holds the brush herself"
+  ],
+  [
+   "May 2026",
+   "Feb 2027",
+   "Dr Example, 000 0000"
+  ],
+  [
+   [
+    "5 Jan",
+    "Yes, CE",
+    "Yes, DE",
+    "Yes",
+    "Clean, moist",
+    ""
+   ],
+   [
+    "6 Jan",
+    "Yes, CE",
+    "Refused",
+    "Yes",
+    "Small sore under denture",
+    "Yes, 09:00"
+   ]
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "What the person needs, what was done each day, and any problem.",
+  "what_we_did": "Put the person's own routine at the top, because refusals are fewer when it is followed."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

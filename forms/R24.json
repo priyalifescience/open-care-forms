@@ -1,0 +1,244 @@
+{
+ "order": 40,
+ "id": "R24",
+ "title": "Personal emergency evacuation plan",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "How to move this resident to safety in a fire",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "On admission; when needs change",
+ "keep": "As your national rules require",
+ "search": "peep fire evacuation escape",
+ "how_to_use": [
+  "Write it on the day of admission.",
+  "Try it in a drill with staff, at night staffing levels.",
+  "Change it the same day if the resident's walking changes."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "usual_place_by_day",
+     "label": "Usual place by day",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "usual_place_by_night",
+     "label": "Usual place by night",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "fire_compartment",
+     "label": "Fire compartment",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "moving",
+   "label": "Moving",
+   "required": false,
+   "options": [
+    "Walks alone",
+    "Walks with help",
+    "Wheelchair",
+    "Needs a hoist",
+    "Cared for in bed"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "staff_needed_day",
+     "label": "Staff needed, day",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "staff_needed_night",
+     "label": "Staff needed, night",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "evacuation_aid_for_example_ski_sheet",
+     "label": "Evacuation aid (for example ski sheet)",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "may_affect_leaving",
+   "label": "May affect leaving",
+   "required": false,
+   "options": [
+    "Hearing",
+    "Sight",
+    "Memory or understanding",
+    "Oxygen",
+    "Air mattress",
+    "Sedating medicine",
+    "Anxiety"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "how_to_wake_tell_and_calm",
+   "label": "How to wake, tell and calm this resident",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "text",
+   "key": "step_by_step_how_we_move",
+   "label": "Step by step: how we move them to safety, by day",
+   "required": false,
+   "height_mm": 28
+  },
+  {
+   "type": "text",
+   "key": "what_changes_at_night",
+   "label": "What changes at night",
+   "required": false,
+   "height_mm": 20
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "reviewed",
+     "label": "Reviewed",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "reason",
+     "label": "Reason",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "any_change",
+     "label": "Any change",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "blank_rows": 5,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "Dining room or bedroom 4",
+   "Bedroom 4",
+   "B, ground floor"
+  ],
+  [
+   "Walks with help",
+   "Wheelchair"
+  ],
+  [
+   "2",
+   "2",
+   "Wheelchair beside the bed"
+  ],
+  [
+   "Hearing",
+   "Anxiety"
+  ],
+  "Touch her right shoulder. Put on the light. Say: \"Nora, we are going to the next room together.\"",
+  "Two staff help her into the wheelchair. Go through the fire doors to compartment C.",
+  "Hearing aid is out at night. Use touch and a written card. She may be slow after sleep.",
+  [
+   [
+    "18 Dec 2026",
+    "Fall on 16 December",
+    "Now two staff and the wheelchair",
+    "B.E."
+   ]
+  ],
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "18 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "How the resident moves, how many staff are needed by day and by night, and the equipment.",
+  "what_we_did": "Kept night on its own line, because fewer staff are there."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

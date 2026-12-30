@@ -1,0 +1,267 @@
+{
+ "order": 47,
+ "id": "R50",
+ "title": "Bed rail assessment",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Risks and harm",
+ "purpose": "Are bed rails safer than no bed rails for this person?",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "Before rails are used; at every care plan review",
+ "keep": "As your national rules require",
+ "search": "bed rails cot sides entrapment falls bed",
+ "how_to_use": [
+  "Ask what the person wants, and why they want it.",
+  "Try a low bed, a mat, a sensor or more visits first.",
+  "If rails stop someone from getting up when they want to, record it as a restraint (R08)."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "why_are_rails_being_thought_of_what_does_the",
+   "label": "Why are rails being thought of? What does the person say?",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "ticks",
+   "key": "tried_or_thought_of_first",
+   "label": "Tried or thought of first",
+   "required": false,
+   "options": [
+    "Low bed",
+    "Mat beside the bed",
+    "Bed sensor",
+    "More checks",
+    "Toilet before sleep",
+    "Wider bed"
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "question",
+     "label": "Question",
+     "required": false,
+     "width": 3.4
+    },
+    {
+     "key": "yes_or_no",
+     "label": "Yes or no",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "notes",
+     "label": "Notes",
+     "required": false,
+     "width": 2
+    }
+   ],
+   "rows": [
+    [
+     "Could the person climb over?",
+     "",
+     ""
+    ],
+    [
+     "Are they confused or restless at night?",
+     "",
+     ""
+    ],
+    [
+     "Could the head, neck, chest or a limb get trapped?",
+     "",
+     ""
+    ],
+    [
+     "Do the rails, bed and mattress belong together?",
+     "",
+     ""
+    ],
+    [
+     "Were all the gaps measured, as the maker's instructions say?",
+     "",
+     ""
+    ],
+    [
+     "Is the mattress so high that the rail is too low?",
+     "",
+     ""
+    ],
+    [
+     "Would rails stop the person doing something they want to do?",
+     "",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "text",
+   "key": "risk_with_rails_and_risk_without_rails",
+   "label": "Risk with rails, and risk without rails",
+   "required": false,
+   "height_mm": 15
+  },
+  {
+   "type": "ticks",
+   "key": "decision",
+   "label": "Decision",
+   "required": false,
+   "options": [
+    "No rails",
+    "Rails, padded",
+    "Rails, not padded"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "check_the_rails_every",
+     "label": "Check the rails every",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "decide_again_on",
+     "label": "Decide again on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "who_agreed_resident_family_doctor",
+     "label": "Who agreed (resident, family, doctor)",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Resident (if they wish)"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  "She rolled close to the edge twice. \"I feel safer with something there.\"",
+  [
+   "Low bed",
+   "More checks",
+   "Wider bed"
+  ],
+  [
+   [
+    "No",
+    ""
+   ],
+   [
+    "No",
+    ""
+   ],
+   [
+    "No",
+    "Gaps measured"
+   ],
+   [
+    "Yes",
+    "Same maker"
+   ],
+   [
+    "Yes",
+    "3 Jan"
+   ],
+   [
+    "No",
+    ""
+   ],
+   [
+    "No",
+    "Uses the bell"
+   ]
+  ],
+  "With: small, she does not climb. Without: could roll out.",
+  [
+   "Rails, padded"
+  ],
+  [
+   "Day, by the carer",
+   "3 April 2027",
+   "Nora, and Ann"
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "3 Jan 2027"
+   ],
+   [
+    "Nora Example",
+    "(signed on paper)",
+    "3 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "The reason, the other ways tried, the risks of using and of not using rails, the fit, and the decision.",
+  "what_we_did": "Asks about other ways first. Rails can trap a person, or make a fall worse if they climb over."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

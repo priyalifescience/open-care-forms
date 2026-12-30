@@ -1,0 +1,29 @@
+name: Comment on a form
+description: Something missing, unclear or wrong in a form (no real people, please)
+labels: ["form"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Never write about a real resident, colleague or care home.** Use invented people only. For safety problems, email instead."
+  - type: input
+    id: form
+    attributes: { label: Form number, placeholder: "R03" }
+    validations: { required: true }
+  - type: dropdown
+    id: edition
+    attributes: { label: Edition, options: ["EU core", "Ireland", "Other (say below)"] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What should change, and why?, description: "If a rule requires it, name the rule and give an official link." }
+    validations: { required: true }
+  - type: dropdown
+    id: role
+    attributes: { label: Your role (optional), options: ["Registered nurse", "Healthcare assistant", "Person in charge or manager", "Resident, family or advocate", "Care software", "Other"] }
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Check
+      options:
+        - label: My comment holds no real person's details.
+          required: true

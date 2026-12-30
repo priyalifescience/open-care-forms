@@ -1,0 +1,220 @@
+{
+ "order": 115,
+ "id": "D09",
+ "title": "Staff confidentiality and data duties",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "data protection adviser"
+ ],
+ "group": "Data protection",
+ "purpose": "What every worker promises about private information",
+ "basis": "OTHER",
+ "reference": "GDPR, Regulation (EU) 2016/679, Articles 29 and 32(4)",
+ "completed_by": "Every member of staff",
+ "when": "Before the first shift; again every year",
+ "keep": "As your national rules require",
+ "search": "gdpr confidentiality agreement staff secrecy phone photo whatsapp",
+ "how_to_use": [
+  "Go through each line together. Do not just hand it over.",
+  "Include agency staff, students and volunteers.",
+  "Keep a signed copy in the staff file."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "role",
+     "label": "Role",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "start_date",
+     "label": "Start date",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "i_will",
+     "label": "I will",
+     "required": false,
+     "width": 4.6
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "rows": [
+    [
+     "Look only at records I need for my work",
+     ""
+    ],
+    [
+     "Never share my password, and lock the screen when I leave it",
+     ""
+    ],
+    [
+     "Never put a resident's name, photo or story on a private phone, message group or social media",
+     ""
+    ],
+    [
+     "Speak about residents only where others cannot hear",
+     ""
+    ],
+    [
+     "Keep paper records locked away, and never take them home",
+     ""
+    ],
+    [
+     "Check who is asking before I give any information",
+     ""
+    ],
+    [
+     "Tell the person in charge at once if something is lost, sent to the wrong person or seen by mistake",
+     ""
+    ],
+    [
+     "Keep these promises after I leave this job",
+     ""
+    ]
+   ],
+   "rows_required": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "row_height_mm": 11
+  },
+  {
+   "type": "note",
+   "text": "You will not be blamed for reporting a mistake quickly. Hiding one makes the harm worse."
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "data_protection_training_done_on",
+     "label": "Data protection training done on",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "by",
+     "label": "By",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "next_due",
+     "label": "Next due",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "questions_and_the_answers_given",
+   "label": "Questions, and the answers given",
+   "required": false,
+   "height_mm": 13
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Member of staff",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "C. Example (invented)",
+   "Healthcare assistant",
+   "11 Jan 2027"
+  ],
+  [
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ],
+   [
+    "CE"
+   ]
+  ],
+  [
+   "11 Jan 2027",
+   "Q. Example",
+   "Jan 2028"
+  ],
+  "Asked about photos at parties. Answer: only on the centre's own camera, with consent (D06).",
+  [
+   [
+    "C. Example",
+    "(signed on paper)",
+    "11 Jan 2027"
+   ],
+   [
+    "P. Example",
+    "(signed on paper)",
+    "11 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Staff may use personal data only as the centre instructs, and the centre must take steps to make sure of this. National law adds professional secrecy.",
+  "findings": null,
+  "must_hold": "The duties in plain words, the training, and a signature.",
+  "what_we_did": "Wrote the duties as everyday situations, not as legal text."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "reference": "Reg 34(6)(a), Schedule 4 para 6",
+ "keep": "4 years from making (Reg 21(4))",
+ "search": "complain family ombudsman",
+ "rulebook": {
+  "rule": "All complaints, investigations and actions are fully recorded, apart from the care plan. A decision comes within 30 working days, and a review within 20. S.I. 415/2013, Regulation 34, as amended by S.I. 628/2022.",
+  "findings": "Fell short in 3 of the 20 homes where it was checked. Some complaints were not recorded, not investigated, or not answered.",
+  "must_hold": "The complaint in the person's own words, the findings, the decision and reasons, the written reply, and any review.",
+  "what_we_did": "Put both deadlines on the form, with a line for the letter that explains a delay."
+ },
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complaint_no",
+     "label": "Complaint no.",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "date_received",
+     "label": "Date received",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "received_by",
+     "label": "Received by",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complainant",
+     "label": "Complainant",
+     "required": true,
+     "width": 2
+    },
+    {
+     "key": "link_to_the_resident",
+     "label": "Link to the resident",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "contact",
+     "label": "Contact",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "made",
+   "label": "Made",
+   "required": false,
+   "options": [
+    "In person",
+    "By phone",
+    "In writing",
+    "Through an advocate"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "the_complaint_in_the_person_s",
+   "label": "The complaint, in the person's own words",
+   "required": true,
+   "height_mm": 26
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "complaints_officer_not_involved_in_the",
+     "label": "Complaints officer (not involved in the matter)",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "decision_due_30_working_days",
+     "label": "Decision due (30 working days)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "investigation_and_findings",
+   "label": "Investigation and findings",
+   "required": true,
+   "height_mm": 24
+  },
+  {
+   "type": "ticks",
+   "key": "outcome",
+   "label": "Outcome",
+   "required": true,
+   "options": [
+    "Upheld",
+    "Partly upheld",
+    "Not upheld"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "action_taken_and_improvements_recommended",
+   "label": "Action taken and improvements recommended",
+   "required": true,
+   "height_mm": 16
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "written_reply_sent",
+     "label": "Written reply sent",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "delay_letter_sent_if_late",
+     "label": "Delay letter sent, if late",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "advocacy_offered",
+     "label": "Advocacy offered",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Review, if requested"
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date_requested",
+     "label": "Date requested",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "review_officer",
+     "label": "Review officer",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "due_20_working_days",
+     "label": "Due (20 working days)",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "outcome_of_the_review",
+   "label": "Outcome of the review",
+   "required": true,
+   "height_mm": 12
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "written_reply_sent_2",
+     "label": "Written reply sent",
+     "required": true,
+     "width": 1
+    },
+    {
+     "key": "told_about_external_review",
+     "label": "Told about the Ombudsman",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Keep apart from the resident's care plan (Regulation 34(6)(a)). Use the centre's own complaints policy."
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Complaints officer"
+   ]
+  }
+ ]
+}

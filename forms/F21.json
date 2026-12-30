@@ -1,0 +1,199 @@
+{
+ "order": 89,
+ "id": "F21",
+ "title": "Hand hygiene observation",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [
+  "infection control specialist"
+ ],
+ "group": "Infection",
+ "purpose": "Watching when hands are cleaned, and saying it kindly",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "Every month, or as your policy says",
+ "keep": "As your national rules require",
+ "search": "hand washing hygiene infection gel audit",
+ "how_to_use": [
+  "Watch normal care for 20 minutes, after asking permission.",
+  "Look at the moments your national guidance lists, for example before and after touching a person.",
+  "Say what went well at once, and show the right way if needed."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "unit",
+     "label": "Unit",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "date_time",
+     "label": "Date, time",
+     "required": false,
+     "width": 1.2
+    },
+    {
+     "key": "observer",
+     "label": "Observer",
+     "required": false,
+     "width": 1.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "role_no_names",
+     "label": "Role (no names)",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "the_moment_before_touching_after_touching_af",
+     "label": "The moment (before touching, after touching, after fluids)",
+     "required": false,
+     "width": 2.8
+    },
+    {
+     "key": "cleaned_gel_or_water",
+     "label": "Cleaned? Gel or water",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "well_done_all_parts",
+     "label": "Well done, all parts?",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "rings_watch_nails_sleeves",
+     "label": "Rings, watch, nails, sleeves",
+     "required": false,
+     "width": 1.4
+    }
+   ],
+   "blank_rows": 16,
+   "row_height_mm": 9
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "moments_seen",
+     "label": "Moments seen",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "done",
+     "label": "Done",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "per_cent",
+     "label": "Per cent",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "last_time",
+     "label": "Last time",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "is_it_easy",
+   "label": "Is it easy?",
+   "required": false,
+   "options": [
+    "Gel within reach",
+    "Soap and paper towels",
+    "Sink free",
+    "Posters",
+    "Hand cream"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_we_will_do_before_the_next_check",
+   "label": "What we will do before the next check",
+   "required": false,
+   "height_mm": 14
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Observer"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "First floor",
+   "14 Jan 2027, 10:00",
+   "A. Example"
+  ],
+  [
+   [
+    "Healthcare assistant",
+    "Before touching a person",
+    "Yes, gel",
+    "Yes",
+    "Fine"
+   ],
+   [
+    "Doctor",
+    "After touching a person",
+    "No",
+    "",
+    "Watch on"
+   ]
+  ],
+  [
+   "10",
+   "8",
+   "80",
+   "70"
+  ],
+  [
+   "Gel within reach",
+   "Soap and paper towels"
+  ],
+  "A gel holder at the lift. Speak to the visiting doctor.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "14 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Each moment when hands should be cleaned, whether it was done, and the result.",
+  "what_we_did": "Records the role, not the name, so that people are helped and not blamed."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "order": 52,
+ "id": "R10",
+ "title": "Medication error or adverse reaction",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Medicines",
+ "purpose": "What went wrong, the effect, and what will stop it happening again",
+ "basis": "LAW",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Every event",
+ "keep": "As your national rules require",
+ "search": "wrong dose missed late medicine near miss",
+ "how_to_use": [
+  "Check the resident first, then phone the doctor or pharmacist.",
+  "Write what happened, without blame.",
+  "Tell the resident, and the family if the resident agrees."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": true,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "time",
+     "label": "Time",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "found_by",
+     "label": "Found by",
+     "required": false,
+     "width": 2
+    }
+   ]
+  },
+  {
+   "type": "ticks",
+   "key": "type",
+   "label": "Type",
+   "required": true,
+   "options": [
+    "Medication error",
+    "Adverse reaction",
+    "Near miss"
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "medicine_dose_and_route",
+     "label": "Medicine, dose and route",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "prescriber",
+     "label": "Prescriber",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_happened",
+   "label": "What happened",
+   "required": true,
+   "height_mm": 30
+  },
+  {
+   "type": "text",
+   "key": "effect_on_the_resident_and_observations",
+   "label": "Effect on the resident and observations",
+   "required": false,
+   "height_mm": 24
+  },
+  {
+   "type": "text",
+   "key": "action_taken_with_times",
+   "label": "Action taken, with times",
+   "required": false,
+   "height_mm": 26
+  },
+  {
+   "type": "ticks",
+   "key": "told",
+   "label": "Told",
+   "required": false,
+   "options": [
+    "Doctor",
+    "Pharmacist",
+    "Resident",
+    "Family (with consent)",
+    "Person in charge"
+   ]
+  },
+  {
+   "type": "text",
+   "key": "what_will_stop_this_happening_again",
+   "label": "What will stop this happening again",
+   "required": false,
+   "height_mm": 22
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse",
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "12 Dec 2026",
+   "10:10",
+   "B. Example"
+  ],
+  [
+   "Medication error"
+  ],
+  [
+   "Parkinson's medicine, morning dose, by mouth",
+   "Dr Example"
+  ],
+  "The 08:00 dose was given at 10:10. The nurse was called to another resident, and nobody took over the round.",
+  "Slower and stiffer than usual until 11:30. Back to her usual self by lunch.",
+  "10:15 phoned Dr Example, who advised on the next dose. 10:30 checked again. 11:30 checked again.",
+  [
+   "Doctor",
+   "Resident",
+   "Family (with consent)",
+   "Person in charge"
+  ],
+  "A second nurse takes over the round if the first is called away. Alarm set for medicines that must not be late.",
+  [
+   [
+    "B. Example, nurse",
+    "(signed on paper)",
+    "12 Dec 2026"
+   ],
+   [
+    "E. Example",
+    "(signed on paper)",
+    "14 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this. Your country sets the exact rule, the time limits and how long to keep it. Check your national rules, or your country's profile in this project.",
+  "findings": null,
+  "must_hold": "What happened, to whom, and which medicine.",
+  "what_we_did": "Added near misses, so the centre can learn before anyone is harmed."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

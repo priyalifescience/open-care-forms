@@ -1,0 +1,244 @@
+{
+ "order": 65,
+ "id": "S09",
+ "title": "Training plan and matrix",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Staff",
+ "purpose": "All staff on one page: done and still to do",
+ "basis": "INSP",
+ "reference": "Common requirement in national care home rules",
+ "completed_by": "Person in charge",
+ "when": "Keep current",
+ "keep": "As your national rules require",
+ "search": "training matrix gaps",
+ "how_to_use": [
+  "Copy the dates from each training record (S04).",
+  "Mark every gap with X.",
+  "Book a date for every X in the lower table."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "centre_name",
+     "label": "Centre name",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "updated",
+     "label": "Updated",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "year",
+     "label": "Year",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "text": "Write the date done. Mark a gap with X and book the training below."
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "name",
+     "label": "Name",
+     "required": false,
+     "width": 2.2
+    },
+    {
+     "key": "safeguarding",
+     "label": "Safeguarding",
+     "required": false,
+     "width": 1.35
+    },
+    {
+     "key": "behaviour",
+     "label": "Behaviour",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "infection_control",
+     "label": "Infection control",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "fire",
+     "label": "Fire",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "complaints",
+     "label": "Complaints",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "moving_and_handling",
+     "label": "Moving and handling",
+     "required": false,
+     "width": 1.1
+    },
+    {
+     "key": "human_rights",
+     "label": "Human rights",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "own",
+     "label": "",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "own_2",
+     "label": "",
+     "required": false,
+     "width": 0.9
+    }
+   ],
+   "blank_rows": 17,
+   "row_height_mm": 8
+  },
+  {
+   "type": "table",
+   "key": "table_2",
+   "columns": [
+    {
+     "key": "training_to_book",
+     "label": "Training to book",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "for",
+     "label": "For",
+     "required": false,
+     "width": 2.4
+    },
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "booked",
+     "label": "Booked",
+     "required": false,
+     "width": 0.8
+    }
+   ],
+   "blank_rows": 4,
+   "row_height_mm": 8
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Person in charge"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Example House (invented)",
+   "7 Dec 2026",
+   "2026"
+  ],
+  [
+   [
+    "A. Example, nurse",
+    "Jan 26",
+    "Feb 26",
+    "Feb 26",
+    "Oct 26",
+    "Feb 26",
+    "June 26",
+    "March 26",
+    "",
+    ""
+   ],
+   [
+    "C. Example, assistant",
+    "March 25",
+    "May 25",
+    "Feb 26",
+    "Oct 26",
+    "Feb 26",
+    "June 26",
+    "X",
+    "",
+    ""
+   ],
+   [
+    "D. Example, nurse",
+    "Jan 26",
+    "X",
+    "Feb 26",
+    "Oct 26",
+    "Feb 26",
+    "June 26",
+    "March 26",
+    "",
+    ""
+   ]
+  ],
+  [
+   [
+    "Behaviour support",
+    "D. Example",
+    "20 Jan",
+    "Yes"
+   ],
+   [
+    "Human rights",
+    "C. Example",
+    "27 Jan",
+    "Yes"
+   ]
+  ],
+  [
+   [
+    "E. Example",
+    "(signed on paper)",
+    "7 Dec 2026"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Most national rules for care homes ask for a record like this, and inspectors often find gaps here. Your country sets the exact rule, the time limits and how long to keep it.",
+  "findings": null,
+  "must_hold": "Each person, each subject, and the date done.",
+  "what_we_did": "Two empty columns for subjects your own centre needs."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "Made country-neutral for use across the EU. The Irish wording moved to the Ireland edition."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-25",
+   "change": "Added to the open project. No nurse has reviewed it."
+  }
+ ]
+}

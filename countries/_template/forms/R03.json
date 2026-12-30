@@ -1,0 +1,11 @@
+{
+ "reference": "<article or section of your law>",
+ "keep": "<how long, and the rule that says so>",
+ "when": "<when, with any legal time limit>",
+ "rulebook": {
+  "rule": "<the rule in plain words, with its official reference>",
+  "findings": null,
+  "must_hold": "<what the record must hold>",
+  "what_we_did": "<anything you changed for your country>"
+ }
+}

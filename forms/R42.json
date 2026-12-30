@@ -1,0 +1,225 @@
+{
+ "order": 16,
+ "id": "R42",
+ "title": "Wound care record",
+ "version": "0.4",
+ "date": "2026-12-30",
+ "status": "draft",
+ "review": null,
+ "set": "more",
+ "also_reviewed_by": [],
+ "group": "Skin",
+ "purpose": "One wound, and whether it is healing",
+ "basis": "OTHER",
+ "reference": "Good practice",
+ "completed_by": "Nurse",
+ "when": "At each dressing change",
+ "keep": "As your national rules require",
+ "search": "wound dressing leg ulcer skin tear cut healing",
+ "how_to_use": [
+  "Measure at the widest and longest point, each time in the same way.",
+  "Take a photo only if the person agrees (D06), on the centre's own camera.",
+  "Ask for specialist advice if it is not smaller in the time your policy sets."
+ ],
+ "layout": [
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "name_of_resident",
+     "label": "Name of resident",
+     "required": false,
+     "width": 3
+    },
+    {
+     "key": "room",
+     "label": "Room",
+     "required": false,
+     "width": 1
+    },
+    {
+     "key": "record_no",
+     "label": "Record no.",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "wound_no",
+     "label": "Wound no.",
+     "required": false,
+     "width": 0.8
+    },
+    {
+     "key": "where_on_the_body",
+     "label": "Where on the body",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "cause_if_known",
+     "label": "Cause, if known",
+     "required": false,
+     "width": 1.6
+    },
+    {
+     "key": "date_it_began",
+     "label": "Date it began",
+     "required": false,
+     "width": 1
+    }
+   ]
+  },
+  {
+   "type": "fields",
+   "fields": [
+    {
+     "key": "allergies",
+     "label": "Allergies",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "dressing_plan_and_who_set_it",
+     "label": "Dressing plan, and who set it",
+     "required": false,
+     "width": 2.6
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "key": "table",
+   "columns": [
+    {
+     "key": "date",
+     "label": "Date",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "length_x_width_x_depth_cm",
+     "label": "Length x width x depth, cm",
+     "required": false,
+     "width": 1.4
+    },
+    {
+     "key": "colour_edges_fluid_smell",
+     "label": "Colour, edges, fluid, smell",
+     "required": false,
+     "width": 2
+    },
+    {
+     "key": "signs_of_infection",
+     "label": "Signs of infection",
+     "required": false,
+     "width": 1.3
+    },
+    {
+     "key": "pain_0_to_10",
+     "label": "Pain 0 to 10",
+     "required": false,
+     "width": 0.7
+    },
+    {
+     "key": "dressing_used",
+     "label": "Dressing used",
+     "required": false,
+     "width": 1.5
+    },
+    {
+     "key": "next_change",
+     "label": "Next change",
+     "required": false,
+     "width": 0.9
+    },
+    {
+     "key": "initials",
+     "label": "Initials",
+     "required": false,
+     "width": 0.7
+    }
+   ],
+   "blank_rows": 10,
+   "row_height_mm": 15
+  },
+  {
+   "type": "text",
+   "key": "referral_or_advice",
+   "label": "Referral or advice",
+   "required": false,
+   "height_mm": 11
+  },
+  {
+   "type": "sign",
+   "key": "signed",
+   "who": [
+    "Nurse"
+   ]
+  }
+ ],
+ "example": [
+  [
+   "Nora Example (invented)",
+   "4",
+   "EX-001"
+  ],
+  [
+   "1",
+   "Right shin",
+   "Knocked on a bed frame",
+   "3 Jan 2027"
+  ],
+  [
+   "None known",
+   "Set by A. Example, nurse. See care plan"
+  ],
+  [
+   [
+    "3 Jan",
+    "3 x 2 x 0.1",
+    "Red, clean, little fluid",
+    "None",
+    "2",
+    "As in the plan",
+    "6 Jan",
+    "AE"
+   ],
+   [
+    "6 Jan",
+    "2.5 x 1.8 x 0.1",
+    "Red, clean, dry edges",
+    "None",
+    "1",
+    "As in the plan",
+    "9 Jan",
+    "AE"
+   ]
+  ],
+  "Not needed now.",
+  [
+   [
+    "A. Example, nurse",
+    "(signed on paper)",
+    "6 Jan 2027"
+   ]
+  ]
+ ],
+ "rulebook": {
+  "rule": "Good practice. We name no single rule for this record. Your country's rules, or your own policy, may ask for it or set how often it is done.",
+  "findings": null,
+  "must_hold": "Where the wound is, its size, how it looks, the dressing, and the next date.",
+  "what_we_did": "One page for one wound, so that healing shows line by line. Pressure ulcers have their own form, R12."
+ },
+ "history": [
+  {
+   "version": "0.4",
+   "date": "2026-12-30",
+   "change": "New form. No nurse has reviewed it."
+  }
+ ]
+}
