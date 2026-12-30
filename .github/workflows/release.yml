@@ -17,9 +17,10 @@ jobs:
       - name: Collect the files
         run: |
           mkdir out
-          for E in $(ls dist | grep -v index.html); do
+          for E in $(ls -d dist/*/index.html | xargs -n1 dirname | xargs -n1 basename); do
             cp dist/$E/handbook/*.pdf dist/$E/handbook/*.docx out/
             cp dist/$E/pdf/all-forms.pdf "out/all-forms-$E.pdf"
+            cp dist/$E/document-control.xlsx "out/document-control-$E.xlsx"
             cp dist/$E/field-list.csv "out/field-list-$E.csv"
             (cd dist/$E && zip -qr "../../out/word-forms-$E.zip" word)
           done

@@ -75,6 +75,15 @@ await p.screenshot({ path: path.join(out, 'register.png') });
 await p.click('#rc'); await got(/register\.csv$/); const csv = fs.readFileSync(path.join(out, 'document register.csv'), 'utf8'); ok('register downloads', csv.split('\r\n').length === ids.length + 1 && csv.includes('"OAK-R03"') && csv.includes('"3"'));
 for (const w of [360, 768, 1024]) { await p.setViewport({ width: w, height: 800 }); for (const h of ['#/fill/R23', '#/register', '#/form/R03']) { await nav(h); ok(`width ${w} ${h}`, await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); } }
 
+// The demo: shows an invented home, and never touches the centre's own settings or typing
+await p.setViewport({ width: 1300, height: 900 }); await nav('#/fill/R05'); await p.type('#filling textarea', 'Mine'); const before = await p.evaluate(() => JSON.stringify(localStorage));
+await nav('#/demo'); ok('demo opens', (await txt('#note')).startsWith('DEMO'));
+for (const id of ['R03', 'H03', 'H09']) { await nav('#/fill/' + id); ok(`demo ${id} is filled in and can be changed`, (await txt('.pg .ph')).includes('Oak House (invented)') && await p.$$eval('#filling textarea', a => a.filter(e => e.value).length > 5 && a.some(e => !e.value))); }
+await p.type('#filling textarea', 'x'); await nav('#/'); await p.type('#nm', '!!'); await p.click('#cl'); await wait(150);
+ok('demo saves nothing', await p.evaluate(() => JSON.stringify(localStorage)) === before);
+await p.click('#dl'); await wait(200); ok('leaving the demo brings back the centre', await p.$eval('#nm', e => e.value) === 'Example House' && !(await txt('#note')).startsWith('DEMO'));
+await nav('#/fill/R05'); ok('and what was being typed', await p.$eval('#filling textarea', e => e.value) === 'Mine'); ok('every example can be opened for typing', await p.evaluate(() => live.every(f => { paper(f, false, match(f, f.example), true); return true; })));
+
 // The page must not be able to send anything
 ok('the browser blocks sending', await p.evaluate(async () => { try { await fetch('https://example.com/'); return false; } catch (e) { return true; } })); await wait(100);
 ok('no request left the page', net.length === 0);

@@ -4,7 +4,9 @@
 
 Free, open care forms for care homes in every EU country. A home adds its own name and logo, then fills in a form on the page, prints it to write on, types into a PDF, or changes it in Word. No login, and nothing is sent anywhere.
 
-An open-source project by **Sreepriya Prasannan** and **Priya Life Science**.
+A **Priya Life Science open project**, by Sreepriya Prasannan and Priya Life Science.
+
+![A care plan for an invented resident, filled in on the website](site/guide/fill.png)
 
 > **Every form here is a draft. No nurse has reviewed them yet. Do not use them with residents.**
 > These are not official forms of any authority, and no inspectorate or government has approved them.
@@ -24,7 +26,10 @@ Both editions have the same 144 forms, in the same order, with the same field ke
 
 | In `dist/` after a build | What it is |
 |---|---|
-| `index.html` | Every edition, and every EU country with its inspectorate |
+| `index.html` | The home page: every edition, and every EU country with its inspectorate |
+| `guide.html` | How to use it: an 81-second video and seven steps with pictures |
+| `about.html` | About the project |
+| `<edition>/document-control.xlsx` | An Excel workbook to manage every form and your own policies: numbers, issues, review dates with warnings, changes, paper copies, staff who have read a document, and reviews. Formulas only, no macros |
 | `EU/index.html`, `IE/index.html` | The website for each edition: search, add a logo, print, PDF to type in, Word, invented examples, review a form |
 | `<edition>/pdf/` | Each form as a PDF to type in, a pack with the first 12 and a pack with all of them |
 | `<edition>/word/` | Each form in Word |
@@ -43,6 +48,8 @@ Both editions have the same 144 forms, in the same order, with the same field ke
 **Your name, logo and colour.** Each home sets its own name, logo and colour once, or takes the colour from the logo. They appear on every page, PDF and Word copy, and can be saved to a settings file for the home's other computers.
 
 **Document control is automatic.** Set a document number, the approver, the date of issue and the review period once. Every copy then carries its number, issue, dates and approver, and the website keeps a document register you can download for Excel.
+
+**A demo** (`#/demo`) shows an invented care home with three filled-in forms. It saves nothing, and does not touch what a home has already set up.
 
 **Nothing is sent.** What people type stays in the page and is gone when it closes, unless they save it to a file. The page's security policy makes the browser block every connection, and a test checks it.
 
@@ -85,6 +92,8 @@ python build/build.py --fast     # without the handbooks
 python build/build.py --check    # checks only
 ```
 
+To take the pictures of the guide again after a change to the website (needs Chrome): `node tools/record_guide.mjs`, then build again.
+
 Tests:
 
 ```
@@ -112,6 +121,7 @@ Nurses, healthcare assistants, managers, residents and families are all welcome.
 
 - Forms and text: [Creative Commons Attribution 4.0](LICENSE-FORMS.txt). Use and change them, and name the source.
 - Code: [Apache 2.0](LICENSE).
+- Not included: the Priya Life Science name and logo, and the drawings of Airmid, Sprout and the campus in the video. They belong to Priya Life Science.
 - How to cite: [CITATION.cff](CITATION.cff).
 
 ## Who leads it

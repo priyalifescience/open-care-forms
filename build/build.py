@@ -16,7 +16,7 @@ if bad: print("NOT BUILT:", *bad, sep="\n  "); sys.exit(1)
 print(f"{len(load('EU'))} forms checked in {len(codes)} editions ({', '.join(codes)}): no problems.")
 if "--check" in sys.argv: sys.exit(0)
 
-import make_pdf, make_word
+import make_excel, make_pdf, make_word
 if DIST.exists(): shutil.rmtree(DIST)
 page = (ROOT / "site/template.html").read_text(encoding="utf8"); assert page.count("/*DATA*/") == 1
 built = []
@@ -28,6 +28,7 @@ for code in codes:
     with open(out / "field-list.csv", "w", newline="", encoding="utf-8-sig") as fh:
         w = csv.writer(fh); w.writerow(["form", "form title", "version", "field", "label", "type", "named in or needed for the rule", "choices"])
         for f in forms: w.writerows([f["id"], f["title"], f["version"], k, l, t, "yes" if r else "no", o] for k, l, t, r, o in field_list(f))
+    make_excel.make(live, out / "document-control.xlsx")
     data = {"project": PROJECT, "contact": CONTACT, "repo": REPO, "leads": LEADS, "status": STATUS, "ed": dict(ed), "forms": [{**f, "stamp": stamp(f)} for f in forms]}
     (out / "index.html").write_text(page.replace("/*DATA*/", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")), encoding="utf8", newline="\n")
     released = sum(f["status"] == "released" for f in forms)

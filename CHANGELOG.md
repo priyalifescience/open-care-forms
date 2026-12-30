@@ -19,6 +19,8 @@
 - Ten field keys that named Irish bodies were renamed, for example `hiqa_ref` is now `inspectorate_ref`.
 - Ready for GitHub: citation file, code of conduct, safety policy, issue and pull request templates, and workflows that build, test, publish the website and attach the handbooks to each release.
 - 43 new draft forms, so there are now 123: 12 for data protection, and 31 for pain, vital signs, wounds, turning, catheters, blood glucose, seizures, night care, moving and handling, bed rails, missing residents, food and swallowing, medicine stock and storage, staff, water, kitchen, equipment, call bells, belongings and hand hygiene. No copyrighted scoring scale is used, and no form prints a clinical limit: the nurse or prescriber writes it.
+- New document control workbook for Excel in each edition, with a register of every form, review warnings, and sheets for changes, paper copies, read and signed, and reviews.
+- New home page, guide with a video, About page, and a demo with an invented care home.
 - 21 new day-to-day sheets for healthcare assistants (H01 to H21), so there are now 144 forms. Each of the first 12 forms has its own daily sheet, and the two link to each other. The website shows the daily sheets right under the first 12, and they print as one pack.
 - New DATA-PROTECTION.md: each GDPR duty and the form that helps with it, the European Health Data Space dates, and a comparison with HIPAA.
 - Still no nurse has reviewed any form.
