@@ -6,7 +6,9 @@ Free, open care forms for care homes in every EU country. A home adds its own na
 
 A **Priya Life Science open project**, by Sreepriya Prasannan and Priya Life Science.
 
-![A care plan for an invented resident, filled in on the website](site/guide/fill.png)
+**Website: https://priyalifescience.com/care-forms/**
+
+![The home page of Open Care Forms](site/guide/home.png)
 
 > **Every form here is a draft. No nurse has reviewed them yet. Do not use them with residents.**
 > These are not official forms of any authority, and no inspectorate or government has approved them.
@@ -103,6 +105,7 @@ EDITION=EU node tests/site_check.mjs an-empty-folder
 EDITION=EU python tests/pdf_check.py the-same-folder
 EDITION=EU node tests/fill_check.mjs another-empty-folder
 EDITION=EU node tests/print_check.mjs a-third-empty-folder
+node tests/home_check.mjs
 ```
 
 (Use `EDITION=IE` for the Ireland edition. On Windows PowerShell: `$env:EDITION="IE"`.)

@@ -1,26 +1,27 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'">
-<meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Open Care Forms</title>
+
+<meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Open Care Forms</title>
 <style>
+/*FONTS*/
 :root{--ink:#111;--ink2:#3F4541;--mute:#5C625D;--line:#E3E4DF;--ctl:#767A72;--g:#86BC24;--paper:#F4F5F1}
-*{box-sizing:border-box}html{scroll-padding-top:16px}body{margin:0;font:16px/1.55 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
-.note{background:var(--ink);color:#fff;font-size:14px;padding:9px 0}.in{max-width:1240px;margin:0 auto;padding:0 24px}
+*{box-sizing:border-box}html{scroll-padding-top:16px}body{margin:0;font:16px/1.6 Jakarta,system-ui,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff}
+.note{background:#fff1d6;border-bottom:1px solid #b26b00;color:#7a4300;font-weight:600;font-size:14px;padding:9px 0}.in{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
 .top{border-bottom:1px solid var(--line)}.top .in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 30px;padding-top:16px;padding-bottom:16px}
-.name{font-weight:bold;font-size:19px;color:var(--ink);text-decoration:none;border-left:6px solid var(--g);padding-left:10px;margin-right:auto}
-nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}nav a:hover{border-color:var(--line)}nav a[aria-current=page]{border-color:var(--g);font-weight:bold}
-main{padding:38px 0 70px;min-height:60vh}h1{font-size:36px;line-height:1.14;letter-spacing:-.6px;margin:0 0 10px;outline:0;max-width:32ch}.lead{font-size:18px;color:var(--ink2);max-width:60ch;margin:0 0 28px}
+.name{display:flex;align-items:center;gap:18px;font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}.name img{height:32px;display:block}.name span{border-left:1px solid #d2d4cc;padding-left:18px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:9px 0;border-bottom:3px solid transparent}nav a:hover{border-color:var(--line)}nav a[aria-current=page]{border-color:var(--g);font-weight:bold}
+main{padding:38px 0 70px;min-height:60vh}h1,h2,.part{font-family:Lora,Georgia,serif;font-weight:600}h1{font-size:clamp(32px,3.6vw,48px);line-height:1.08;letter-spacing:-.015em;margin:0 0 10px;outline:0;max-width:26ch}.lead{font-size:18px;color:var(--ink2);max-width:60ch;margin:0 0 28px}
 h2{font-size:22px;line-height:1.25;margin:38px 0 10px}h3{font-size:16px;margin:0 0 4px}p{max-width:68ch}a{color:var(--ink);text-decoration-color:var(--g);text-decoration-thickness:2px;text-underline-offset:3px}
 label,legend{font-weight:bold;font-size:14px}label{display:block;margin:0 0 4px}
 input[type=text],input[type=search],input[type=date],textarea,select{width:100%;font:inherit;padding:9px 11px;border:1px solid var(--ctl);border-radius:4px;background:#fff;color:var(--ink)}
-select{min-height:44px}button,.btn,.up{font:bold 15px/1.3 Arial,sans-serif;padding:10px 16px;border:1px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);cursor:pointer;display:inline-block;text-decoration:none}
+select{min-height:44px}button,.btn,.up{font:700 15px/1.3 Jakarta,system-ui,"Segoe UI",Arial,sans-serif;min-height:44px;padding:11px 17px;border:1px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);cursor:pointer;display:inline-block;text-decoration:none}
 button:hover,.btn:hover,.up:hover{background:var(--paper)}.go{background:var(--g);border-color:var(--g)}.go:hover{background:#78a91f}
 h1:focus-visible{outline:0!important}:focus-visible,.up:focus-within{outline:3px solid var(--ink);outline-offset:2px}.up input{position:absolute;width:1px;height:1px;opacity:0}
 fieldset{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper);padding:16px 18px;margin:0 0 30px}fieldset legend{float:left;width:100%;font-size:16px;margin:0 0 10px}fieldset legend+*{clear:both}
 .set{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:end}.set .lg{display:flex;gap:8px;align-items:center}.set img{max-height:40px;max-width:110px}
 .hint{font-size:14px;color:var(--mute);margin:8px 0 0}.msg{min-height:24px;font-size:15px;color:var(--ink2);margin:6px 0}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.tools>div{flex:1 1 280px}
-.part{font-size:26px;margin:44px 0 4px}.part+p{margin:0;color:var(--ink2)}.grp{border-top:3px solid var(--ink);margin:32px 0 0;padding-top:10px}.grp h2{margin:0 0 2px;font-size:19px}
+.part{font-size:clamp(26px,2.4vw,34px);margin:44px 0 4px}.part+p{margin:0;color:var(--ink2)}.grp{border-top:3px solid var(--ink);margin:32px 0 0;padding-top:10px}.grp h2{margin:0 0 2px;font-size:19px}
 .f{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:4px 14px;align-items:center;border-bottom:1px solid var(--line);padding:13px 0}.f .id{color:var(--mute);font-weight:bold}.f a{font-weight:bold;font-size:17px}.f p{margin:2px 0 0;color:var(--ink2);font-size:15px}
 .st{display:inline-block;font-size:13px;font-weight:bold;border:1px solid var(--ctl);border-radius:99px;padding:2px 10px;white-space:nowrap;background:#fff}.st.released{background:var(--g);border-color:var(--g)}.st.withdrawn{background:var(--ink);color:#fff}
 .bar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}.two{display:grid;grid-template-columns:minmax(0,780px) minmax(260px,1fr);gap:40px;align-items:start}
@@ -52,7 +53,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color
 @media print{@page{size:A4;margin:9mm 8mm 9mm 17mm}html,body{background:#fff}.note,.top,footer,#fit,body.pp main,.bar,.msg,#app fieldset{display:none!important}body.pp #many{display:block}.scroll{overflow:visible}main{padding:0}tr{break-inside:avoid}.pg{border:0;padding:0;break-after:page;break-inside:avoid}.pg:last-child{break-after:auto}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style></head><body>
 <div class="note"><div class="in" id="note"></div></div>
-<header class="top"><div class="in"><a class="name" href="#/" id="brand"></a><nav aria-label="Main" id="nav"></nav></div></header>
+<header class="top"><div class="in"><a class="name" href="../index.html"><img src="/*LOGO*/" alt="Priya Life Science"><span id="brand"></span></a><nav aria-label="Main" id="nav"></nav></div></header>
 <main><div class="in" id="app"></div></main>
 <footer><div class="in" id="foot"></div></footer>
 <div id="many" aria-hidden="true"></div><div id="fit" aria-hidden="true"></div>
@@ -351,7 +352,7 @@ function version(t){const m=t.toUpperCase().match(/([A-Z]\d\d)\D*(\d+\.\d+)?/),f
  if(!m[2])return `${f.id}, ${f.title}: the current version is ${f.version}. Compare it with the bottom of your page.`;
  if(m[2]!==f.version)return `Do not use it. Your page says ${m[2]}, and the current version is ${f.version}.`;
  return `${f.id}, ${f.title}: version ${f.version} is the current one.`+(f.status==='released'?'':' It is a draft and not for use with residents.')}
-const NAV=[['','Forms'],['register','Document register'],['checked','How forms are checked'],['review','Review a form'],['about','About']];
+const NAV=[['','All forms'],['register','Document register'],['checked','How forms are checked'],['review','Review a form'],['about','About']];
 function go(first){const [,p='',id]=location.hash.split('/'),fn=Object.hasOwn(P,p)?P[p]:P.none,[title,...k]=fn(id),h=E('h1',{tabindex:-1},title);
  $('#app').replaceChildren(h,...k.flat(9).filter(x=>x!=null&&x!==false));document.title=p||id?`${title} | ${D.project}`:D.project;
  $('#nav').replaceChildren(...NAV.map(([u,t])=>E('a',{href:'#/'+u,'aria-current':(u===p||(u===''&&(p==='form'||p==='fill')))&&'page'},t)),E('a',{href:'../guide.html'},'Guide'));if(first!==true){scrollTo(0,0);h.focus({preventScroll:true})}}

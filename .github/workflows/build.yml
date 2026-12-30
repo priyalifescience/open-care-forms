@@ -1,5 +1,5 @@
 # Builds every edition and runs every test on each push and pull request.
-# On the main branch it also publishes dist/ to GitHub Pages (turn Pages on first: Settings > Pages > Source: GitHub Actions).
+# It can also publish dist/ to GitHub Pages: see PUBLISHING.md. That is off here, because the website is on priyalifescience.com.
 name: Build and test
 on:
   push:
@@ -35,13 +35,16 @@ jobs:
             EDITION=$E node tests/fill_check.mjs "test-output/fill-$E"
             EDITION=$E node tests/print_check.mjs "test-output/print-$E"
           done
+      - name: Home page, guide and About page
+        env: { CHROME: /usr/bin/google-chrome }
+        run: node tests/home_check.mjs
       - uses: actions/upload-artifact@v4
         with: { name: dist, path: dist, retention-days: 14 }
-      - if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+      - if: vars.PAGES == 'true' && github.ref == 'refs/heads/main' && github.event_name == 'push'
         uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   pages:
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: vars.PAGES == 'true' && github.ref == 'refs/heads/main' && github.event_name == 'push'
     needs: build
     runs-on: ubuntu-latest
     permissions: { pages: write, id-token: write }

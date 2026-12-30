@@ -3,7 +3,7 @@ and countries) and the handbooks.
     python build/build.py            everything
     python build/build.py --check    checks only
     python build/build.py --fast     skips the handbooks (quicker while editing a form)"""
-import csv, json, shutil, sys
+import base64, csv, json, shutil, sys
 from common import CONTACT, COUNTRIES, DIST, LEADS, PROJECT, REPO, ROOT, STATUS, editions, field_list, load, problems, stamp, use
 
 codes = editions()
@@ -19,6 +19,10 @@ if "--check" in sys.argv: sys.exit(0)
 import make_excel, make_pdf, make_word
 if DIST.exists(): shutil.rmtree(DIST)
 page = (ROOT / "site/template.html").read_text(encoding="utf8"); assert page.count("/*DATA*/") == 1
+# Fonts and logo go inside the page, so one file works anywhere and never loads anything.
+b64 = lambda p: base64.b64encode((ROOT / "site" / p).read_bytes()).decode()
+page = page.replace("/*FONTS*/", "".join(f"@font-face{{font-family:{n};src:url(data:font/woff2;base64,{b64('fonts/' + f)}) format('woff2');font-weight:{w}}}" for n, f, w in (("Lora", "Lora-var-latin.woff2", "400 700"), ("Jakarta", "Jakarta-latin.woff2", "200 800"))))
+page = page.replace("/*LOGO*/", "data:image/svg+xml;base64," + b64("guide/priya-life-science.svg"))
 built = []
 for code in codes:
     ed = use(code); forms = load(); out = DIST / code
@@ -35,10 +39,11 @@ for code in codes:
     built.append((code, ed["name"], ed["edition"], len(live), released))
     print(f"dist/{code}/ built: {len(live)} PDF and Word forms, {sum(n for _, n in info.values())} fillable boxes, {released} released")
 
-import make_home
-make_home.make(built, json.loads((COUNTRIES / "registry.json").read_text(encoding="utf8")), DIST / "index.html")
 if "--fast" not in sys.argv:
     import make_handbook
     for code in codes:
         use(code); print(make_handbook.make(load(), DIST / code / "handbook"))
+# Last, because the home page shows the size of every download.
+import make_home
+make_home.make(built, json.loads((COUNTRIES / "registry.json").read_text(encoding="utf8")), DIST / "index.html")
 print("dist/ done.")
